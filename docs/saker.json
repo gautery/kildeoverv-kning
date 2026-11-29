@@ -1,5 +1,5 @@
 {
- "oppdatert": "2026-11-29T08:42:41Z",
+ "oppdatert": "2026-11-29T17:46:30Z",
  "utvalgt": [],
  "saker": [
   {
@@ -10652,8 +10652,8 @@
   },
   {
    "navn": "FrP",
-   "ok": false,
-   "feil": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Afrp.no&hl=no&gl=NO&ceid=NO:no"
+   "ok": true,
+   "feil": null
   },
   {
    "navn": "FrP Oslo (bystyregruppa)",
