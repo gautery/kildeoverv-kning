@@ -1,5 +1,5 @@
 {
- "oppdatert": "2026-11-29T00:34:19Z",
+ "oppdatert": "2026-11-29T08:42:41Z",
  "utvalgt": [],
  "saker": [
   {
@@ -10265,14 +10265,14 @@
   },
   {
    "dato": "2026-12-07",
-   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for oktober 2026",
-   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
+   "tittel": "Omsetning i olje og gass, industri, bergverk og kraftforsyning , Tall for oktober 2026",
+   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/omsetning-i-olje-og-gass-industri-bergverk-og-kraftforsyning",
    "temaer": []
   },
   {
    "dato": "2026-12-07",
-   "tittel": "Omsetning i olje og gass, industri, bergverk og kraftforsyning , Tall for oktober 2026",
-   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/omsetning-i-olje-og-gass-industri-bergverk-og-kraftforsyning",
+   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for oktober 2026",
+   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
    "temaer": []
   },
   {
@@ -10652,8 +10652,8 @@
   },
   {
    "navn": "FrP",
-   "ok": true,
-   "feil": null
+   "ok": false,
+   "feil": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Afrp.no&hl=no&gl=NO&ceid=NO:no"
   },
   {
    "navn": "FrP Oslo (bystyregruppa)",
