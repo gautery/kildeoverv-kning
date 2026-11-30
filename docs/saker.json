@@ -1,7 +1,288 @@
 {
- "oppdatert": "2026-11-30T08:11:19Z",
+ "oppdatert": "2026-11-30T21:23:56Z",
  "utvalgt": [],
  "saker": [
+  {
+   "id": "84074806516e6293",
+   "tittel": "Endringer i rettsgebyrloven (nedjustering av gebyret for behandling av begjæringer om tvangssalg etter tvangsfullbyrdelsesloven)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200518",
+   "ingress": "",
+   "kilde": "Stortinget – høringer i komiteene",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-11-30T21:23:56Z",
+   "viktig": false,
+   "funnet": "2026-11-30T21:23:56Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "c54162398818cb96",
+   "tittel": "Nye regler fra EU om krisehåndtering av banker gjennomføres i CRR/CRD-forskriften og finansforetaksforskriften",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/nye-regler-fra-eu-om-krisehandtering-av-banker-gjennomfores-i-crrcrd-forskriften-og-finansforetaksforskriften/id3195339/",
+   "ingress": "Finansdepartementet har i dag fastsatt endringer i CRR/CRD-forskriften og finansforetaksforskriften, som gjennomfører direktiv (EU) 2024/1174 og forordning (EU) 2022/2036 i norsk rett. Endringene følger opp et høringsnotat fra Finanstilsynet, som var på høring til 30. september 2025.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-11-30T15:38:50Z",
+   "viktig": false,
+   "funnet": "2026-11-30T21:23:56Z",
+   "temaer": [
+    "EU og EØS"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "0c582e848d538c80",
+   "tittel": "Forskrift om endring i CRR/CRD-forskriften og finansforetaksforskriften",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/forskrift-om-endring-i-crrcrd-forskriften-og-finansforetaksforskriften/id3195338/",
+   "ingress": "Fastsatt av Finansdepartementet 30. november 2026 med hjemmel i lov 10. april 2015 nr. 17 om finansforetak og finanskonsern (finansforetaksloven) §§ 1-8 og 20-9 annet ledd",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Dokument",
+   "dato": "2026-11-30T15:38:47Z",
+   "viktig": false,
+   "funnet": "2026-11-30T21:23:56Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "800a299f9f71cb68",
+   "tittel": "Tildelings- og oppdragsbrev fra Helse- og omsorgsdepartementet",
+   "lenke": "https://www.regjeringen.no/no/dokument/dep/hod/tildelingsbrev_hod/id748567/",
+   "ingress": "Tildelingsbrev er det sentrale styringsinstrumentet fra et departement til en underliggende virksomhet. Tildelingsbrevet skisserer økonomiske rammer og beskriver prioriteringer, resultatmål og rapporteringskrav for virksomhetene. Tildelingsbrevene sendes virksomhetene årlig etter behandlingen av …",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-11-30T15:20:55Z",
+   "viktig": false,
+   "funnet": "2026-11-30T21:23:56Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "1fa8c96a60b56083",
+   "tittel": "Senere oppstart av lisensfelling av ulv",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/senere-oppstart-av-lisensfelling-av-ulv/id3195326/",
+   "ingress": "Klima- og miljødepartementet har besluttet at perioden for lisensfelling av ulv starter senere denne vinteren. Vi tar sikte på oppstart 15. januar.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-11-30T14:32:43Z",
+   "viktig": false,
+   "funnet": "2026-11-30T21:23:56Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "ec509c07ae0c5371",
+   "tittel": "Staten anker innleiesaken til Høyesterett",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/staten-anker-innleiesaken-til-hoyesterett/id3195322/",
+   "ingress": "Borgarting lagmannsrett frikjente staten på flere sentrale punkter, men kom til at forbudet mot innleie i byggebransjen er i strid med EØS-avtalen når det gjaldt én av saksøkerne. Staten vil anke dette til Høyesterett.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-11-30T14:13:00Z",
+   "viktig": false,
+   "funnet": "2026-11-30T21:23:56Z",
+   "temaer": [
+    "EU og EØS"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "815efb24d35b5b45",
+   "tittel": "Åpner ny rakettfabrikk: – Viktig for Europas tilgang til verdensrommet",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/apner-ny-rakettfabrikk-viktig-for-europas-tilgang-til-verdensrommet/id3195304/",
+   "ingress": "Næringsminister Cecilie Myrseth deltok mandag på åpningen av Isar Aerospace sin nye rakettfabrikk utenfor München. Her skal det tyske selskapet serieprodusere raketten som i september ble skutt opp fra Andøya.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-11-30T13:02:34Z",
+   "viktig": false,
+   "funnet": "2026-11-30T21:23:56Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "ca291406a42704f3",
+   "tittel": "Vega kommune får innføre besøksbidrag",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/vega-kommune-far-innfore-besoksbidrag/id3195291/",
+   "ingress": "Vega kommune får godkjent planen sin for besøksbidrag. Dermed får kommunen eit nytt verktøy for å møte utfordringane frå reiselivet lokalt.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-11-30T13:00:33Z",
+   "viktig": false,
+   "funnet": "2026-11-30T21:23:56Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "9e293c414003163b",
+   "tittel": "Auka nasjonalt cyberrisikonivå og rapporteringsplikt av IKT-hendingar",
+   "lenke": "https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/auka-nasjonalt-cyberrisikoniva-og-rapporteringsplikt-av-ikt-hendingar/",
+   "ingress": "Nasjonalt tryggingsorgan (NSM) heva tidlegare i haust det nasjonale cyberrisikonivået til HØGT. Finanstilsynet minner om at føretak under tilsyn har plikt til å rapportere alvorlege IKT-hendingar.",
+   "kilde": "Finanstilsynet",
+   "kategori": "Tilsyn",
+   "type": "",
+   "dato": "2026-11-30T12:57:44Z",
+   "viktig": false,
+   "funnet": "2026-11-30T21:23:56Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "e4cfcde3c86c4899",
+   "tittel": "Landbruks- og matministeren møtte KS",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/landbruks-og-matministeren-motte-ks/id3195110/",
+   "ingress": "30. november møtte landbruks- og matminister Nils Kristen Sandtrøen KS til bilateralt konsultasjonsmøte. Temaene spente fra utfordringene knyttet til stabil veterinærvakt til viktigheten av at kommunene følger opp driveplikten.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-11-30T12:26:37Z",
+   "viktig": false,
+   "funnet": "2026-11-30T21:23:56Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "36836b8d21b906a1",
+   "tittel": "Kartlegginger av tilstand og evalueringer av tiltak mot sosial dumping og arbeidslivskriminalitet 2017–2025",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/kartlegginger-av-tilstand-og-evalueringer-av-tiltak-mot-sosial-dumping-og-arbeidslivskriminalitet-20172025/id3194583/",
+   "ingress": "Fafo og Samfunnsøkonomisk analyse (SØA) har, på oppdrag fra Arbeids- og inkluderingsdepartementet, sammenstilt tidligere kartlegginger og evalueringer av tiltak mot sosial dumping og arbeidslivskriminalitet i perioden fra 2017 til 2025.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Dokument",
+   "dato": "2026-11-30T11:27:23Z",
+   "viktig": false,
+   "funnet": "2026-11-30T21:23:56Z",
+   "temaer": [
+    "Arbeid og trygd"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "931bedcfb9c8f080",
+   "tittel": "Global helse i endring - en samtale mellom Erna Solberg, Helen Clark og Åsmund Aukrust",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/global-helse-i-endring-en-samtale-mellom-erna-solberg-helen-clark-og-asmund-aukrust/id3195298/",
+   "ingress": "Det globale helsesamarbeidet er i endring. Strammere bistandsbudsjetter forsterker behovet for reform, men gir også ny kraft til arbeidet for en global helsearkitektur der landene selv leder og koordinerer innsatsen for egen befolkning.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-11-30T11:20:54Z",
+   "viktig": false,
+   "funnet": "2026-11-30T21:23:56Z",
+   "temaer": [
+    "Offentlige finanser"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "336ef03ca26bcdf0",
+   "tittel": "Tiltak mot sosial dumping og arbeidslivskriminalitet gir resultater",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/tiltak-mot-sosial-dumping-og-arbeidslivskriminalitet-gir-resultater/id3195283/",
+   "ingress": "Målrettede tiltak bidrar til et mer seriøst arbeidsliv. Det viser en ny rapport som har sett på resultater av tiltak fra 2017-2025. Samtidig er det behov for mer kunnskap for å møte nye utfordringer i arbeidslivet.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-11-30T11:00:20Z",
+   "viktig": false,
+   "funnet": "2026-11-30T21:23:56Z",
+   "temaer": [
+    "Arbeid og trygd"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "fc2a200ca6f2b41f",
+   "tittel": "Fornøyde pasienter etterspør økt tilgjengelighet",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/fornoyde-pasienter-etterspor-okt-tilgjengelighet/id3195280/",
+   "ingress": "Regjeringen har prioritert å styrke fastlegeordningen for å gi folk trygghet for helsa. En ny undersøkelse viser at de fleste innbyggere er fornøyd med både fastlegen og fastlegekontoret. Samtidig opplever mange pasienter lang ventetid på vanlig time.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-11-30T11:00:00Z",
+   "viktig": false,
+   "funnet": "2026-11-30T21:23:56Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "01b5483173a25937",
+   "tittel": "Kartlegginger av tilstand og evalueringer av tiltak mot sosial dumping og arbeidslivskriminalitet 2017–2025",
+   "lenke": "https://www.fafo.no/publikasjoner/fafo-rapporter/kartlegginger-av-tilstand-og-evalueringer-av-tiltak-mot-sosial-dumping-og-arbeidslivskriminalitet-2017-2025",
+   "ingress": "Som svar på en rekordhøy arbeidsinnvandring i kjølvannet av EU-utvidelsene, er det innført en rekke tiltak for å demme opp for sosial dumping og arbeidslivskriminalitet. Dette har utviklet seg til et sentralt område i norsk arbeidslivspolitikk. I denne rapporten har vi samlet det som finnes av …",
+   "kilde": "Fafo",
+   "kategori": "Forskning",
+   "type": "",
+   "dato": "2026-11-30T11:00:00Z",
+   "viktig": false,
+   "funnet": "2026-11-30T21:23:56Z",
+   "temaer": [
+    "Arbeid og trygd",
+    "EU og EØS"
+   ],
+   "spor": "rapporter"
+  },
+  {
+   "id": "5de360d4051d8bc1",
+   "tittel": "Påminnelse: Finanstilsynet inviterer til fagseminar og presentasjon av Finansielt utsyn 3. desember 2026",
+   "lenke": "https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/paminnelse-fagseminar-og-presentasjon-av-finansielt-utsyn-3.-desember-2026",
+   "ingress": "Hvilke sårbarheter og risikoer ser vi i norske banker og forsikringsforetak? Hvordan blir fremtidig bankregulering, og hvordan arbeider Finanstilsynet med forenkling? Hvilke prioriteringer gjør Finanstilsynet i den nye strategien frem til 2030? Finanstilsynet inviterer til seminar torsdag 3 …",
+   "kilde": "Finanstilsynet",
+   "kategori": "Tilsyn",
+   "type": "",
+   "dato": "2026-11-30T10:23:48Z",
+   "viktig": false,
+   "funnet": "2026-11-30T21:23:56Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "56b1c95be117dfa4",
+   "tittel": "Uttalelse fra utenriksminister Eide på Den internasjonale solidaritetsdagen for det palestinske folk",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/uttalelse-fra-utenriksminister-eide-pa-den-internasjonale-solidaritetsdagen-for-det-palestinske-folk/id3195294/",
+   "ingress": "– På FNs internasjonale solidaritetsdag for det palestinske folk bekrefter vi vår støtte til det palestinske folk og vårt engasjement for en rettferdig og varig fred. For å nå målet om et selvstendig og uavhengig Palestina må det internasjonale samfunnet engasjere seg enda sterkere, sier …",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-11-30T09:12:49Z",
+   "viktig": false,
+   "funnet": "2026-11-30T21:23:56Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "52177c08bc0c4184",
+   "tittel": "Valutatransaksjonar i desember 2026",
+   "lenke": "https://www.norges-bank.no/aktuelt/nyheter/Pressemeldinger/2026/2026-11-30-valuta/",
+   "ingress": "Noregs Bank gjennomfører valutatransaksjonar på vegner av staten og for å finansiere Noregs Banks overføring av utbyte og rentar til staten. I desember 2026 vil Noregs Bank netto kjøpe valuta tilsvarande 176 millionar kroner kvar dag til og med 11. desember til desse formåla. Nettobeløpet kjem frå …",
+   "kilde": "Norges Bank – pressemeldinger",
+   "kategori": "Norges Bank",
+   "type": "",
+   "dato": "2026-11-30T09:00:00Z",
+   "viktig": false,
+   "funnet": "2026-11-30T21:23:56Z",
+   "temaer": [],
+   "spor": "tall"
+  },
+  {
+   "id": "3a82f6deab26e1d8",
+   "tittel": "32,8 millioner til Newton-rom og vitensentre: – Barn må forstå kunstig intelligens, ikke bare være passive mottakere",
+   "lenke": "https://www.venstre.no/artikkel/2026/11/30/328-millioner-til-newton-rom-og-vitensentre-barn-ma-forsta-kunstig-intelligens-ikke-bare-vaere-passive-mottakere/",
+   "ingress": "Skal barn være frie mennesker i framtida, må de forstå hvordan teknologien virker. Venstre setter av 32,8 millioner kroner i sitt alternative statsbudsjett for 2027 […] The post 32,8 millioner til Newton-rom og vitensentre: – Barn må forstå kunstig intelligens, ikke bare være passive mottakere …",
+   "kilde": "Venstre",
+   "kategori": "Parti",
+   "type": "",
+   "dato": "2026-11-30T08:17:52Z",
+   "viktig": false,
+   "funnet": "2026-11-30T21:23:56Z",
+   "temaer": [
+    "Offentlige finanser"
+   ],
+   "spor": "lopende"
+  },
   {
    "id": "ba91cf76f4f5fb58",
    "tittel": "Food Systems and the Wealth of Nations: Food, Nitrogen, People and Power over Twelve Thousand Years -- by Jeffrey D. Sachs",
@@ -151,6 +432,68 @@
    "temaer": [
     "Skatt"
    ],
+   "spor": "lopende"
+  },
+  {
+   "id": "c21fbe9530478efb",
+   "tittel": "Innst. 78 S (2026-2027) (Midlertidig)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-078s/",
+   "ingress": "Innstilling fra finanskomiteen om samtykke til godkjenning av EØS-komiteens beslutning nr. 243/2025 om innlemmelse i EØS-avtalen av forordning (EU) 2023/2631",
+   "kilde": "Stortinget – innstillinger",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-11-30T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-11-30T21:23:56Z",
+   "temaer": [
+    "EU og EØS"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "5bb08d373e4e2eb8",
+   "tittel": "Innst. 77 L (2026-2027) (Midlertidig)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-077l/",
+   "ingress": "Innstilling fra finanskomiteen om endringer i verdipapirhandelloven (europeiske grønne obligasjoner)",
+   "kilde": "Stortinget – innstillinger",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-11-30T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-11-30T21:23:56Z",
+   "temaer": [
+    "EU og EØS"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "3aca9d2a99e07a45",
+   "tittel": "Innst. 2 S (2026-2027) (Midlertidig)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-002s/",
+   "ingress": "Innstilling fra finanskomiteen om nasjonalbudsjettet 2027 og forslaget til statsbudsjett for 2027",
+   "kilde": "Stortinget – innstillinger",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-11-30T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-11-30T21:23:56Z",
+   "temaer": [
+    "Offentlige finanser"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "59128402dba1ecda",
+   "tittel": "Søviknes på topp – her er fylkestingslista til Vestland FrP",
+   "lenke": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSWJkNndzc0t2SDhhYUQ5NkxmZzctTW50bkRuOUI1SzFPNGEwTmFfRWZnQWpVRkp0N0g0NDJiZV9lSDVudzdtRDZQdzQtWXMtcWxuR3RTR0lxbHdOT2Z2YkRHM0RadDgyOUdDMXljSnUwZ2hab3NxNXZoTmxZV0RwVXhsQWt4MFMyLWNxNlE5WDg0Zw?oc=5",
+   "ingress": "",
+   "kilde": "FrP",
+   "kategori": "Parti",
+   "type": "",
+   "dato": "2026-11-28T17:30:00Z",
+   "viktig": false,
+   "funnet": "2026-11-30T21:23:56Z",
+   "temaer": [],
    "spor": "lopende"
   },
   {
@@ -1039,6 +1382,22 @@
    "viktig": false,
    "funnet": "2026-11-26T15:09:10Z",
    "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "80f8507dfd34cda6",
+   "tittel": "Fremskrittspartiets forslag til budsjett 2027 og HØP 2027-2030 for Lund kommune.",
+   "lenke": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX2I4MDdHa0N0aGlrYU9qZXFaT0ZIMUZBV1g2MjZVWkpsQlQyd0dwUU1UMkRxaEhyaVc2RHVVa255WmVpZ3RmUFB5Uno3Vm10OHg4YnZRR3JwY05LNXhXdThVSjJwb2dKUWNKRkVVaHNJZUVLZ1hFNzhWWU9YQ1dXMkZScThWUUZVVGxYWkhtZXYyZ0lnZTY3V0Vja3A?oc=5",
+   "ingress": "",
+   "kilde": "FrP",
+   "kategori": "Parti",
+   "type": "",
+   "dato": "2026-11-26T07:23:00Z",
+   "viktig": false,
+   "funnet": "2026-11-30T21:23:56Z",
+   "temaer": [
+    "Offentlige finanser"
+   ],
    "spor": "lopende"
   },
   {
@@ -1986,6 +2345,20 @@
    "spor": "lopende"
   },
   {
+   "id": "0a565e3cda25f161",
+   "tittel": "Kutt i nattambulansen setter liv i fare",
+   "lenke": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVZERwX1YwdDBiRlZfUlVXSXlDdExDS0UwY3p6MXoteGlWbEFsX2xKVXNDTlpwX3ltX3BpYnVCTU1GcmN2UWJxc0Nhcmh3eHFseHl2cGlyZ0NqeV8tUThKcXdGZEZ5VFkzbjl2dGEybWxFaHYycEVCTUlXa2xPUQ?oc=5",
+   "ingress": "",
+   "kilde": "FrP",
+   "kategori": "Parti",
+   "type": "",
+   "dato": "2026-11-24T19:00:00Z",
+   "viktig": false,
+   "funnet": "2026-11-30T21:23:56Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
    "id": "99e21a7ae475ee68",
    "tittel": "Representantforslag om et spleiselag mellom stat og kommune for å redusere husholdningenes gebyrer ved investeringer i nye renseanlegg",
    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200507",
@@ -2248,6 +2621,20 @@
    "temaer": [
     "Markedsmakt og konkurranse"
    ],
+   "spor": "lopende"
+  },
+  {
+   "id": "37bd3a69f1582c7c",
+   "tittel": "Bergen FrP foreslår Marte Monstad på topp",
+   "lenke": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSWtDLUw4bFl4a0t0dFBKeHdIUWtOMkhNUXNQamRPTkV1REpsdXlBOFhvV1c4Tnk0WlFVX0FZNWo1d1NNY0ZGVEpYeHBadkRrZFFnWG9Cd0tYa1Y5bGd6WnZURjlwSTRETE0zZ2liVGNEUnd2MDkzX08wWXZheG1DSA?oc=5",
+   "ingress": "",
+   "kilde": "FrP",
+   "kategori": "Parti",
+   "type": "",
+   "dato": "2026-11-24T07:04:43Z",
+   "viktig": false,
+   "funnet": "2026-11-30T21:23:56Z",
+   "temaer": [],
    "spor": "lopende"
   },
   {
@@ -2585,6 +2972,20 @@
     "Bolig",
     "Energi og strøm"
    ],
+   "spor": "lopende"
+  },
+  {
+   "id": "fd9dc0eb29d125f5",
+   "tittel": "– Dette fremstår uklokt",
+   "lenke": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEUWJ4bm0yQTlkQjQ1S0p3em5pbkhzUjRlcmNsWE5nbktZNGFueS16STNjUlFzWFVqX1Fxb2Npa1hRRVIzTXZSeV9qNm03bzJjQjdmVVZ4WEkwRHc4?oc=5",
+   "ingress": "",
+   "kilde": "FrP",
+   "kategori": "Parti",
+   "type": "",
+   "dato": "2026-11-23T22:50:12Z",
+   "viktig": false,
+   "funnet": "2026-11-30T21:23:56Z",
+   "temaer": [],
    "spor": "lopende"
   },
   {
@@ -3470,6 +3871,22 @@
     "Arbeid og trygd"
    ],
    "spor": "tall"
+  },
+  {
+   "id": "21dec06ce25d7f44",
+   "tittel": "En boble er ikke den største KI-risikoen Oljefondet står overfor",
+   "lenke": "https://www.langsikt.no/publikasjoner/en-boble-er-ikke-den-storste-ki-risikoen-oljefondet-star-overfor",
+   "ingress": "",
+   "kilde": "Langsikt",
+   "kategori": "Tenketank",
+   "type": "",
+   "dato": "2026-11-19T11:00:00Z",
+   "viktig": false,
+   "funnet": "2026-11-30T21:23:56Z",
+   "temaer": [
+    "Offentlige finanser"
+   ],
+   "spor": "rapporter"
   },
   {
    "id": "dafd9891c2695049",

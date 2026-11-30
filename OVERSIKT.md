@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 30.11.2026 kl. 09:11. Viser de siste 14 dagene (315 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 30.11.2026 kl. 22:24. Viser de siste 14 dagene (340 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -27,6 +27,25 @@ _Sist oppdatert 30.11.2026 kl. 09:11. Viser de siste 14 dagene (315 saker). ★ 
 
 ### Mandag 30. november
 
+- [Endringer i rettsgebyrloven (nedjustering av gebyret for behandling av begjæringer om tvangssalg etter tvangsfullbyrdelsesloven)](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200518) — Stortinget – høringer i komiteene
+- [Nye regler fra EU om krisehåndtering av banker gjennomføres i CRR/CRD-forskriften og finansforetaksforskriften](https://www.regjeringen.no/no/aktuelt/nye-regler-fra-eu-om-krisehandtering-av-banker-gjennomfores-i-crrcrd-forskriften-og-finansforetaksforskriften/id3195339/) — Regjeringen · _EU og EØS_
+- [Forskrift om endring i CRR/CRD-forskriften og finansforetaksforskriften](https://www.regjeringen.no/no/dokumenter/forskrift-om-endring-i-crrcrd-forskriften-og-finansforetaksforskriften/id3195338/) — Regjeringen · Dokument
+- [Tildelings- og oppdragsbrev fra Helse- og omsorgsdepartementet](https://www.regjeringen.no/no/dokument/dep/hod/tildelingsbrev_hod/id748567/) — Regjeringen
+- [Senere oppstart av lisensfelling av ulv](https://www.regjeringen.no/no/aktuelt/senere-oppstart-av-lisensfelling-av-ulv/id3195326/) — Regjeringen
+- [Staten anker innleiesaken til Høyesterett](https://www.regjeringen.no/no/aktuelt/staten-anker-innleiesaken-til-hoyesterett/id3195322/) — Regjeringen · _EU og EØS_
+- [Åpner ny rakettfabrikk: – Viktig for Europas tilgang til verdensrommet](https://www.regjeringen.no/no/aktuelt/apner-ny-rakettfabrikk-viktig-for-europas-tilgang-til-verdensrommet/id3195304/) — Regjeringen
+- [Vega kommune får innføre besøksbidrag](https://www.regjeringen.no/no/aktuelt/vega-kommune-far-innfore-besoksbidrag/id3195291/) — Regjeringen
+- [Auka nasjonalt cyberrisikonivå og rapporteringsplikt av IKT-hendingar](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/auka-nasjonalt-cyberrisikoniva-og-rapporteringsplikt-av-ikt-hendingar/) — Finanstilsynet
+- [Landbruks- og matministeren møtte KS](https://www.regjeringen.no/no/aktuelt/landbruks-og-matministeren-motte-ks/id3195110/) — Regjeringen
+- [Kartlegginger av tilstand og evalueringer av tiltak mot sosial dumping og arbeidslivskriminalitet 2017–2025](https://www.regjeringen.no/no/dokumenter/kartlegginger-av-tilstand-og-evalueringer-av-tiltak-mot-sosial-dumping-og-arbeidslivskriminalitet-20172025/id3194583/) — Regjeringen · Dokument · _Arbeid og trygd_
+- [Global helse i endring - en samtale mellom Erna Solberg, Helen Clark og Åsmund Aukrust](https://www.regjeringen.no/no/aktuelt/global-helse-i-endring-en-samtale-mellom-erna-solberg-helen-clark-og-asmund-aukrust/id3195298/) — Regjeringen · _Offentlige finanser_
+- [Tiltak mot sosial dumping og arbeidslivskriminalitet gir resultater](https://www.regjeringen.no/no/aktuelt/tiltak-mot-sosial-dumping-og-arbeidslivskriminalitet-gir-resultater/id3195283/) — Regjeringen · _Arbeid og trygd_
+- [Fornøyde pasienter etterspør økt tilgjengelighet](https://www.regjeringen.no/no/aktuelt/fornoyde-pasienter-etterspor-okt-tilgjengelighet/id3195280/) — Regjeringen
+- [Kartlegginger av tilstand og evalueringer av tiltak mot sosial dumping og arbeidslivskriminalitet 2017–2025](https://www.fafo.no/publikasjoner/fafo-rapporter/kartlegginger-av-tilstand-og-evalueringer-av-tiltak-mot-sosial-dumping-og-arbeidslivskriminalitet-2017-2025) — Fafo · _Arbeid og trygd, EU og EØS_
+- [Påminnelse: Finanstilsynet inviterer til fagseminar og presentasjon av Finansielt utsyn 3. desember 2026](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/paminnelse-fagseminar-og-presentasjon-av-finansielt-utsyn-3.-desember-2026) — Finanstilsynet
+- [Uttalelse fra utenriksminister Eide på Den internasjonale solidaritetsdagen for det palestinske folk](https://www.regjeringen.no/no/aktuelt/uttalelse-fra-utenriksminister-eide-pa-den-internasjonale-solidaritetsdagen-for-det-palestinske-folk/id3195294/) — Regjeringen
+- [Valutatransaksjonar i desember 2026](https://www.norges-bank.no/aktuelt/nyheter/Pressemeldinger/2026/2026-11-30-valuta/) — Norges Bank – pressemeldinger
+- [32,8 millioner til Newton-rom og vitensentre: – Barn må forstå kunstig intelligens, ikke bare være passive mottakere](https://www.venstre.no/artikkel/2026/11/30/328-millioner-til-newton-rom-og-vitensentre-barn-ma-forsta-kunstig-intelligens-ikke-bare-vaere-passive-mottakere/) — Venstre · _Offentlige finanser_
 - [Food Systems and the Wealth of Nations: Food, Nitrogen, People and Power over Twelve Thousand Years -- by Jeffrey D. Sachs](https://www.nber.org/papers/w36062) — NBER working papers · _Ulikhet og fordeling_
 - [Easy to Collect, Costly to Bear: Mobile Money Taxation and Network Spillovers in Tanzania -- by Youssef Benzarti, Santiago Garriga, Darío Tortarolo](https://www.nber.org/papers/w36065) — NBER working papers · _Skatt_
 - [Competitive Effects of Vertical Integration Under Uncertainty and Incomplete Insurance -- by Ali Hortaçsu, Keisuke Ito, Eric Richert](https://www.nber.org/papers/w36073) — NBER working papers
@@ -37,6 +56,13 @@ _Sist oppdatert 30.11.2026 kl. 09:11. Viser de siste 14 dagene (315 saker). ★ 
 - [Norge bidrar til å sikre kulturarv og holde kulturlivet i Ukraina i gang](https://www.regjeringen.no/no/aktuelt/norge-bidrar-til-a-sikre-kulturarv-og-holde-kulturlivet-i-ukraina-i-gang/id3195245/) — Regjeringen
 - [Norske små og mellomstore bedrifter vil kunne få opp mot 50 millioner til ny forsvarsteknologi](https://www.regjeringen.no/no/aktuelt/norske-sma-og-mellomstore-bedrifter-vil-kunne-fa-opp-mot-50-millioner-til-ny-forsvarsteknologi/id3195117/) — Regjeringen · _EU og EØS_
 - [Vil kutte elavgift for næringslivet](https://news.google.com/rss/articles/CBMicEFVX3lxTE84Mmk1elI5VzRsY0RRZUc2OENBVW9oY0E3SWl0YUZheFIwMUhWVDNFdFZnY2xoODNlUUFhaXJnRktaQ25uT0pxYlFacGFWVWgxbnVuSHgtNW14UUNadE9qMUk2U0lVRmNyN1IyVVVrNjU?oc=5) — FrP · _Skatt_
+- [Innst. 78 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-078s/) — Stortinget – innstillinger · _EU og EØS_
+- [Innst. 77 L (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-077l/) — Stortinget – innstillinger · _EU og EØS_
+- [Innst. 2 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-002s/) — Stortinget – innstillinger · _Offentlige finanser_
+
+### Lørdag 28. november
+
+- [Søviknes på topp – her er fylkestingslista til Vestland FrP](https://news.google.com/rss/articles/CBMikgFBVV95cUxOSWJkNndzc0t2SDhhYUQ5NkxmZzctTW50bkRuOUI1SzFPNGEwTmFfRWZnQWpVRkp0N0g0NDJiZV9lSDVudzdtRDZQdzQtWXMtcWxuR3RTR0lxbHdOT2Z2YkRHM0RadDgyOUdDMXljSnUwZ2hab3NxNXZoTmxZV0RwVXhsQWt4MFMyLWNxNlE5WDg0Zw?oc=5) — FrP
 
 ### Fredag 27. november
 
@@ -104,6 +130,7 @@ _Sist oppdatert 30.11.2026 kl. 09:11. Viser de siste 14 dagene (315 saker). ★ 
 - [Fleire verksemder gjekk frå deltid til heiltidsstillingar, viser ny rapport](https://www.regjeringen.no/no/aktuelt/fleire-verksemder-gjekk-fra-deltid-til-heiltidsstillingar-viser-ny-rapport/id3194884/) — Regjeringen
 - ★ [Eldrebølgen er her nå, bør alarmen gå?](https://kommunikasjon.ntb.no/pressemelding/19154909/eldrebolgen-er-her-na-bor-alarmen-ga?lang=no) — Riksrevisjonen · Riksrevisjonen · _Arbeid og trygd_
 - [Regjeringa godkjenner lærarutdanningspilot på Stord og i Haugesund: Viktig for rekrutteringa til læraryrket](https://www.regjeringen.no/no/aktuelt/regjeringa-godkjenner-lararutdanningspilot-pa-stord-og-i-haugesund-viktig-for-rekrutteringa-til-lararyrket/id3194943/) — Regjeringen
+- [Fremskrittspartiets forslag til budsjett 2027 og HØP 2027-2030 for Lund kommune.](https://news.google.com/rss/articles/CBMinAFBVV95cUxNX2I4MDdHa0N0aGlrYU9qZXFaT0ZIMUZBV1g2MjZVWkpsQlQyd0dwUU1UMkRxaEhyaVc2RHVVa255WmVpZ3RmUFB5Uno3Vm10OHg4YnZRR3JwY05LNXhXdThVSjJwb2dKUWNKRkVVaHNJZUVLZ1hFNzhWWU9YQ1dXMkZScThWUUZVVGxYWkhtZXYyZ0lnZTY3V0Vja3A?oc=5) — FrP · _Offentlige finanser_
 - [Uendret sykefravær i 3. kvartal](https://www.ssb.no/arbeid-og-lonn/arbeidsmiljo-sykefravaer-og-arbeidskonflikter/statistikk/sykefravaer/artikler/uendret-sykefravaer-i-3.kvartal) — SSB
 - [Fortsatt låg laksefangst i sjøen](https://www.ssb.no/jord-skog-jakt-og-fiskeri/fiske-og-fangst/statistikk/sjofiske-etter-laks-og-sjoaure/artikler/fortsatt-lag-laksefangst-i-sjoen) — SSB
 - [Publisering av tekniske støtteberegninger fra nasjonalregnskapet](https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/publisering-av-tekniske-stotteberegninger-fra-nasjonalregnskapet) — SSB
@@ -174,6 +201,7 @@ _Sist oppdatert 30.11.2026 kl. 09:11. Viser de siste 14 dagene (315 saker). ★ 
 ### Tirsdag 24. november
 
 - [Tildelingsbrev, årsrapporter og instrukser - Utenriksdepartementet](https://www.regjeringen.no/no/dep/ud/org/virksomheter_ud/etater_ud/rapport_tildeling/id749659/) — Regjeringen
+- [Kutt i nattambulansen setter liv i fare](https://news.google.com/rss/articles/CBMifkFVX3lxTFBVZERwX1YwdDBiRlZfUlVXSXlDdExDS0UwY3p6MXoteGlWbEFsX2xKVXNDTlpwX3ltX3BpYnVCTU1GcmN2UWJxc0Nhcmh3eHFseHl2cGlyZ0NqeV8tUThKcXdGZEZ5VFkzbjl2dGEybWxFaHYycEVCTUlXa2xPUQ?oc=5) — FrP
 - [Representantforslag om et spleiselag mellom stat og kommune for å redusere husholdningenes gebyrer ved investeringer i nye renseanlegg](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200507) — Stortinget – høringer i komiteene
 - [Representantforslag om at staten må bidra i spleiselaget for å sikre nitrogenrensing av norsk avløpsvann](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200506) — Stortinget – høringer i komiteene
 - [Representantforslag om strømstøtte til næringslivet](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200510) — Stortinget – høringer i komiteene · _Energi og strøm_
@@ -192,6 +220,7 @@ _Sist oppdatert 30.11.2026 kl. 09:11. Viser de siste 14 dagene (315 saker). ★ 
 - [Presseinvitasjon: Studentpolitisk toppmøte 2026](https://www.regjeringen.no/no/aktuelt/presseinvitasjon-studentpolitisk-toppmote-2026/id3194584/) — Regjeringen
 - [Redegjørelse om viktige EU- og EØS-saker](https://www.regjeringen.no/no/aktuelt/redegjorelse-om-viktige-eu-og-eos-saker/id3194582/) — Regjeringen · _EU og EØS_
 - [Konkurransetilsynet avslutter etterforskningssak mot bruktbilaktører](https://konkurransetilsynet.no/avslutter-etterforskningssak-mot-bruktbilaktorer/) — Konkurransetilsynet · _Markedsmakt og konkurranse_
+- [Bergen FrP foreslår Marte Monstad på topp](https://news.google.com/rss/articles/CBMigAFBVV95cUxNSWtDLUw4bFl4a0t0dFBKeHdIUWtOMkhNUXNQamRPTkV1REpsdXlBOFhvV1c4Tnk0WlFVX0FZNWo1d1NNY0ZGVEpYeHBadkRrZFFnWG9Cd0tYa1Y5bGd6WnZURjlwSTRETE0zZ2liVGNEUnd2MDkzX08wWXZheG1DSA?oc=5) — FrP
 - [Stabil innenlandsk gjeldsvekst](https://www.ssb.no/bank-og-finansmarked/finansielle-indikatorer/statistikk/kredittindikator/artikler/innenlandsk-gjeld) — SSB
 - [Kan handelsavtale åpne dører til India?](https://www.ssb.no/utenriksokonomi/utenrikshandel/artikler/kan-handelsavtale-apne-dorer-til-india) — SSB · _EU og EØS_
 - [Pengemengde](https://www.ssb.no/bank-og-finansmarked/finansielle-indikatorer/statistikk/pengemengde) — SSB
@@ -218,6 +247,7 @@ _Sist oppdatert 30.11.2026 kl. 09:11. Viser de siste 14 dagene (315 saker). ★ 
 
 ### Mandag 23. november
 
+- [– Dette fremstår uklokt](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEUWJ4bm0yQTlkQjQ1S0p3em5pbkhzUjRlcmNsWE5nbktZNGFueS16STNjUlFzWFVqX1Fxb2Npa1hRRVIzTXZSeV9qNm03bzJjQjdmVVZ4WEkwRHc4?oc=5) — FrP
 - [Møte med Nord-Fosen siida](https://www.regjeringen.no/no/aktuelt/mote-med-nord-fosen-siida/id3194546/) — Regjeringen
 - [Formål, organisering og historikk for regjeringen.no](https://www.regjeringen.no/no/om-nettstedet/strategi-organisering-og-historikk-/id450433/) — Regjeringen
 - [Presseinvitasjon: Overrekkelse av rapport om bærekraftig fôr](https://www.regjeringen.no/no/aktuelt/overrekkelse-av-rapport-om-barekraftig-for2/id3194453/) — Regjeringen
@@ -289,6 +319,7 @@ _Sist oppdatert 30.11.2026 kl. 09:11. Viser de siste 14 dagene (315 saker). ★ 
 
 ### Torsdag 19. november
 
+- [En boble er ikke den største KI-risikoen Oljefondet står overfor](https://www.langsikt.no/publikasjoner/en-boble-er-ikke-den-storste-ki-risikoen-oljefondet-star-overfor) — Langsikt · _Offentlige finanser_
 - [Enorme og målretta kutt i norsk matproduksjon](https://www.senterpartiet.no/aktuelt/enorme-og-malretta-kutt-i-norsk-matproduksjon) — Senterpartiet
 - [Konkurransetilsynet støttar informasjonsdeling mot økonomisk kriminalitet](https://konkurransetilsynet.no/konkurransetilsynet-stottar-informasjonsdeling-mot-okonomisk-kriminalitet/) — Konkurransetilsynet · _Markedsmakt og konkurranse_
 - [Høye energipriser løftet børsen](https://www.ssb.no/bank-og-finansmarked/verdipapirmarkeder/statistikk/verdipapirer/artikler/hoye-energipriser-loftet-borsen) — SSB · _Energi og strøm_
@@ -372,12 +403,6 @@ _Sist oppdatert 30.11.2026 kl. 09:11. Viser de siste 14 dagene (315 saker). ★ 
 - [Representantforslag om en tryggere hverdag for syklister](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200497) — Stortinget – høringer i komiteene
 - [Grunnlovsforslag om endring i § 96 (om uavhengig offentlig påtale)](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=100035) — Stortinget – høringer i komiteene
 - [Grunnlovsforslag om ny § 112 a (om at de viltlevende marine ressursene tilhører fellesskapet og skal komme kystsamfunnene til gode)](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=100037) — Stortinget – høringer i komiteene
-
-### Mandag 16. november
-
-- [Høyre vil sikre lørdagsavisen](https://hoyre.no/2026/11/16/hoyre-vil-sikre-lordagsavisen/) — Høyre
-- [FrP vil ha Norge med på retursenter i Rwanda](https://news.google.com/rss/articles/CBMie0FVX3lxTE9jYXkyZVdCZWlaMWJwSlVKeDJmNGR0R2ZBY3N4SmN6TEtPWDlHaW9pTzE4cEpEcEdOcVhUc2QzY184bF9DTFdyNHkwS3A4OGhMYzZtdWVPNzdUYmIwUllabVEtczRlcUphY0JJd242WG5CRDZ1ZUk2THlYTQ?oc=5) — FrP
-- [Legg vekk KI-harmen](https://www.langsikt.no/publikasjoner/legg-vekk-ki-harmen) — Langsikt
 
 ## Status for kildene
 
