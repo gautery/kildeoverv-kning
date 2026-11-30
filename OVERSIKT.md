@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 30.11.2026 kl. 01:08. Viser de siste 14 dagene (307 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 30.11.2026 kl. 09:11. Viser de siste 14 dagene (315 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -24,6 +24,19 @@ _Sist oppdatert 30.11.2026 kl. 01:08. Viser de siste 14 dagene (307 saker). ★ 
 
 ## Alt nytt, dag for dag
 
+
+### Mandag 30. november
+
+- [Food Systems and the Wealth of Nations: Food, Nitrogen, People and Power over Twelve Thousand Years -- by Jeffrey D. Sachs](https://www.nber.org/papers/w36062) — NBER working papers · _Ulikhet og fordeling_
+- [Easy to Collect, Costly to Bear: Mobile Money Taxation and Network Spillovers in Tanzania -- by Youssef Benzarti, Santiago Garriga, Darío Tortarolo](https://www.nber.org/papers/w36065) — NBER working papers · _Skatt_
+- [Competitive Effects of Vertical Integration Under Uncertainty and Incomplete Insurance -- by Ali Hortaçsu, Keisuke Ito, Eric Richert](https://www.nber.org/papers/w36073) — NBER working papers
+- [Husbanken lanserer rettleiar om bustadsosialt arbeid](https://www.regjeringen.no/no/aktuelt/husbanken-lanserer-rettleiar-om-bustadsosialt-arbeid/id3195157/) — Regjeringen
+- [Sterk økning i antall syriske familieinnvandrere i 2025](https://www.ssb.no/befolkning/innvandrere/artikler/sterk-okning-i-antall-syriske-familieinnvandrere-i-2025) — SSB
+- [Private aktører i hjemmetjenesten](https://www.ssb.no/helse/helsetjenester/artikler/private-aktorer-i-hjemmetjenesten) — SSB
+- [Fire av ti innenfor kulturell og kreativ næring jobber i Oslo](https://www.ssb.no/kultur-og-fritid/kultur/artikler/sysselsatte-i-kulturell-og-kreativ-naering) — SSB
+- [Norge bidrar til å sikre kulturarv og holde kulturlivet i Ukraina i gang](https://www.regjeringen.no/no/aktuelt/norge-bidrar-til-a-sikre-kulturarv-og-holde-kulturlivet-i-ukraina-i-gang/id3195245/) — Regjeringen
+- [Norske små og mellomstore bedrifter vil kunne få opp mot 50 millioner til ny forsvarsteknologi](https://www.regjeringen.no/no/aktuelt/norske-sma-og-mellomstore-bedrifter-vil-kunne-fa-opp-mot-50-millioner-til-ny-forsvarsteknologi/id3195117/) — Regjeringen · _EU og EØS_
+- [Vil kutte elavgift for næringslivet](https://news.google.com/rss/articles/CBMicEFVX3lxTE84Mmk1elI5VzRsY0RRZUc2OENBVW9oY0E3SWl0YUZheFIwMUhWVDNFdFZnY2xoODNlUUFhaXJnRktaQ25uT0pxYlFacGFWVWgxbnVuSHgtNW14UUNadE9qMUk2U0lVRmNyN1IyVVVrNjU?oc=5) — FrP · _Skatt_
 
 ### Fredag 27. november
 
@@ -365,8 +378,6 @@ _Sist oppdatert 30.11.2026 kl. 01:08. Viser de siste 14 dagene (307 saker). ★ 
 - [Høyre vil sikre lørdagsavisen](https://hoyre.no/2026/11/16/hoyre-vil-sikre-lordagsavisen/) — Høyre
 - [FrP vil ha Norge med på retursenter i Rwanda](https://news.google.com/rss/articles/CBMie0FVX3lxTE9jYXkyZVdCZWlaMWJwSlVKeDJmNGR0R2ZBY3N4SmN6TEtPWDlHaW9pTzE4cEpEcEdOcVhUc2QzY184bF9DTFdyNHkwS3A4OGhMYzZtdWVPNzdUYmIwUllabVEtczRlcUphY0JJd242WG5CRDZ1ZUk2THlYTQ?oc=5) — FrP
 - [Legg vekk KI-harmen](https://www.langsikt.no/publikasjoner/legg-vekk-ki-harmen) — Langsikt
-- [Haster med ny finansieringsmodell for sykehusene](https://news.google.com/rss/articles/CBMigAFBVV95cUxQaXNlaVhMcDVhTnhXWHgwTHpNaEpCbUNlZG0xSWcxSFRnWG5XM3llcTg2VUY5UTdEQ2Z6dENUd0ctVW4yazZFMmN1UEtzSzZzR3JkZjV1OTNKVzBLQ2FfMmpodDZIWHhjWFp5MU9PamNjSFFhdGNrMnZwUFN4SkZJaw?oc=5) — FrP
-- [Egenmelding fra regnskapsforetak (KRT-1004) – rapportering](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/egenmelding-fra-regnskapsforetak-krt-1004--rapportering/) — Finanstilsynet
 
 ## Status for kildene
 

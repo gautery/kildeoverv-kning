@@ -1,7 +1,158 @@
 {
- "oppdatert": "2026-11-30T00:07:31Z",
+ "oppdatert": "2026-11-30T08:11:19Z",
  "utvalgt": [],
  "saker": [
+  {
+   "id": "ba91cf76f4f5fb58",
+   "tittel": "Food Systems and the Wealth of Nations: Food, Nitrogen, People and Power over Twelve Thousand Years -- by Jeffrey D. Sachs",
+   "lenke": "https://www.nber.org/papers/w36062",
+   "ingress": "For twelve thousand years, the size and distribution of humanity were set less by land area than by the means of replacing the nitrogen each harvest removed. This paper classifies food systems by how they replaced it: fallow, manure, sown legumes, flooding and paddy, human excreta and, after 1913 …",
+   "kilde": "NBER working papers",
+   "kategori": "Forskning",
+   "type": "",
+   "dato": "2026-11-30T08:11:19Z",
+   "viktig": false,
+   "tema_fra_tittel": true,
+   "funnet": "2026-11-30T08:11:19Z",
+   "temaer": [
+    "Ulikhet og fordeling"
+   ],
+   "spor": "rapporter"
+  },
+  {
+   "id": "147d1b817fc7a244",
+   "tittel": "Easy to Collect, Costly to Bear: Mobile Money Taxation and Network Spillovers in Tanzania -- by Youssef Benzarti, Santiago Garriga, Darío Tortarolo",
+   "lenke": "https://www.nber.org/papers/w36065",
+   "ingress": "This paper provides evidence that a tax on mobile money transactions shrinks its base by a third, that the base responds to whether it is taxed rather than to how much, and that the damage spreads through the payment network to users and payments that are not taxed. First, using the complete …",
+   "kilde": "NBER working papers",
+   "kategori": "Forskning",
+   "type": "",
+   "dato": "2026-11-30T08:11:19Z",
+   "viktig": false,
+   "tema_fra_tittel": true,
+   "funnet": "2026-11-30T08:11:19Z",
+   "temaer": [
+    "Skatt"
+   ],
+   "spor": "rapporter"
+  },
+  {
+   "id": "515390c037d2d011",
+   "tittel": "Competitive Effects of Vertical Integration Under Uncertainty and Incomplete Insurance -- by Ali Hortaçsu, Keisuke Ito, Eric Richert",
+   "lenke": "https://www.nber.org/papers/w36073",
+   "ingress": "Vertical integration is often thought to mitigate market power in electricity markets, since integrated generators serving retail demand have less incentive to raise wholesale prices. We show integration can be anti-competitive when firms are risk averse and limited to standard forward contracts …",
+   "kilde": "NBER working papers",
+   "kategori": "Forskning",
+   "type": "",
+   "dato": "2026-11-30T08:11:19Z",
+   "viktig": false,
+   "tema_fra_tittel": true,
+   "funnet": "2026-11-30T08:11:19Z",
+   "temaer": [],
+   "spor": "rapporter"
+  },
+  {
+   "id": "691ca68f3be146f9",
+   "tittel": "Husbanken lanserer rettleiar om bustadsosialt arbeid",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/husbanken-lanserer-rettleiar-om-bustadsosialt-arbeid/id3195157/",
+   "ingress": "Husbanken lanserer i dag ein digital rettleiar, som skal gjere det enklare for kommunar og andre involverte å forstå rettigheitene og ansvaret som følger av bustadsosiallova.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-11-30T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-11-30T08:11:19Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "d4f3976d1136b998",
+   "tittel": "Sterk økning i antall syriske familieinnvandrere i 2025",
+   "lenke": "https://www.ssb.no/befolkning/innvandrere/artikler/sterk-okning-i-antall-syriske-familieinnvandrere-i-2025",
+   "ingress": "Totalt 12 995 personer innvandret til Norge i 2025 på grunn av familie. Syrere utgjorde den største gruppen, med 1 625 personer. Antallet syriske familieinnvandrere var det største siden slutten av 2010-tallet, og kan ses i sammenheng med økt ankomst av syriske flyktninger de to foregående årene.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-11-30T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-11-30T08:11:19Z",
+   "temaer": [],
+   "spor": "rapporter"
+  },
+  {
+   "id": "0001c0265ea26a45",
+   "tittel": "Private aktører i hjemmetjenesten",
+   "lenke": "https://www.ssb.no/helse/helsetjenester/artikler/private-aktorer-i-hjemmetjenesten",
+   "ingress": "Denne rapporten analyserer forskjeller mellom kommunale og private hjemmetjenestevirksomheter når det gjelder tjenestetilbud, målgrupper og personellsammensetning.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-11-30T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-11-30T08:11:19Z",
+   "temaer": [],
+   "spor": "rapporter"
+  },
+  {
+   "id": "306e83629860ccc1",
+   "tittel": "Fire av ti innenfor kulturell og kreativ næring jobber i Oslo",
+   "lenke": "https://www.ssb.no/kultur-og-fritid/kultur/artikler/sysselsatte-i-kulturell-og-kreativ-naering",
+   "ingress": "Den kulturelle og kreative næringen har sitt tyngdepunkt i Oslo, hvor nesten syv prosent av de sysselsatte arbeider innenfor næringen. Videre kjennetegnes næringen av stor bredde. Her finner vi yrker som strekker seg fra spillutviklere og journalister, til skuespillere og arkivarer. Sammenlignet …",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-11-30T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-11-30T08:11:19Z",
+   "temaer": [],
+   "spor": "rapporter"
+  },
+  {
+   "id": "21b004d707042821",
+   "tittel": "Norge bidrar til å sikre kulturarv og holde kulturlivet i Ukraina i gang",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/norge-bidrar-til-a-sikre-kulturarv-og-holde-kulturlivet-i-ukraina-i-gang/id3195245/",
+   "ingress": "Norge gir 30 millioner kroner gjennom FNs organisasjon for utdanning, vitenskap, kultur og kommunikasjon (UNESCO), slik at Ukraina kan ivareta kulturarv og bruke kultur som en del av gjenoppbyggingen på nasjonalt og lokalt nivå.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-11-30T06:55:22Z",
+   "viktig": false,
+   "funnet": "2026-11-30T08:11:19Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "2d44c892fea74a12",
+   "tittel": "Norske små og mellomstore bedrifter vil kunne få opp mot 50 millioner til ny forsvarsteknologi",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/norske-sma-og-mellomstore-bedrifter-vil-kunne-fa-opp-mot-50-millioner-til-ny-forsvarsteknologi/id3195117/",
+   "ingress": "Norske oppstartsbedrifter som utvikler droner, KI-verktøy eller annen forsvarsteknologi kan fra i neste år søke om finansiering fra EU-programmet AGILE. Regjeringen har besluttet norsk deltakelse og vil legge saken fram for Stortinget våren 2027.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-11-30T06:50:00Z",
+   "viktig": false,
+   "funnet": "2026-11-30T08:11:19Z",
+   "temaer": [
+    "EU og EØS"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "55edf47583d27234",
+   "tittel": "Vil kutte elavgift for næringslivet",
+   "lenke": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84Mmk1elI5VzRsY0RRZUc2OENBVW9oY0E3SWl0YUZheFIwMUhWVDNFdFZnY2xoODNlUUFhaXJnRktaQ25uT0pxYlFacGFWVWgxbnVuSHgtNW14UUNadE9qMUk2U0lVRmNyN1IyVVVrNjU?oc=5",
+   "ingress": "",
+   "kilde": "FrP",
+   "kategori": "Parti",
+   "type": "",
+   "dato": "2026-11-30T06:36:00Z",
+   "viktig": false,
+   "funnet": "2026-11-30T08:11:19Z",
+   "temaer": [
+    "Skatt"
+   ],
+   "spor": "lopende"
+  },
   {
    "id": "713f259217046ac9",
    "tittel": "Næringsministeren varsler eierskapskontroll i gruveselskap",
@@ -10053,29 +10204,9 @@
    "temaer": [],
    "dokument": "Lovvedtak 65 (2025-2026)",
    "spor": "lopende"
-  },
-  {
-   "id": "ef286be433550ed1",
-   "tittel": "FrP sikrer milliardløft til Forsvaret",
-   "lenke": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeXhPaXVGc3lhS1JYUzRjUXBGa1lyTndUaTFJaTBMTGpaeVZta3NxTFZvT0RfMFRzT2EyM0Z0QUJoVDkyNHZOa1VBS1dDRW8yMWpjU0ZTQmNwVFZaVDFNcER5XzBnS1BiM3IxWmppTXlpWDZxdGlVUVBGYXNOUEJjUlNBcTY?oc=5",
-   "ingress": "",
-   "kilde": "FrP",
-   "kategori": "Parti",
-   "type": "",
-   "dato": "2026-06-03T07:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-27T18:55:30Z",
-   "temaer": [],
-   "spor": "lopende"
   }
  ],
  "kalender": [
-  {
-   "dato": "2026-11-30",
-   "tittel": "Kredittindikator, Tall for 3. kvartal 2026",
-   "lenke": "https://www.ssb.no/bank-og-finansmarked/finansielle-indikatorer/statistikk/kredittindikator",
-   "temaer": []
-  },
   {
    "dato": "2026-12-01",
    "tittel": "Olje- og gassutvinning og utvinningstjenester, Tall for 2025",
@@ -10156,14 +10287,14 @@
   },
   {
    "dato": "2026-12-07",
-   "tittel": "Omsetning i olje og gass, industri, bergverk og kraftforsyning , Tall for oktober 2026",
-   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/omsetning-i-olje-og-gass-industri-bergverk-og-kraftforsyning",
+   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for oktober 2026",
+   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
    "temaer": []
   },
   {
    "dato": "2026-12-07",
-   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for oktober 2026",
-   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
+   "tittel": "Omsetning i olje og gass, industri, bergverk og kraftforsyning , Tall for oktober 2026",
+   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/omsetning-i-olje-og-gass-industri-bergverk-og-kraftforsyning",
    "temaer": []
   },
   {
