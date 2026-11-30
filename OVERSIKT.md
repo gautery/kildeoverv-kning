@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 29.11.2026 kl. 18:47. Viser de siste 14 dagene (307 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 30.11.2026 kl. 01:08. Viser de siste 14 dagene (307 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
