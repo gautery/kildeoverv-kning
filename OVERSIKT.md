@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 30.11.2026 kl. 22:24. Viser de siste 14 dagene (340 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 01.12.2026 kl. 11:51. Viser de siste 14 dagene (313 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -24,6 +24,24 @@ _Sist oppdatert 30.11.2026 kl. 22:24. Viser de siste 14 dagene (340 saker). ★ 
 
 ## Alt nytt, dag for dag
 
+
+### Tirsdag 1. desember
+
+- [Hvor nøytralt er egentlig uttak av alderspensjon etter skatt?](https://www.fafo.no/publikasjoner/fafo-rapporter/hvor-noytralt-er-egentlig-uttak-av-alderspensjon-etter-skatt) — Fafo · _Skatt, Arbeid og trygd_
+- [Sp reagerer kraftig: FrP vil gi en regning på 25 000 kr hvert år til 50 000 nordmenn](https://www.senterpartiet.no/aktuelt/sp-reagerer-kraftig-frp-vil-gi-en-regning-pa-25-000-kr-hvert-ar-til-50-000-nordmenn) — Senterpartiet
+- [Høring - forslag til nasjonalt statistikkprogram 2028-2031](https://www.regjeringen.no/no/dokumenter/horing-forslag-til-nasjonalt-statistikkprogram-2028-2031/id3195128/) — Regjeringen · Høring
+- [Høring: Forslag til nasjonalt statistikkprogram 2028-2031](https://www.regjeringen.no/no/aktuelt/forslag-til-nasjonalt-statistikkprogram-2028-2031/id3195278/) — Regjeringen · Høring
+- [Mandat for mediestøtteutvalg (NOU)](https://www.regjeringen.no/no/dep/kud/org/styrer-rad-og-utvalg/mediestotteutvalget/mandat-for-mediestotteutvalg-nou/id3195366/) — Regjeringen
+- [Fiskeri- og havministeren samlet havnene om sikkerhet og beredskap i Tromsø](https://www.regjeringen.no/no/aktuelt/fiskeri-og-havministeren-samlet-havnene-om-sikkerhet-og-beredskap-i-tromso/id3195357/) — Regjeringen
+- [Tahir Raja](https://www.regjeringen.no/no/dep/hod/jobb-i-hod/ansatteintervju/tahir-raja/id3081655/) — Regjeringen
+- [Presseinvitasjon: Feiring av FN-dagen for personar med funksjonsnedsetting](https://www.regjeringen.no/no/aktuelt/presseinvitasjon-feiring-av-fn-dagen-for-personar-med-funksjonsnedsetting/id3195333/) — Regjeringen
+- [Nær en kvart million norskfødte med innvandrerforeldre](https://www.ssb.no/befolkning/innvandrere/artikler/naer-en-kvart-million-norskfodte-med-innvandrerforeldre) — SSB
+- [Høyt utdanningsnivå blant norskfødte med innvandrerforeldre](https://www.ssb.no/befolkning/innvandrere/artikler/hoyt-utdanningsniva-blant-norskfodte-med-innvandrerforeldre) — SSB
+- [Mengd plast innsamla frå jordbruket aukar](https://www.ssb.no/jord-skog-jakt-og-fiskeri/jordbruk/artikler/mengd-plast-innsamla-fra-jordbruket-aukar) — SSB
+- [Olje- og gassutvinning og utvinningstjenester](https://www.ssb.no/energi-og-industri/olje-og-gass/statistikk/olje-og-gassutvinning-og-utvinningstjenester) — SSB
+- [Noreg trappar opp kampen mot korrupsjon og økonomisk kriminalitet](https://www.regjeringen.no/no/aktuelt/noreg-trappar-opp-kampen-mot-korrupsjon-og-okonomisk-kriminalitet/id3195342/) — Regjeringen
+- [Dokument 8:64 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-064s/) — Stortinget – representantforslag
+- [Innst. 85 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-085s/) — Stortinget – innstillinger
 
 ### Mandag 30. november
 
@@ -361,48 +379,6 @@ _Sist oppdatert 30.11.2026 kl. 22:24. Viser de siste 14 dagene (340 saker). ★ 
 - [KrF sier i dag nei til dødshjelp](https://krf.no/nyheter/krf-sier-i-dag-nei-til-dodshjelp/) — KrF
 - [Forskjell på folk](https://www.tankesmienagenda.no/notater/forskjell-pa-folk) — Tankesmien Agenda
 - [På tide at Stortinget holder ord](https://www.langsikt.no/publikasjoner/pa-tide-at-stortinget-holder-ord) — Langsikt
-- [Advarer mot avgiftssjokk på norske grønnsaker](https://hoyre.no/2026/11/17/advarer-mot-avgiftssjokk-pa-norske-gronnsaker/) — Høyre · _Skatt, Offentlige finanser_
-- [Representantforslag om bedre offentlige anbudskonkurranser med lett tilgjengelig konkurransegrunnlag](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-048s/) — Stortinget – representantforslag · Dokument 8:48 S · _Markedsmakt og konkurranse, Velferd og privatisering_
-- [Representantforslag om å styrke nasjonal kapasitet til å oppdage og stanse uautorisert droneaktivitet](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-047s/) — Stortinget – representantforslag · Dokument 8:47 S
-- [Representantforslag om å stenge kinesiske biler ute fra Forsvarets områder](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-049s/) — Stortinget – representantforslag · Dokument 8:49 S
-- [Representantforslag om økt boligbygging ved å gi raskere refusjon for merverdiavgift på infrastruktur som overføres til det offentlige](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-046s/) — Stortinget – representantforslag · Dokument 8:46 S · _Skatt, Markedsmakt og konkurranse, Bolig_
-- [Innstilling fra utdannings- og forskningskomiteen om representantforslag om en skole å bli nysgjerrig i](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-043s/) — Stortinget – innstillinger · Innst. 43 S
-- [Innstilling frå utdannings- og forskningskomiteen om Representantforslag fra stortingsrepresentantene Joel Ystebø, Jonas Andersen Sayed og Jørgen H. Kristiansen om en mer kunnskapsorientert læreplan med en styrket …](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-039s/) — Stortinget – innstillinger · Innst. 39 S
-- [Innstilling fra samferdselskomiteen om representantforslag om å si opp trafikkavtalen med Go-Ahead Norge på Sørlandsbanen, Representantforslag fra stortingsrepresentantene Geir Inge Lien og Bengt Fasteraune om](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-058s/) — Stortinget – innstillinger · Innst. 58 S
-- [Innstilling fra kontroll- og konstitusjonskomiteen om Riksrevisjonens årsrapport for 2025](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-048s/) — Stortinget – innstillinger · Innst. 48 S
-- [Innstilling fra utdannings- og forskningskomiteen om representantforslag om fleksibel skolestart](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-045s/) — Stortinget – innstillinger · Innst. 45 S
-- [Innstilling fra kontroll- og konstitusjonskomiteen om Riksrevisjonens undersøkelse av Forsvarsdepartementets forvaltning av tilskudd til militær støtte gjennom Nansen-programmet og om Riksrevisjonens undersøkelse av …](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-051s/) — Stortinget – innstillinger · Innst. 51 S
-- [Innstilling fra utdannings- og forskningskomiteen om representantforslag om å styrke private barnehagers medvirkning, klageadgang og rettssikkerhet gjennom konkrete endringer i](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-044s/) — Stortinget – innstillinger · Innst. 44 S · _Velferd og privatisering_
-- [Innstilling frå kontroll- og konstitusjonskomiteen om Riksrevisjonens undersøkelse av Program Felles IKT-tjenester for departementsfellesskapet](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-042s/) — Stortinget – innstillinger · Innst. 42 S
-- [Innstilling fra kontroll- og konstitusjonskomiteen om Riksrevisjonen si undersøking av kommunale helse- og omsorgstenester til eldre](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-054s/) — Stortinget – innstillinger · Innst. 54 S
-- [Innstilling fra kontroll- og konstitusjonskomiteen om Riksrevisjonen si undersøking av Kunnskapsdepartementet sitt arbeid for å styrkje lese-, skrive- og rekneferdigheitene hos elevane](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-046s/) — Stortinget – innstillinger · Innst. 46 S
-- [Innstilling fra samferdselskomiteen om representantforslag om rammebetingelser for](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-059s/) — Stortinget – innstillinger · Innst. 59 S
-- [Innstilling fra kontroll- og konstitusjonskomiteen om Riksrevisjonens undersøkelse av myndighetenes arbeid med å sikre effektiv ressursbruk i offentlig sektor](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-053s/) — Stortinget – innstillinger · Innst. 53 S · _Offentlige finanser_
-- [Innstilling fra samferdselskomiteen om representantforslag om et nasjonalt trafikklyssystem for trygge skoleveier](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-057s/) — Stortinget – innstillinger · Innst. 57 S
-- [Innstilling fra kontroll- og konstitusjonskomiteen om Riksrevisjonens undersøkelse av Norads kontroll og oppfølging av tilskudd til sivil støtte gjennom Nansen-programmet og Riksrevisjonens undersøkelse av norsk støtte …](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-049s/) — Stortinget – innstillinger · Innst. 49 S
-- [Innstilling fra samferdselskomiteen om representantforslag om å øke vektgrensen for førerkortklasse B](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-056s/) — Stortinget – innstillinger · Innst. 56 S
-- [Innstilling fra næringskomiteen om Samtykke til godkjennelse av EØS-komiteens beslutning nr. 228/2026 om innlemmelse i EØS-avtalen av forordning (EU) 2023/588 om opprettelse av EUs program for sikker konnektivitet for …](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-040s/) — Stortinget – innstillinger · Innst. 40 S · _EU og EØS_
-- [Innstilling fra finanskomiteen om Endringer i regnskapsloven mv. (forenkling)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-047l/) — Stortinget – innstillinger · Innst. 47 L
-- [Innstilling fra samferdselskomiteen om representantforslag om å redusere](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-038s/) — Stortinget – innstillinger · Innst. 38 S
-- [Innstilling fra finanskomiteen om Endringer i verdipapirfondloven (adgang til å inngå inntektsdelingsavtaler)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-050l/) — Stortinget – innstillinger · Innst. 50 L
-- [Innstilling fra familie- og kulturkomiteen om representantforslag om en kjønnsnøytral likestillings- og diskrimineringslov](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-037s/) — Stortinget – innstillinger · Innst. 37 S
-- [Innstilling fra kommunal- og forvaltningskomiteen om representantforslag om en bedre politikk for å eie bolig og få bolig- og byggebransjen i gang](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-055s/) — Stortinget – innstillinger · Innst. 55 S · _Bolig_
-- [Innstilling fra kommunal- og forvaltningskomiteen om Datatilsynets og Personvernnemndas årsrapportar for 2025](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-041s/) — Stortinget – innstillinger · Innst. 41 S
-- [Innstilling fra familie- og kulturkomiteen om representantforslag om regulering av prediksjonsmarkeder og styrket tilsyn](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-052s/) — Stortinget – innstillinger · Innst. 52 S
-- [Lovvedtak om endringer i tobakksskadeloven (endringer i gebyr- og avgiftssystemet og høyere strafferammer)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-001/) — Stortinget – lovvedtak · Lovvedtak 1 · _Skatt_
-- [Representantforslag om en nasjonal miljøfleksibilitetsordning](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200486) — Stortinget – høringer i komiteene
-- [Representantforslag om en mer fremtidsrettet havbruksnæring](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200488) — Stortinget – høringer i komiteene
-- [Representantforslag om å gjennomgå og modernisere norsk alkoholpolitikk](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200477) — Stortinget – høringer i komiteene
-- [Representantforslag om å få Luftambulansen tilbake i statlig regi](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200478) — Stortinget – høringer i komiteene
-- [Representantforslag om å omklassifisere Statkraft fra kategori 1 til kategori 2 i statens eierskapsforvaltning](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200479) — Stortinget – høringer i komiteene
-- [Grunnlovsforslag om endring i § 96 (om uavhengig påtalemyndighet)](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=100020) — Stortinget – høringer i komiteene
-- [Endringer i arbeidsmiljøloven (forskriftshjemmel om maskiner og annet arbeidsutstyr) og samtykke til godkjenning av EØS-komiteens beslutning nr. 171/2025 om innlemmelse i EØS-avtalen av forordning (EU) 2023/1230 om maskiner (S-delen)](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200503) — Stortinget – høringer i komiteene · _EU og EØS_
-- [Endringer i arbeidsmiljøloven (forskriftshjemmel om maskiner og annet arbeidsutstyr) og samtykke til godkjenning av EØS-komiteens beslutning nr. 171/2025 om innlemmelse i EØS-avtalen av forordning (EU) 2023/1230 om maskiner (L-delen)](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200508) — Stortinget – høringer i komiteene · _EU og EØS_
-- [Grunnlovsforslag om ny 112 a (om viltlevende marine ressurser)](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=100019) — Stortinget – høringer i komiteene
-- [Grunnlovsframlegg om ny § 120 b (om norsk som nasjonalt hovudspråk)](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=99386) — Stortinget – høringer i komiteene
-- [Representantforslag om en tryggere hverdag for syklister](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200497) — Stortinget – høringer i komiteene
-- [Grunnlovsforslag om endring i § 96 (om uavhengig offentlig påtale)](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=100035) — Stortinget – høringer i komiteene
-- [Grunnlovsforslag om ny § 112 a (om at de viltlevende marine ressursene tilhører fellesskapet og skal komme kystsamfunnene til gode)](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=100037) — Stortinget – høringer i komiteene
 
 ## Status for kildene
 
