@@ -106,8 +106,8 @@
  },
  {
   "navn": "Venstre",
-  "ok": true,
-  "feil": null
+  "ok": false,
+  "feil": "klarte ikke å lese strømmen (<unknown>:8:490: not well-formed (invalid token))"
  },
  {
   "navn": "KrF",

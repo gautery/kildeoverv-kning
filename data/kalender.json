@@ -1,35 +1,5 @@
 [
  {
-  "dato": "2026-12-02",
-  "tittel": "Eksport av laks, Tall for uke 48 2026",
-  "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
-  "temaer": []
- },
- {
-  "dato": "2026-12-02",
-  "tittel": "Utanrikshandel med tenester, Tall for 3. kvartal 2026",
-  "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utanrikshandel-med-tenester",
-  "temaer": []
- },
- {
-  "dato": "2026-12-02",
-  "tittel": "Alkoholomsetning, Tall for 3. kvartal 2026",
-  "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/varehandel/statistikk/alkoholomsetning",
-  "temaer": []
- },
- {
-  "dato": "2026-12-02",
-  "tittel": "Utenriksregnskap, Tall for 3. kvartal 2026",
-  "lenke": "https://www.ssb.no/utenriksokonomi/utenriksregnskap/statistikk/utenriksregnskap",
-  "temaer": []
- },
- {
-  "dato": "2026-12-02",
-  "tittel": "Utslipp fra norsk økonomisk aktivitet, Tall for 1990-2025",
-  "lenke": "https://www.ssb.no/natur-og-miljo/miljoregnskap/statistikk/utslipp-fra-norsk-okonomisk-aktivitet",
-  "temaer": []
- },
- {
   "dato": "2026-12-03",
   "tittel": "Overnattingar, Tall for oktober 2026",
   "lenke": "https://www.ssb.no/transport-og-reiseliv/reiseliv/statistikk/overnattingar",
@@ -221,14 +191,14 @@
  },
  {
   "dato": "2026-12-15",
-  "tittel": "Byggekostnadsindeks for røyrleggjararbeid i kontor- og forretningsbygg, Tall for november 2026",
-  "lenke": "https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-royrleggjararbeid-i-kontor-og-forretningsbygg",
+  "tittel": "Utenrikshandel med varer, Tall for november 2026",
+  "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer",
   "temaer": []
  },
  {
   "dato": "2026-12-15",
-  "tittel": "Utenrikshandel med varer, Tall for november 2026",
-  "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer",
+  "tittel": "Byggekostnadsindeks for røyrleggjararbeid i kontor- og forretningsbygg, Tall for november 2026",
+  "lenke": "https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-royrleggjararbeid-i-kontor-og-forretningsbygg",
   "temaer": []
  },
  {
@@ -289,20 +259,26 @@
  },
  {
   "dato": "2026-12-18",
+  "tittel": "Byggeaktivitet i strandsonen, Tall for 2025-2026",
+  "lenke": "https://www.ssb.no/natur-og-miljo/areal/statistikk/byggeaktivitet-i-strandsonen",
+  "temaer": []
+ },
+ {
+  "dato": "2026-12-18",
   "tittel": "Føretak, Tall for 2024",
   "lenke": "https://www.ssb.no/virksomheter-foretak-og-regnskap/virksomheter-og-foretak/statistikk/foretak",
   "temaer": []
  },
  {
   "dato": "2026-12-21",
-  "tittel": "Internasjonale reservar og valutalikviditet, Tall for november 2026",
-  "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
+  "tittel": "Trafikkulykker med personskade, Tall for november 2026",
+  "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
   "temaer": []
  },
  {
   "dato": "2026-12-21",
-  "tittel": "Trafikkulykker med personskade, Tall for november 2026",
-  "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
+  "tittel": "Internasjonale reservar og valutalikviditet, Tall for november 2026",
+  "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
   "temaer": []
  },
  {
