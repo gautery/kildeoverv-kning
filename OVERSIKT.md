@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 02.12.2026 kl. 09:58. Viser de siste 14 dagene (347 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 03.12.2026 kl. 12:29. Viser de siste 14 dagene (368 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -25,8 +25,44 @@ _Sist oppdatert 02.12.2026 kl. 09:58. Viser de siste 14 dagene (347 saker). ★ 
 ## Alt nytt, dag for dag
 
 
+### Torsdag 3. desember
+
+- [Utdanningsdirektoratet skal vurdere tilsynssaker ved skoler knyttet til Menigheten Samfundet og Det Almindelige Samfund på nytt](https://www.regjeringen.no/no/aktuelt/utdanningsdirektoratet-skal-vurdere-tilsynssaker-ved-skoler-knyttet-til-menigheten-samfundet-og-det-almindelige-samfund-pa-nytt/id3195628/) — Regjeringen
+- [Ein strategi som er lettare å lese](https://www.regjeringen.no/no/aktuelt/ein-strategi-som-er-lettare-a-lese/id3195669/) — Regjeringen
+- [Tildelingsbrev til universiteter og høyskoler 2027](https://www.regjeringen.no/no/dokumenter/tildelingsbrev-til-universiteter-og-hoyskoler-2027/id3195637/) — Regjeringen · Dokument · _Offentlige finanser_
+- [Lettlest strategi for likestilling av personer med funksjonsnedsettelser (2026-2032)](https://www.regjeringen.no/no/dokumenter/lettlest-strategi-for-likestilling-av-personer-med-funksjonsnedsettelser/id3195408/) — Regjeringen · Dokument
+- [Invitasjon til debatt: Ytringsberedskap – Hvordan sikre unges plass i ytringsrommet?](https://www.regjeringen.no/no/aktuelt/ytringsberedskap-hvordan-sikre-unges-plass-i-ytringsrommet/id3195388/) — Regjeringen
+- [Slår fast at norsk økonomi har et godt utgangspunkt](https://www.regjeringen.no/no/aktuelt/slar-fast-at-norsk-okonomi-har-et-godt-utgangspunkt/id3195665/) — Regjeringen
+- [Høring – forslag til endringer i gjødselregelverket – fosforbalansegjødsling](https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-gjodselregelverket-fosforbalansegjodsling/id3195590/) — Regjeringen · Høring
+- [Emilie Rød Markali](https://www.regjeringen.no/no/dep/hod/jobb-i-hod/ansatteintervju/emilie-rod-markali/id3081657/) — Regjeringen
+- [Høyring - om forskriftsreglar om visitasjon og undersøkingar i asylregistreringa](https://www.regjeringen.no/no/dokumenter/hoyring-om-forskriftsreglar-om-visitasjon-og-undersokingar-i-asylregistreringa/id3195638/) — Regjeringen · Dokument
+- [Finanstilsynets strategi mot 2030](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/finanstilsynets-strategi-mot-2030/) — Finanstilsynet
+- [Finansielt utsyn – desember 2026](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/finansielt-utsyn--desember-2026/) — Finanstilsynet · _Arbeid og trygd, Bolig_
+- [Høy yrkesdeltakelse blant mange norskfødte med innvandrerforeldre](https://www.ssb.no/befolkning/innvandrere/artikler/hoy-yrkesdeltakelse-blant-mange-norskfodte-med-innvandrerforeldre) — SSB · _Arbeid og trygd_
+- [Energifattigdom i Norge](https://www.ssb.no/energi-og-industri/energi/artikler/energifattigdom-i-norge) — SSB · _Ulikhet og fordeling, Energi og strøm_
+- [Husholdningene styrker sin finansielle stilling](https://www.ssb.no/nasjonalregnskap-og-konjunkturer/finansregnskap/statistikk/finansielle-sektorregnskaper/artikler/husholdningene-styrker-sin-finansielle-stilling) — SSB · _Ulikhet og fordeling_
+- [Auke i hotellovernattingar i oktober](https://www.ssb.no/transport-og-reiseliv/reiseliv/statistikk/overnattingar/artikler/auke-i-hotellovernattingar-i-oktober) — SSB
+- [Finansielle sektorregnskaper](https://www.ssb.no/nasjonalregnskap-og-konjunkturer/finansregnskap/statistikk/finansielle-sektorregnskaper) — SSB
+- [Overnattingar](https://www.ssb.no/transport-og-reiseliv/reiseliv/statistikk/overnattingar) — SSB
+- [Kostnadsindeks for buss](https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/kostnadsindeks-for-buss) — SSB
+- [Dokument 8:68 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-068s/) — Stortinget – representantforslag · _Bolig_
+- [Dokument 8:67 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-067s/) — Stortinget – representantforslag · _Velferd og privatisering_
+
 ### Onsdag 2. desember
 
+- [Sarpsborg kommune - innsigelse til detaljregulering for Kvartal 54 og 55A (Sefa)](https://www.regjeringen.no/no/dokumenter/sarpsborg-kommune-innsigelse-til-detaljregulering-for-kvartal-54-og-55a-sefa/id3195532/) — Regjeringen · Dokument · _Bolig_
+- [Godkjenner boliger i Sarpsborg](https://www.regjeringen.no/no/aktuelt/godkjenner-boliger-i-sarpsborg/id3195395/) — Regjeringen · _Bolig_
+- [Mer penger til sykehusene](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqOVNuaHpZOENFalNqZy1ENFRPMnFSdzdqUlU3UXQySkM4ZGg1dW82UllZVm5vdy15bVNmcjBpcXFTX0VQUFFoREF4bFFWYUVDVXZKODJJVGhPZlBTSXotSnhR?oc=5) — FrP
+- [Presseinvitasjon: Lansering av handlingsplan for digital omstilling i offentleg sektor](https://www.regjeringen.no/no/aktuelt/lansering-av-handlingsplan-for-digital-omstilling-i-offentleg-sektor/id3195588/) — Regjeringen
+- [Høyres ti grep for å få jernbanen på rett spor](https://hoyre.no/2026/12/02/hoyres-ti-grep-for-a-fa-jernbanen-pa-rett-spor/) — Høyre
+- [Norge gir 1,4 milliarder kroner i humanitær støtte til Ukraina](https://www.regjeringen.no/no/aktuelt/norge-gir-14-milliarder-kroner-i-humanitar-stotte-til-ukraina/id3195580/) — Regjeringen · _Energi og strøm_
+- [Statsråden møtte studenter fra hele landet](https://www.regjeringen.no/no/aktuelt/statsraden-motte-studenter-fra-hele-landet/id3195535/) — Regjeringen
+- [Unemployment by sex and age - monthly data (UNE_RT_M)](https://ec.europa.eu/eurostat/databrowser/product/page/UNE_RT_M) — Eurostat · Oppdaterte data · _Arbeid og trygd_
+- [Andrine Skodvin](https://www.regjeringen.no/no/dep/hod/jobb-i-hod/ansatteintervju/andrine-skodvin/id3081656/) — Regjeringen
+- [Nye handelsmoglegheiter i Brasil](https://www.regjeringen.no/no/aktuelt/nye-handelsmoglegheiter-i-brasil/id3195506/) — Regjeringen
+- [Høring - endringer i jernbaneloven m.fl. (sikkerhetsbestemmelser)](https://www.regjeringen.no/no/dokumenter/horing-endringer-i-jernbaneloven-m.fl.-sikkerhetsbestemmelser/id3195315/) — Regjeringen · Høring
+- [Vil styrke jernbanesikkerheten](https://www.regjeringen.no/no/aktuelt/vil-styrke-jernbanesikkerheten/id3195457/) — Regjeringen
+- [79 millioner kroner til forskning for et mer datadrevet forsvar](https://www.regjeringen.no/no/aktuelt/79-millioner-kroner-til-forskning-for-et-mer-datadrevet-forsvar/id3195485/) — Regjeringen
 - [Ein likestillingspolitikk i takt med tida. Likestilling for gutar og menn](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200538) — Stortinget – høringer i komiteene
 - [Representantforslag om å la kommunene selv regulere konsum av alkohol på offentlig sted](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200531) — Stortinget – høringer i komiteene
 - [Representantforslag om strengere regulering av kosmetiske inngrep og injeksjoner](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200532) — Stortinget – høringer i komiteene
@@ -37,6 +73,7 @@ _Sist oppdatert 02.12.2026 kl. 09:58. Viser de siste 14 dagene (347 saker). ★ 
 - [Representantforslag om en slankere og mer effektiv stat](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200512) — Stortinget – høringer i komiteene
 - [Endringer i arbeids- og velferdsforvaltningsloven (behandlingsansvar i arbeids- og velferdsforvaltningen)](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200558) — Stortinget – høringer i komiteene · _Velferd og privatisering_
 - [Representantforslag om å styrke nasjonal kapasitet til å oppdage og stanse uautorisert droneaktivitet](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200521) — Stortinget – høringer i komiteene
+- [Høyring i Europakommisjonen om revidert melding om offentleg støtte i form av garantiar](https://www.regjeringen.no/no/aktuelt/hoyring-i-europakommisjonen-om-ny-melding-om-offentleg-stotte-i-form-av-garantiar/id3195489/) — Regjeringen
 - [Noreg og Grønland einige om fiskerisamarbeid og kvotebytte for 2027](https://www.regjeringen.no/no/aktuelt/noreg-og-gronland-einige-om-fiskerisamarbeid-og-kvotebytte-for-2027/id3195486/) — Regjeringen
 - [Nye krav til måling og avregning av naturgass](https://www.regjeringen.no/no/aktuelt/nye-krav-til-maling-og-avregning-av-naturgass/id3195391/) — Regjeringen · _Energi og strøm_
 - [FrP foreslår Kenneth Svendsen til Nobelkomiteen](https://news.google.com/rss/articles/CBMif0FVX3lxTFBUbzlydzBCYjF5UHh0OGFXVW12a2E3QTFIcks2V2d2RGxhaFVKajdqWmtFZ0lBaExFX01pWWJRSGtKbk9sMzhvTUhXaTRyWUZRYmRrb1V6ZWduRXlEX2tMU296MkE3OEQ2WUxNMlN1OGdhWDQ4SzhQeGdBWDNtMUk?oc=5) — FrP
@@ -48,6 +85,10 @@ _Sist oppdatert 02.12.2026 kl. 09:58. Viser de siste 14 dagene (347 saker). ★ 
 - [Utanrikshandel med tenester](https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utanrikshandel-med-tenester) — SSB
 - [Alkoholomsetning](https://www.ssb.no/varehandel-og-tjenesteyting/varehandel/statistikk/alkoholomsetning) — SSB
 - [Noreg styrkjer innsatsen for fred i Colombia med 10 millionar kroner](https://www.regjeringen.no/no/aktuelt/noreg-styrkjer-innsatsen-for-fred-i-colombia-med-10-millionar-kroner/id3195468/) — Regjeringen · _Offentlige finanser_
+- [Dokument 8:66 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-066s/) — Stortinget – representantforslag
+- [Innstilling fra Stortingets presidentskap om Representantforslag fra stortingsrepresentantene Hege Bae Nyholt, Marie Sneve Martinussen, Seher Aydar og Mímir Kristjánsson om å avskaffe urimelige representantytelser](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-106s/) — Stortinget – innstillinger · Innst. 106 S
+- [Innstilling fra Stortingets presidentskap om oppnevning av riksvalgstyre for perioden 1. januar 2027 til 31. desember 2030](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-105s/) — Stortinget – innstillinger · Innst. 105 S
+- [Innstilling fra Stortingets presidentskap om oppnevning av vikar for sivilombudet](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-104s/) — Stortinget – innstillinger · Innst. 104 S
 
 ### Tirsdag 1. desember
 
@@ -390,29 +431,6 @@ _Sist oppdatert 02.12.2026 kl. 09:58. Viser de siste 14 dagene (347 saker). ★ 
 - [Trafikkulykker med personskade](https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade) — SSB
 - [Internasjonale reservar og valutalikviditet](https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet) — SSB
 - [Unemployment by sex and age - monthly data (UNE_RT_M)](https://ec.europa.eu/eurostat/databrowser/product/page/UNE_RT_M) — Eurostat · Oppdaterte data · _Arbeid og trygd_
-
-### Torsdag 19. november
-
-- [En boble er ikke den største KI-risikoen Oljefondet står overfor](https://www.langsikt.no/publikasjoner/en-boble-er-ikke-den-storste-ki-risikoen-oljefondet-star-overfor) — Langsikt · _Offentlige finanser_
-- [Enorme og målretta kutt i norsk matproduksjon](https://www.senterpartiet.no/aktuelt/enorme-og-malretta-kutt-i-norsk-matproduksjon) — Senterpartiet
-- [Konkurransetilsynet støttar informasjonsdeling mot økonomisk kriminalitet](https://konkurransetilsynet.no/konkurransetilsynet-stottar-informasjonsdeling-mot-okonomisk-kriminalitet/) — Konkurransetilsynet · _Markedsmakt og konkurranse_
-- [Høye energipriser løftet børsen](https://www.ssb.no/bank-og-finansmarked/verdipapirmarkeder/statistikk/verdipapirer/artikler/hoye-energipriser-loftet-borsen) — SSB · _Energi og strøm_
-- [Norske verdipapirfond](https://www.ssb.no/bank-og-finansmarked/verdipapirmarkeder/statistikk/verdipapirfond/artikler/status-norske-fond) — SSB
-- [Bedre resultat for livsforsikringsselskapene](https://www.ssb.no/bank-og-finansmarked/finansinstitusjoner-og-andre-finansielle-foretak/statistikk/livs-og-skadeforsikringsselskaper-regnskap/artikler/endring-i-resultat-for-forsikringsselskapene) — SSB
-- [Fortsatt mange med økonomiske vansker](https://www.ssb.no/sosiale-forhold-og-kriminalitet/levekar/statistikk/fattigdomsproblemer-levekarsundersokelsen/artikler/fortsatt-mange-med-okonomiske-vansker) — SSB
-- [Levekårsundersøkelsen EU-SILC 2026](https://www.ssb.no/sosiale-forhold-og-kriminalitet/levekar/artikler/levekarsundersokelsen-eu-silc-2026) — SSB · _EU og EØS_
-- [Helse og livskvalitet blant menn med lav inntekt](https://www.ssb.no/sosiale-forhold-og-kriminalitet/levekar/artikler/helse-og-livskvalitet-blant-menn-med-lav-inntekt) — SSB
-- [Verdipapirer](https://www.ssb.no/bank-og-finansmarked/verdipapirmarkeder/statistikk/verdipapirer) — SSB
-- [Verdipapirfond](https://www.ssb.no/bank-og-finansmarked/verdipapirmarkeder/statistikk/verdipapirfond) — SSB
-- [Livs- og skadeforsikringsselskaper, regnskap](https://www.ssb.no/bank-og-finansmarked/finansinstitusjoner-og-andre-finansielle-foretak/statistikk/livs-og-skadeforsikringsselskaper-regnskap) — SSB
-- [Sal av petroleumsprodukt og flytande biodrivstoff](https://www.ssb.no/energi-og-industri/olje-og-gass/statistikk/sal-av-petroleumsprodukt) — SSB
-- [Fattigdomsproblemer, levekårsundersøkelsen](https://www.ssb.no/sosiale-forhold-og-kriminalitet/levekar/statistikk/fattigdomsproblemer-levekarsundersokelsen) — SSB · _Ulikhet og fordeling_
-- [Representantforslag om strengere regulering av kosmetiske inngrep og injeksjoner](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-057s/) — Stortinget – representantforslag · Dokument 8:57 S
-- [Representantforslag om å la kommunene selv regulere konsum av alkohol på offentlig sted](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-058s/) — Stortinget – representantforslag · Dokument 8:58 S
-
-### Onsdag 18. november
-
-- [Advarer mot industridød](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hYzJxN1ZLcHFsU2FCeHVhdTZ0QWI4WUg2TXRNLVZacV95X3NnbjViWGdFazRvd2w3a0g2aVpJMzlaUVc5cE0xeEQzbWJSS2RNMlZ4UXg4RXdkSE1VUXY4?oc=5) — FrP
 
 ## Status for kildene
 

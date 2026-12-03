@@ -1,7 +1,493 @@
 {
- "oppdatert": "2026-12-02T08:57:58Z",
+ "oppdatert": "2026-12-03T11:29:16Z",
  "utvalgt": [],
  "saker": [
+  {
+   "id": "21dcdbe73aaf0340",
+   "tittel": "Utdanningsdirektoratet skal vurdere tilsynssaker ved skoler knyttet til Menigheten Samfundet og Det Almindelige Samfund på nytt",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/utdanningsdirektoratet-skal-vurdere-tilsynssaker-ved-skoler-knyttet-til-menigheten-samfundet-og-det-almindelige-samfund-pa-nytt/id3195628/",
+   "ingress": "Kunnskapsdepartementet opphever deler av Utdanningsdirektoratets vedtak i tilsynssaker ved fem skoler tilknyttet Menigheten Samfundet og Det Almindelige Samfund. Direktoratet skal nå vurdere om det er grunnlag for nye og mer konkrete pålegg.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-03T11:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "e44ba1effeebad70",
+   "tittel": "Ein strategi som er lettare å lese",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/ein-strategi-som-er-lettare-a-lese/id3195669/",
+   "ingress": "Regjeringa har laga ein kortare og enklare versjon av strategien for likestilling av personar med funksjonsnedsetting. Den lettlesne versjonen blei lansert 3. desember.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-03T10:20:16Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "a9b48a1726d3e669",
+   "tittel": "Tildelingsbrev til universiteter og høyskoler 2027",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/tildelingsbrev-til-universiteter-og-hoyskoler-2027/id3195637/",
+   "ingress": "Tildelingsbrevet er et av departementets sentrale styringsverktøy overfor underliggende virksomheter. Etter at Stortinget har behandlet statsbudsjettet, stiller departementet bevilgningene til disposisjon for den enkelte underliggende virksomhet gjennom tildelingsbrev.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Dokument",
+   "dato": "2026-12-03T10:15:15Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [
+    "Offentlige finanser"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "3e0170cd74ffe924",
+   "tittel": "Lettlest strategi for likestilling av personer med funksjonsnedsettelser (2026-2032)",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/lettlest-strategi-for-likestilling-av-personer-med-funksjonsnedsettelser/id3195408/",
+   "ingress": "Dette er en lettlest versjon av Strategi for likestilling av personer med funksjonsnedsettelse (2026–2032). Strategien er en plan for hva Arbeiderparti-regjeringen vil gjøre for å nå målet om et samfunn der alle kan være med. Den lettleste versjonen er kortere og har et enklere språk. Du trenger …",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Dokument",
+   "dato": "2026-12-03T10:14:29Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "645bf295e2a85050",
+   "tittel": "Invitasjon til debatt: Ytringsberedskap – Hvordan sikre unges plass i ytringsrommet?",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/ytringsberedskap-hvordan-sikre-unges-plass-i-ytringsrommet/id3195388/",
+   "ingress": "Hvilke utfordringer møter ungdom i ytringsrommet og hva kan vi gjøre med det?",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-03T10:05:21Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "b652adb5b7d6882b",
+   "tittel": "Slår fast at norsk økonomi har et godt utgangspunkt",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/slar-fast-at-norsk-okonomi-har-et-godt-utgangspunkt/id3195665/",
+   "ingress": "I ferske rapporter vurderer Det internasjonale valutafondet (IMF) norsk økonomi som motstandsdyktig i møte med en urolig verden, og at det finansielle systemet i Norge er robust.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-03T09:44:41Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "4f339f326cc3519e",
+   "tittel": "Høring – forslag til endringer i gjødselregelverket – fosforbalansegjødsling",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-gjodselregelverket-fosforbalansegjodsling/id3195590/",
+   "ingress": "Landbruks- og matdepartementet, Klima- og miljødepartementet og Helse- og omsorgsdepartementet sender med dette forslag til endringer i forskrift 29. januar 2025 nr. 115 om lagring og bruk av gjødsel mv. (gjødselbrukforskriften) på høring.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Høring",
+   "dato": "2026-12-03T09:15:08Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "a3550f89eaaf45ab",
+   "tittel": "Emilie Rød Markali",
+   "lenke": "https://www.regjeringen.no/no/dep/hod/jobb-i-hod/ansatteintervju/emilie-rod-markali/id3081657/",
+   "ingress": "",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-03T09:13:54Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "6b6af8c378af2a6c",
+   "tittel": "Høyring - om forskriftsreglar om visitasjon og undersøkingar i asylregistreringa",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/hoyring-om-forskriftsreglar-om-visitasjon-og-undersokingar-i-asylregistreringa/id3195638/",
+   "ingress": "Justis- og beredskapsdepartementet sender med dette på høyring forslag til endringar i utlendingsforskrifta.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Dokument",
+   "dato": "2026-12-03T08:59:45Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "03e069232e10f3b9",
+   "tittel": "Finanstilsynets strategi mot 2030",
+   "lenke": "https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/finanstilsynets-strategi-mot-2030/",
+   "ingress": "Finanstilsynet skal bidra til finansiell stabilitet og velfungerende markeder, slik at finansmarkedene fungerer godt for samfunnet. Vi har fastsatt en ny strategi fram mot 2030.",
+   "kilde": "Finanstilsynet",
+   "kategori": "Tilsyn",
+   "type": "",
+   "dato": "2026-12-03T07:37:36Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "71faf26493d93cda",
+   "tittel": "Finansielt utsyn – desember 2026",
+   "lenke": "https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/finansielt-utsyn--desember-2026/",
+   "ingress": "Norske finansforetak har tilfredsstillende soliditet og god lønnsomhet. I det norske finansielle systemet er høy husholdningsgjeld og høye bolig- og næringseiendomspriser fremdeles de viktigste sårbarhetene. Risikoen for finansiell ustabilitet internasjonalt har økt.",
+   "kilde": "Finanstilsynet",
+   "kategori": "Tilsyn",
+   "type": "",
+   "dato": "2026-12-03T07:15:10Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [
+    "Arbeid og trygd",
+    "Bolig"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "b8010a3fa7319f1e",
+   "tittel": "Høy yrkesdeltakelse blant mange norskfødte med innvandrerforeldre",
+   "lenke": "https://www.ssb.no/befolkning/innvandrere/artikler/hoy-yrkesdeltakelse-blant-mange-norskfodte-med-innvandrerforeldre",
+   "ingress": "Mange norskfødte med innvandrerforeldre har en relativt høy deltakelse i arbeidslivet, men det er til dels store forskjeller etter foreldrenes landbakgrunn. I flere grupper har kvinner en høyere yrkesdeltakelse enn menn med samme bakgrunn. En årsak er at utdanningsnivået gjennomgående er høyere …",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-03T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [
+    "Arbeid og trygd"
+   ],
+   "spor": "rapporter"
+  },
+  {
+   "id": "6149527dc99d467d",
+   "tittel": "Energifattigdom i Norge",
+   "lenke": "https://www.ssb.no/energi-og-industri/energi/artikler/energifattigdom-i-norge",
+   "ingress": "Energifattigdom er en tilstand der en husholdning ikke er i stand til å sikre seg tilstrekkelig energi til å oppnå et nødvendig nivå og en nødvendig kvalitet på energitjenester i hjemmet, for å dekke sine sosiale og materielle behov og opprettholde en anstendig levestandard og helse.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-03T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [
+    "Ulikhet og fordeling",
+    "Energi og strøm"
+   ],
+   "spor": "rapporter"
+  },
+  {
+   "id": "76e22c00bfcb14de",
+   "tittel": "Husholdningene styrker sin finansielle stilling",
+   "lenke": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/finansregnskap/statistikk/finansielle-sektorregnskaper/artikler/husholdningene-styrker-sin-finansielle-stilling",
+   "ingress": "Husholdningenes finansielle stilling er sterk ved utgangen av tredje kvartal 2026. Dette illustreres ved nettofordringsraten som økte til et nytt toppnivå. Økningen i formuen i siste kvartal skyldes gevinster og andre verdiendringer.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-03T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [
+    "Ulikhet og fordeling"
+   ],
+   "spor": "tall"
+  },
+  {
+   "id": "e468f874b961e47b",
+   "tittel": "Auke i hotellovernattingar i oktober",
+   "lenke": "https://www.ssb.no/transport-og-reiseliv/reiseliv/statistikk/overnattingar/artikler/auke-i-hotellovernattingar-i-oktober",
+   "ingress": "Det blei registrert nesten 2,3 millionar overnattingar ved norske hotell i oktober 2026, ein auke på 3,7 prosent frå oktober i fjor. Både norske og utanlandske hotellovernattingar bidrog til auken.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-03T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [],
+   "spor": "tall"
+  },
+  {
+   "id": "6d50e8b76c8efa6d",
+   "tittel": "Finansielle sektorregnskaper",
+   "lenke": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/finansregnskap/statistikk/finansielle-sektorregnskaper",
+   "ingress": "Statistikken viser de institusjonelle sektorenes finansielle eiendeler og gjeld til hverandre.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-03T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [],
+   "spor": "tall"
+  },
+  {
+   "id": "e72157520cc3e654",
+   "tittel": "Overnattingar",
+   "lenke": "https://www.ssb.no/transport-og-reiseliv/reiseliv/statistikk/overnattingar",
+   "ingress": "Statistikken omfattar overnattingar på hotell, hyttegrend, camping, vandrarheim og overnattingar i private fritidsbustader leigd via norsk formidlar.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-03T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [],
+   "spor": "tall"
+  },
+  {
+   "id": "6360d35afbee7249",
+   "tittel": "Kostnadsindeks for buss",
+   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/kostnadsindeks-for-buss",
+   "ingress": "Kostnadsindeksen for buss beskriver prisutviklingen til kostnadene knyttet til drift av buss.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-03T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [],
+   "spor": "tall"
+  },
+  {
+   "id": "ee22c22e9835d4ef",
+   "tittel": "Dokument 8:68 S (2026-2027) (Midlertidig)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-068s/",
+   "ingress": "Representantforslag fra stortingsrepresentantene Kathy Lie, Seher Aydar, Anne Lise Gjerstad Fredlund, Marian Hussein, Sunniva Holmås Eidsvoll, Mirell Høyer-Berntsen og Remi Sølvberg om trygge barneboliger",
+   "kilde": "Stortinget – representantforslag",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-03T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [
+    "Bolig"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "d618c244e0477946",
+   "tittel": "Dokument 8:67 S (2026-2027) (Midlertidig)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-067s/",
+   "ingress": "Representantforslag fra stortingsrepresentantene Ida Lindtveit Røse, Hans Edvard Askjer og Jorunn Gleditsch Lossius om et nasjonalt tilsyn av eldreomsorgen",
+   "kilde": "Stortinget – representantforslag",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-03T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [
+    "Velferd og privatisering"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "1078869be72a19a4",
+   "tittel": "Sarpsborg kommune - innsigelse til detaljregulering for Kvartal 54 og 55A (Sefa)",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/sarpsborg-kommune-innsigelse-til-detaljregulering-for-kvartal-54-og-55a-sefa/id3195532/",
+   "ingress": "Kommunal- og distriktsdepartementet godkjenner detaljregulering for Kvartal 54 og 55A (Sefa) i Sarpsborg kommune. Departementet legger vekt på at planen er i tråd med regionale og nasjonale føringer for samordnet bolig-, areal- og transportplanlegging med fortetting og høy utnyttelse nær Sarpsborg …",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Dokument",
+   "dato": "2026-12-02T13:30:21Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [
+    "Bolig"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "c3170d5d17610db5",
+   "tittel": "Godkjenner boliger i Sarpsborg",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/godkjenner-boliger-i-sarpsborg/id3195395/",
+   "ingress": "Kommunal- og distriktsdepartementet godkjenner detaljregulering for Kvartal 54 og 55A (Sefa) i Sarpsborg sentrum. Sarpsborg kommune kan nå gå videre med planene om å bygge omkring 95 nye boliger i området.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-02T13:30:00Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [
+    "Bolig"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "aea6d97a6b4b1e1b",
+   "tittel": "Mer penger til sykehusene",
+   "lenke": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqOVNuaHpZOENFalNqZy1ENFRPMnFSdzdqUlU3UXQySkM4ZGg1dW82UllZVm5vdy15bVNmcjBpcXFTX0VQUFFoREF4bFFWYUVDVXZKODJJVGhPZlBTSXotSnhR?oc=5",
+   "ingress": "",
+   "kilde": "FrP",
+   "kategori": "Parti",
+   "type": "",
+   "dato": "2026-12-02T13:29:00Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "cbc89dd358ed127d",
+   "tittel": "Presseinvitasjon: Lansering av handlingsplan for digital omstilling i offentleg sektor",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/lansering-av-handlingsplan-for-digital-omstilling-i-offentleg-sektor/id3195588/",
+   "ingress": "Regjeringa og KS lanserer ein ny handlingsplan for kompetanse for digital omstilling i offentleg sektor.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-02T12:31:49Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "e7f9f7e74c57d866",
+   "tittel": "Høyres ti grep for å få jernbanen på rett spor",
+   "lenke": "https://hoyre.no/2026/12/02/hoyres-ti-grep-for-a-fa-jernbanen-pa-rett-spor/",
+   "ingress": "Innlegget Høyres ti grep for å få jernbanen på rett spor dukket først opp på Høyre .",
+   "kilde": "Høyre",
+   "kategori": "Parti",
+   "type": "",
+   "dato": "2026-12-02T12:03:00Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "1f22b68118318b9f",
+   "tittel": "Norge gir 1,4 milliarder kroner i humanitær støtte til Ukraina",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/norge-gir-14-milliarder-kroner-i-humanitar-stotte-til-ukraina/id3195580/",
+   "ingress": "Russiske angrep har rammet Ukrainas energi- og vannforsyning hardt før vinteren. Norge gir nå 1,4 milliarder kroner gjennom Nansen-programmet til humanitær hjelp i Ukraina og Moldova. Pengene skal blant annet gå til varme, husly, vann, mat, helsehjelp og beskyttelse.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-02T11:57:36Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [
+    "Energi og strøm"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "0da237a098500270",
+   "tittel": "Statsråden møtte studenter fra hele landet",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/statsraden-motte-studenter-fra-hele-landet/id3195535/",
+   "ingress": "Det ble gode samtaler med studentledere om kunstig intelligens og tilstedeværelse på campus da forsknings - og høyere utdanningsminister Eileen Fugelsnes inviterte til Studentpolitisk toppmøte.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-02T11:09:03Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "5be2006e1a5573af",
+   "tittel": "Unemployment by sex and age - monthly data (UNE_RT_M)",
+   "lenke": "https://ec.europa.eu/eurostat/databrowser/product/page/UNE_RT_M",
+   "ingress": "Eurostat-datasett UNE_RT_M har fått nye tall.",
+   "kilde": "Eurostat",
+   "kategori": "Statistikk",
+   "type": "Oppdaterte data",
+   "dato": "2026-12-02T11:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [
+    "Arbeid og trygd"
+   ],
+   "spor": "tall"
+  },
+  {
+   "id": "9b87026f27c4b2c8",
+   "tittel": "Andrine Skodvin",
+   "lenke": "https://www.regjeringen.no/no/dep/hod/jobb-i-hod/ansatteintervju/andrine-skodvin/id3081656/",
+   "ingress": "",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-02T09:40:38Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "f871d65dc6226a27",
+   "tittel": "Nye handelsmoglegheiter i Brasil",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/nye-handelsmoglegheiter-i-brasil/id3195506/",
+   "ingress": "Statssekretær Astrid Bergmål i UD besøkte Rio de Janeiro ein månad etter at frihandelsavtalen med Brasil tok til å gjelde. Der møtte ho norske og brasilianske næringslivsaktørar som nyt godt av handelssamarbeidet, og fekk smake ekte julebacalao laga av norsk torsk.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-02T09:18:27Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "f66d93413b013068",
+   "tittel": "Høring - endringer i jernbaneloven m.fl. (sikkerhetsbestemmelser)",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/horing-endringer-i-jernbaneloven-m.fl.-sikkerhetsbestemmelser/id3195315/",
+   "ingress": "Samferdselsdepartementet sender med dette på høring et forslag til endringer i jernbaneloven, jernbaneundersøkelsesloven og COTIF-loven. Disse lovendringene skal tilrettelegge for å styrke det forebyggende sikkerhetsarbeidet på jernbanen.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Høring",
+   "dato": "2026-12-02T09:00:26Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "75b81ee31d162288",
+   "tittel": "Vil styrke jernbanesikkerheten",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/vil-styrke-jernbanesikkerheten/id3195457/",
+   "ingress": "Samferdselsdepartementet har sendt et forslag på høring om endringer i jernbaneloven, jernbaneundersøkelsesloven og COTIF-loven. Forslaget går særlig ut på å styrke sikkerhetsbestemmelsene i jernbanelovgivningen, i tillegg til å sikre en ryddig prosess rundt fjerning av usikrede planoverganger.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-02T09:00:25Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "867c95235cd654d5",
+   "tittel": "79 millioner kroner til forskning for et mer datadrevet forsvar",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/79-millioner-kroner-til-forskning-for-et-mer-datadrevet-forsvar/id3195485/",
+   "ingress": "Aktører fra forsvarssektoren skal samarbeide med forskere, bedrifter og andre samfunnsaktører om nye løsninger som gjør det mulig å bruke og dele data tryggere og mer effektivt.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-02T09:00:13Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
   {
    "id": "2e4b5585c63207de",
    "tittel": "Ein likestillingspolitikk i takt med tida. Likestilling for gutar og menn",
@@ -143,6 +629,20 @@
    "dato": "2026-12-02T08:57:58Z",
    "viktig": false,
    "funnet": "2026-12-02T08:57:58Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "5853cbc1428efe9a",
+   "tittel": "Høyring i Europakommisjonen om revidert melding om offentleg støtte i form av garantiar",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/hoyring-i-europakommisjonen-om-ny-melding-om-offentleg-stotte-i-form-av-garantiar/id3195489/",
+   "ingress": "",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-02T08:57:53Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
    "temaer": [],
    "spor": "lopende"
   },
@@ -302,6 +802,65 @@
    "temaer": [
     "Offentlige finanser"
    ],
+   "spor": "lopende"
+  },
+  {
+   "id": "b7d3fad6bd66eb75",
+   "tittel": "Dokument 8:66 S (2026-2027) (Midlertidig)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-066s/",
+   "ingress": "Representantforslag fra stortingsrepresentantene Erlend Wiborg, Bård Hoksrud, Frank Edvard Sve, May Helen Hetland Ervik, Liv Gustavsen og Ingunn Skogmo-Nordvang om å sikre pendlerparkering ved nye Moss stasjon og ved jernbanestasjoner i hele landet",
+   "kilde": "Stortinget – representantforslag",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-02T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "df83c4ecc0a2edd9",
+   "tittel": "Innstilling fra Stortingets presidentskap om Representantforslag fra stortingsrepresentantene Hege Bae Nyholt, Marie Sneve Martinussen, Seher Aydar og Mímir Kristjánsson om å avskaffe urimelige representantytelser",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-106s/",
+   "ingress": "Innstilling fra Stortingets presidentskap om Representantforslag fra stortingsrepresentantene Hege Bae Nyholt, Marie Sneve Martinussen, Seher Aydar og Mímir Kristjánsson om å avskaffe urimelige representantytelser",
+   "kilde": "Stortinget – innstillinger",
+   "kategori": "Storting",
+   "type": "Innst. 106 S",
+   "dato": "2026-12-02T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "dokument": "Innst. 106 S (2026-2027)",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "fb7715dc2bb11ad2",
+   "tittel": "Innstilling fra Stortingets presidentskap om oppnevning av riksvalgstyre for perioden 1. januar 2027 til 31. desember 2030",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-105s/",
+   "ingress": "Innstilling fra Stortingets presidentskap om oppnevning av riksvalgstyre for perioden 1. januar 2027 til 31. desember 2030",
+   "kilde": "Stortinget – innstillinger",
+   "kategori": "Storting",
+   "type": "Innst. 105 S",
+   "dato": "2026-12-02T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "dokument": "Innst. 105 S (2026-2027)",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "fad4b619d14370a8",
+   "tittel": "Innstilling fra Stortingets presidentskap om oppnevning av vikar for sivilombudet",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-104s/",
+   "ingress": "Innstilling fra Stortingets presidentskap om oppnevning av vikar for sivilombudet",
+   "kilde": "Stortinget – innstillinger",
+   "kategori": "Storting",
+   "type": "Innst. 104 S",
+   "dato": "2026-12-02T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-03T11:29:16Z",
+   "dokument": "Innst. 104 S (2026-2027)",
+   "temaer": [],
    "spor": "lopende"
   },
   {
@@ -11459,24 +12018,6 @@
  ],
  "kalender": [
   {
-   "dato": "2026-12-03",
-   "tittel": "Overnattingar, Tall for oktober 2026",
-   "lenke": "https://www.ssb.no/transport-og-reiseliv/reiseliv/statistikk/overnattingar",
-   "temaer": []
-  },
-  {
-   "dato": "2026-12-03",
-   "tittel": "Kostnadsindeks for buss, Tall for 3. kvartal 2026",
-   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/kostnadsindeks-for-buss",
-   "temaer": []
-  },
-  {
-   "dato": "2026-12-03",
-   "tittel": "Finansielle sektorregnskaper, Tall for 3. kvartal 2026",
-   "lenke": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/finansregnskap/statistikk/finansielle-sektorregnskaper",
-   "temaer": []
-  },
-  {
    "dato": "2026-12-04",
    "tittel": "Rekneskap for ikkje-finansielle føretaks utanlandsfinansiering, Tall for 3. kvartal 2026",
    "lenke": "https://www.ssb.no/virksomheter-foretak-og-regnskap/regnskap/statistikk/rekneskap-for-ikkje-finansielle-foretaks-utanlandsfinansiering",
@@ -11490,26 +12031,26 @@
   },
   {
    "dato": "2026-12-04",
-   "tittel": "Farlig avfall, Tall for 2025",
-   "lenke": "https://www.ssb.no/natur-og-miljo/avfall/statistikk/farlig-avfall",
-   "temaer": []
-  },
-  {
-   "dato": "2026-12-04",
    "tittel": "Avfallsregnskapet, Tall for 2025",
    "lenke": "https://www.ssb.no/natur-og-miljo/avfall/statistikk/avfallsregnskapet",
    "temaer": []
   },
   {
-   "dato": "2026-12-07",
-   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for oktober 2026",
-   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
+   "dato": "2026-12-04",
+   "tittel": "Farlig avfall, Tall for 2025",
+   "lenke": "https://www.ssb.no/natur-og-miljo/avfall/statistikk/farlig-avfall",
    "temaer": []
   },
   {
    "dato": "2026-12-07",
    "tittel": "Omsetning i olje og gass, industri, bergverk og kraftforsyning , Tall for oktober 2026",
    "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/omsetning-i-olje-og-gass-industri-bergverk-og-kraftforsyning",
+   "temaer": []
+  },
+  {
+   "dato": "2026-12-07",
+   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for oktober 2026",
+   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
    "temaer": []
   },
   {
@@ -11650,14 +12191,14 @@
   },
   {
    "dato": "2026-12-15",
-   "tittel": "Utenrikshandel med varer, Tall for november 2026",
-   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer",
+   "tittel": "Byggekostnadsindeks for røyrleggjararbeid i kontor- og forretningsbygg, Tall for november 2026",
+   "lenke": "https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-royrleggjararbeid-i-kontor-og-forretningsbygg",
    "temaer": []
   },
   {
    "dato": "2026-12-15",
-   "tittel": "Byggekostnadsindeks for røyrleggjararbeid i kontor- og forretningsbygg, Tall for november 2026",
-   "lenke": "https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-royrleggjararbeid-i-kontor-og-forretningsbygg",
+   "tittel": "Utenrikshandel med varer, Tall for november 2026",
+   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer",
    "temaer": []
   },
   {
@@ -11730,14 +12271,14 @@
   },
   {
    "dato": "2026-12-21",
-   "tittel": "Trafikkulykker med personskade, Tall for november 2026",
-   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
+   "tittel": "Internasjonale reservar og valutalikviditet, Tall for november 2026",
+   "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
    "temaer": []
   },
   {
    "dato": "2026-12-21",
-   "tittel": "Internasjonale reservar og valutalikviditet, Tall for november 2026",
-   "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
+   "tittel": "Trafikkulykker med personskade, Tall for november 2026",
+   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
    "temaer": []
   },
   {
