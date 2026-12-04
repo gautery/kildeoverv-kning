@@ -1,9 +1,11 @@
 # Kildeovervåkning
 
-_Sist oppdatert 04.12.2026 kl. 08:53. Viser de siste 14 dagene (397 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 04.12.2026 kl. 17:58. Viser de siste 14 dagene (412 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
+- **[Prop. 33 L (2026–2027) - Lov om beskyttelse av norsk forsvarsteknologi (forsvarsteknologiloven)](https://www.regjeringen.no/no/dokumenter/prop.-33-l-20262027/id3195440/)** – Proposisjon, 04.12
+- **[Prop. 30 L (2026–2027) - Endringer i vassdragsreguleringsloven og vannfallrettighetsloven (felles konsesjonskraftpris)](https://www.regjeringen.no/no/dokumenter/prop.-30-l-20262027/id3195492/)** – Proposisjon, 04.12
 - **[Prop. 32 L (2026–2027) - Endringer i arbeids- og velferdsforvaltningsloven (behandlingsansvar i arbeids- og velferdsforvaltningen)](https://www.regjeringen.no/no/dokumenter/prop.-32-l-20262027/id3194838/)** – Proposisjon, 27.11
 - **[Prop. 31 LS (2026–2027) - Lov om felleseuropeisk individuelt pensjonsprodukt (PEPP-loven) og samtykke til godkjenning av EØS-komiteens beslutning nr. 71/2024 om innlemmelse i EØS-avtalen av forordning (EU) 2019/1238](https://www.regjeringen.no/no/dokumenter/prop.-31-ls-20262027/id3194784/)** – Proposisjon, 27.11
 - **[Prop. 28 S (2026–2027) - Ny saldering av statsbudsjettet 2026](https://www.regjeringen.no/no/dokumenter/prop.-28-s-20262027/id3194960/)** – Proposisjon, 27.11
@@ -27,6 +29,33 @@ _Sist oppdatert 04.12.2026 kl. 08:53. Viser de siste 14 dagene (397 saker). ★ 
 
 ### Fredag 4. desember
 
+- [Idretts-ildsjeler fra hele landet deltok på mottakelse](https://www.regjeringen.no/no/aktuelt/idretts-ildsjeler-fra-hele-landet-deltokpa-mottakelse/id3195928/) — Regjeringen
+- [Arbeidet med kvantesikker kryptografi må prioriteres](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/arbeidet-med-kvantesikker-kryptografi-ma-prioriteres/) — Finanstilsynet
+- [Rammeplanen for ingeniørutdanningen beholdes](https://www.regjeringen.no/no/aktuelt/rammeplanen-for-ingeniorutdanningen-beholdes/id3195927/) — Regjeringen
+- [Høring - forslag til endring i forskrift om forenklet forelegg i vegtrafikk-saker - oppjustering av bøtesatser - lavere bøtesatser for mindreårige mv.](https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endring-i-forskrift-om-forenklet-forelegg-i-vegtrafikk-saker-oppjustering-av-botesatser-lavere-botesatser-for-mindrearige-mv/id3195829/) — Regjeringen · Høring
+- [Utenrikspolitisk kavalkade: Hva preget verden i 2026 – og hva venter oss i 2027?](https://www.regjeringen.no/no/aktuelt/hva-preget-verden-i-2026-og-hva-venter-oss-i-2027/id3195882/) — Regjeringen
+- [Nye kontrakter: Posten og Helthjem skal levere aviser i distriktet](https://www.regjeringen.no/no/aktuelt/nye-kontrakter-posten-og-helthjem-skal-levere-aviser-i-distriktet/id3195818/) — Regjeringen · _Velferd og privatisering_
+- [Tale ved Nordlyskonferansen i Harstad](https://www.regjeringen.no/no/aktuelt/nordlyskonferansen-i-harstad/id3195841/) — Regjeringen
+- [Vil gjøre det vanskeligere å være ung kriminell](https://hoyre.no/2026/12/04/vil-gjore-det-vanskeligere-a-vaere-ung-kriminell/) — Høyre
+- [Høring - forslag til endringer i gjeldsinformasjonsloven og gjeldsinformasjonsforskriften](https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-gjeldsinformasjonsloven-og-gjeldsinformasjonsforskriften-endringer-i-bruken-av-gjeldsopplysninger/id3195787/) — Regjeringen · Høring
+- [Høyring av endringar i gjeldsinformasjonslova: Vil endre lova for å hindre misbruk av gjeldsinformasjon](https://www.regjeringen.no/no/aktuelt/vil-endre-lova-for-a-hindre-misbruk-av-gjeldsinformasjon/id3195826/) — Regjeringen
+- [Vernar 16 skogområde i Trøndelag og Nordland](https://www.regjeringen.no/no/aktuelt/vernar-16-skogomrade-i-trondelag-og-nordland/id3195836/) — Regjeringen
+- [Kommunene kan innføre cruiseavgift](https://www.regjeringen.no/no/aktuelt/kommunene-kan-innfore-cruiseavgift/id3195815/) — Regjeringen · _Skatt_
+- [Fastsettelse av forskrift om kommunal cruiseavgift (cruiseavgiftsforskriften)](https://www.regjeringen.no/no/dokumenter/fastsettelse-av-forskrift-om-kommunal-cruiseavgift-cruiseavgiftsforskriften/id3195820/) — Regjeringen · Dokument · _Skatt_
+- [Fastsetting og endring av forskrifter om vern av tolv skogområder i Trøndelag fylke og fire skogområder i Nordland fylke](https://www.regjeringen.no/no/dokumenter/fastsetting-og-endring-av-forskrifter-om-vern-av-tolv-skogomrader-i-trondelag-fylke-og-fire-skogomrader-i-nordland-fylke/id3195728/) — Regjeringen · Dokument
+- ★ [Prop. 33 L (2026–2027) - Lov om beskyttelse av norsk forsvarsteknologi (forsvarsteknologiloven)](https://www.regjeringen.no/no/dokumenter/prop.-33-l-20262027/id3195440/) — Regjeringen · Proposisjon
+- ★ [Prop. 30 L (2026–2027) - Endringer i vassdragsreguleringsloven og vannfallrettighetsloven (felles konsesjonskraftpris)](https://www.regjeringen.no/no/dokumenter/prop.-30-l-20262027/id3195492/) — Regjeringen · Proposisjon · _Energi og strøm_
+- [Lik pris på konsesjonskraft for alle vasskraftkommunar](https://www.regjeringen.no/no/aktuelt/lik-pris-pa-konsesjonskraft-for-alle-vasskraftkommunar/id3195810/) — Regjeringen · _Energi og strøm_
+- [Regjeringen foreslår ny lov om beskyttelse av norsk forsvarsteknologi](https://www.regjeringen.no/no/aktuelt/regjeringen-foreslar-ny-lov-om-beskyttelse-av-norsk-forsvarsteknologi/id3195780/) — Regjeringen
+- [Krever strakstiltak for togmangelen](https://www.regjeringen.no/no/aktuelt/krever-strakstiltak-for-togmangelen/id3195821/) — Regjeringen
+- [Milla Skaug Ødegaard utnevnt til ny statssekretær i Utenriksdepartementet](https://www.regjeringen.no/no/aktuelt/milla-skaug-odegaard-utnevnt-til-ny-statssekretar-i-utenriksdepartementet/id3195781/) — Regjeringen
+- [Eivind Vad Petersson utnevnt til ny statssekretær i Forsvarsdepartementet](https://www.regjeringen.no/no/aktuelt/eivind-vad-petersson-utnevnt-til-ny-statssekretar-i-forsvarsdepartementet/id3195795/) — Regjeringen
+- [Offisielt fra statsråd 4. desember 2026](https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-4.-desember-2026/id3195786/) — Regjeringen · _Skatt_
+- [Endringar blant statssekretærane](https://www.regjeringen.no/no/aktuelt/endringar-blant-statssekretarane18/id3195789/) — Regjeringen
+- [Mer penger til vaksiner og medisiner](https://news.google.com/rss/articles/CBMicEFVX3lxTE96X2tucFRHQjc3U194eFN3Tk9EWjB1dmxtdzdvS2x1MnJfSWphcTVyZWhwVHhJQWpQbkFxR0Y0aGhSUFJzS0VBaUgyeF96eEpPN1J2em8yNGZ2YXQ1cDZtMTVIRmdiVXhxcHppU3pNX0U?oc=5) — FrP
+- [Ny strategi peker ut retningen for energiforskningen mot 2050](https://www.regjeringen.no/no/aktuelt/ny-strategi-peker-ut-retningen-for-energiforskningen-mot-2050/id3195806/) — Regjeringen · _Energi og strøm_
+- [Nå går startskuddet for Statens arkitekturpris 2027](https://www.regjeringen.no/no/aktuelt/na-gar-startskuddet-for-statens-arkitekturpris-2027/id3195721/) — Regjeringen · _Markedsmakt og konkurranse_
+- [Samlet i Oslo til toppmøte om sikkerheten i verdensrommet](https://www.regjeringen.no/no/aktuelt/samlet-i-oslo-til-toppmote-om-sikkerheten-i-verdensrommet/id3195664/) — Regjeringen
 - [Framleis stabile utslepp frå jordbruket i 2025](https://www.ssb.no/jord-skog-jakt-og-fiskeri/jordbruk/artikler/framleis-stabile-utslepp-fra-jordbruket-i-2025) — SSB
 - [Nedgang i byggavfallsmengden i 2025](https://www.ssb.no/natur-og-miljo/avfall/statistikk/avfall-fra-byggeaktivitet/artikler/nedgang-i-byggavfallsmengden-i-2025) — SSB
 - [Økning i avfallsmengden i 2025](https://www.ssb.no/natur-og-miljo/avfall/statistikk/avfallsregnskapet/artikler/okning-i-avfallsmengden-i-2025) — SSB
@@ -133,6 +162,7 @@ _Sist oppdatert 04.12.2026 kl. 08:53. Viser de siste 14 dagene (397 saker). ★ 
 ### Tirsdag 1. desember
 
 - [Statsministerens tale i forbindelse med grunnsteinnedleggelse for nye omsorgsboliger på Nyli](https://www.regjeringen.no/no/aktuelt/statsministerens-tale-i-forbindelse-med-grunnsteinnedleggelse-for-nye-omsorgsboliger-pa-nyli-i-arendal/id3195476/) — Regjeringen · _Bolig_
+- [FrP får gjennomslag for halverte bompenger på E39](https://news.google.com/rss/articles/CBMiggFBVV95cUxPcDJjUlVkNHBFVlljaHRCSXMwczFOY2xKZnJWb1ZtYW9aa2ppOFIxVXp3ZV82eUdrYWpKb2ZFSURfTTNGbTNuVjJMMUFkcmVkREpZRjNDNmdhQ2t1UjhxZUtraEJPNjdMQTNmMXlMeXR3YWtHWXBZcnNmeEtvVFhaY2dR?oc=5) — FrP
 - [Endringer i Omstillingskommisjonens sammensetning](https://www.regjeringen.no/no/aktuelt/endringer-i-omstillingskommisjonens-sammensetning/id3195367/) — Regjeringen
 - [Tvungen lønnsnemnd i arbeidskonflikten mellom Fagforbundet og NHO Geneo](https://www.regjeringen.no/no/aktuelt/tvungen-lonnsnemd-i-arbeidskonflikten-mellom-fagforbundet-og-nho-geneo/id3195433/) — Regjeringen · _Arbeid og trygd_
 - [Regjeringen vil doble drivstofflagrene](https://www.regjeringen.no/no/aktuelt/regjeringen-vil-doble-drivstofflagrene/id3195432/) — Regjeringen
@@ -447,22 +477,6 @@ _Sist oppdatert 04.12.2026 kl. 08:53. Viser de siste 14 dagene (397 saker). ★ 
 
 - [Utviklingsministeren: Situasjonen i Jemen er kraftig forverret](https://www.regjeringen.no/no/aktuelt/utviklingsministeren-situasjonen-i-jemen-er-kraftig-forverret/id3194227/) — Regjeringen
 - [Unemployment by sex and age - monthly data (UNE_RT_M)](https://ec.europa.eu/eurostat/databrowser/product/page/UNE_RT_M) — Eurostat · Oppdaterte data · _Arbeid og trygd_
-
-### Fredag 20. november
-
-- [Regjeringen foreslår utvidet adgang til bruk av tvangsmidler i saker som berører nasjonale interesser](https://www.regjeringen.no/no/aktuelt/regjeringen-foreslar-utvidede-tvangsmidler-i-sikkerhetssaker/id3194226/) — Regjeringen
-- [Nå skal Fagskulen Vestland og Høgskulen på Vestlandet samles på Kronstad](https://www.regjeringen.no/no/aktuelt/na-skal-fagskulen-vestland-og-hogskulen-pa-vestlandet-samles-pa-kronstad/id3194237/) — Regjeringen
-- [Høring - forslag til endringer i folketrygdloven mv. – utstedelse av legeerklæring mv.](https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-folketrygdloven-mv.-utstedelse-av-legeerklaring-mv/id3193969/) — Regjeringen · Høring · _Arbeid og trygd_
-- [Et viktig skritt på veien mot ny sykmeldingsløsning](https://www.regjeringen.no/no/aktuelt/et-viktig-skritt-pa-veien-mot-ny-sykmeldingslosning/id3194250/) — Regjeringen · _Arbeid og trygd_
-- [Åpner for GMO-råvarer i fiskefôr](https://www.regjeringen.no/no/aktuelt/apner-for-gmo-ravarer-i-fiskefor/id3194236/) — Regjeringen · _EU og EØS_
-- [GI-08/2026 - Revidert instruks om advokaters adgang til å være til stede mv. ved fremstilling for hjemlandets myndigheter i utlendingssaker](https://www.regjeringen.no/no/dokumenter/gi-082026-revidert-instruks-om-advokaters-adgang-til-a-vare-til-stede-mv.-ved-fremstilling-for-hjemlandets-myndigheter-i-utlendingssaker/id3194218/) — Regjeringen · Dokument
-- [Endring i spesialistforskriften for leger](https://www.regjeringen.no/no/aktuelt/endring-i-spesialistforskriften-for-leger/id3194232/) — Regjeringen
-- [GI-10/2026 - Instruks til Utlendingsdirektoratet om innkvartering av asylsøkere](https://www.regjeringen.no/no/dokumenter/gi-102026-instruks-til-utlendingsdirektoratet-om-innkvartering-av-asylsokere/id3194213/) — Regjeringen · Dokument
-- [Forslag om endringer i forskrift til tilskuddsordning for kriminalitetsforebygging sendes på høring](https://www.regjeringen.no/no/aktuelt/forslag-om-endringer-i-forskrift-til-tilskuddsordning-for-kriminalitetsforebygging-sendes-pa-horing/id3194151/) — Regjeringen
-- [Vi er i ferd med å miste kontrollen over KI](https://www.langsikt.no/publikasjoner/vi-er-i-ferd-med-a-miste-kontrollen-over-ki) — Langsikt
-- [KrFs alternative statsbudsjett for 2027](https://krf.no/nyheter/krfs-alternative-statsbudsjett-for-2027/) — KrF · _Offentlige finanser_
-- [Problemene med skjema KRT-1004 Egenmelding fra regnskapsforetak er nå løst](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/problemene-med-skjema-krt-1004-egenmelding-fra-regnskapsforetak-er-na-lost/) — Finanstilsynet
-- [Invitasjon: Fagseminar og presentasjon av Finansielt utsyn 3. desember 2026](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/invitasjon-fagseminar-og-presentasjon-av-finansielt-utsyn-3.-desember-2026) — Finanstilsynet
 
 ## Status for kildene
 
