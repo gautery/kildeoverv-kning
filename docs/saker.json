@@ -1,7 +1,398 @@
 {
- "oppdatert": "2026-12-03T11:29:16Z",
+ "oppdatert": "2026-12-04T07:52:28Z",
  "utvalgt": [],
  "saker": [
+  {
+   "id": "00556aafdb0a250c",
+   "tittel": "Framleis stabile utslepp frå jordbruket i 2025",
+   "lenke": "https://www.ssb.no/jord-skog-jakt-og-fiskeri/jordbruk/artikler/framleis-stabile-utslepp-fra-jordbruket-i-2025",
+   "ingress": "I 2025 stod jordbrukssektoren for om lag 10 prosent av dei samla klimagassutsleppa i Noreg, tilsvarande 4,4 millionar tonn CO₂-ekvivalentar. Dette var ein nedgang på 10 prosent frå 1990 og ei svak auke på 0,7 prosent samanlikna med året før.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-04T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [],
+   "spor": "rapporter"
+  },
+  {
+   "id": "f72c9867cb232d38",
+   "tittel": "Nedgang i byggavfallsmengden i 2025",
+   "lenke": "https://www.ssb.no/natur-og-miljo/avfall/statistikk/avfall-fra-byggeaktivitet/artikler/nedgang-i-byggavfallsmengden-i-2025",
+   "ingress": "I 2025 viser tallene at 1,7 millioner tonn avfall ble generert fra nybygging, rehabilitering og riving. Dette utgjør en nedgang på omtrent 6 prosent sammenlignet med 2024.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-04T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [],
+   "spor": "tall"
+  },
+  {
+   "id": "277e9e1a4dcd2128",
+   "tittel": "Økning i avfallsmengden i 2025",
+   "lenke": "https://www.ssb.no/natur-og-miljo/avfall/statistikk/avfallsregnskapet/artikler/okning-i-avfallsmengden-i-2025",
+   "ingress": "Den totale avfallsmengden i 2025 var på 11,4 millioner tonn, en økning på nesten fire prosent fra 2024. Industri og vann, avløp- og renovasjonsvirksomhet bidrar mest til økningen.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-04T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [],
+   "spor": "tall"
+  },
+  {
+   "id": "a272d4bdda06373a",
+   "tittel": "Mesteparten av farlig avfall går til deponering",
+   "lenke": "https://www.ssb.no/natur-og-miljo/avfall/statistikk/farlig-avfall/artikler/mesteparten-av-farlig-avfall-gar-til-deponering",
+   "ingress": "I 2025 ble det levert 1,86 millioner tonn farlig avfall til godkjent behandling, av disse ble 1,13 millioner tonn eller nær tre fjerdedeler sluttbehandlet – i hovedsak deponerte mengder.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-04T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [],
+   "spor": "tall"
+  },
+  {
+   "id": "68b9d1d2ec4992e4",
+   "tittel": "Grønnere veitrafikk",
+   "lenke": "https://www.ssb.no/natur-og-miljo/forurensning-og-klima/artikler/gronnere-veitrafikk",
+   "ingress": "Klimatiltak i veitrafikken har bidratt til reduserte utslipp av klimagasser. Uten kjøretøy på strøm og biodrivstoff ville klimagassutslippene i veitrafikken vært 51 prosent høyere i 2025.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-04T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [
+    "Energi og strøm"
+   ],
+   "spor": "rapporter"
+  },
+  {
+   "id": "ed40a7d6a177913a",
+   "tittel": "Rekneskap for ikkje-finansielle føretaks utanlandsfinansiering",
+   "lenke": "https://www.ssb.no/virksomheter-foretak-og-regnskap/regnskap/statistikk/rekneskap-for-ikkje-finansielle-foretaks-utanlandsfinansiering",
+   "ingress": "Statistikken viser norske ikkje-finansielle føretaks eiendeler og gjeld i utlandet.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-04T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [],
+   "spor": "tall"
+  },
+  {
+   "id": "a2f4bfead5bbb48c",
+   "tittel": "Avfallsregnskapet",
+   "lenke": "https://www.ssb.no/natur-og-miljo/avfall/statistikk/avfallsregnskapet",
+   "ingress": "Avfallsregnskapet gir en helhetlig oversikt over avfallssituasjonen i Norge",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-04T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [],
+   "spor": "tall"
+  },
+  {
+   "id": "6995f2823ec4ddd9",
+   "tittel": "Avfall fra byggeaktivitet",
+   "lenke": "https://www.ssb.no/natur-og-miljo/avfall/statistikk/avfall-fra-byggeaktivitet",
+   "ingress": "Statistikken viser mengden avfall fra bygge- og anleggsvirksomhet ved riving, nybygging og rehabilitering",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-04T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [],
+   "spor": "tall"
+  },
+  {
+   "id": "b697b197a31601c4",
+   "tittel": "Farlig avfall",
+   "lenke": "https://www.ssb.no/natur-og-miljo/avfall/statistikk/farlig-avfall",
+   "ingress": "Statistikken beskriver ulike typer avfall, avfallsbehandling og kilder til farlig avfall.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-04T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [],
+   "spor": "tall"
+  },
+  {
+   "id": "ea7cf2948eb955f1",
+   "tittel": "Norge og Storbritannia utvider forsvarssamarbeidet",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/norge-og-storbritannia-utvider-forsvarssamarbeidet/id3195735/",
+   "ingress": "Norge forsterker forsvarssamarbeidet med Storbritannia innen industri, utvikling av luftvern og ubemannede fartøy. I tillegg vil regjeringen anskaffe britiskproduserte AW101-helikoptre til sine nye fregatter.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-03T17:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "56f15b86d756ce19",
+   "tittel": "Alle parkeringsplassene utenfor rådhuset forsvinner",
+   "lenke": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZDJHZFNNMENvQzNSdzRxRmtxVThuTEtvaEt2M1B6MWVOQWJ3TjY4a3BLVV9oS2VmRGJHU2JmalhIZVppWll6QjV5ZGVjYVhpMzJZendqWlVZRWhmdy05T2NoQXdjV1pfWlF0M0VLQ2lhRkdfZE4xUVc0WmFSYzlkR3hyTVFXQmdTdjV4SzVn?oc=5",
+   "ingress": "",
+   "kilde": "FrP",
+   "kategori": "Parti",
+   "type": "",
+   "dato": "2026-12-03T16:31:00Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "bef1f3d4c48e1ad2",
+   "tittel": "Gulv for risikovekting av bolig- og næringseiendomslån i IRB-bankene videreføres",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/gulv-for-risikovekting-av-bolig-og-naringseiendomslan-i-irb-bankene-viderefores/id3195693/",
+   "ingress": "Finansdepartementet har siden 2019 fastsatt gulv for såkalt risikovekting av boliglån og næringseiendomslån i banker som bruker interne modeller for å beregne kapitalkrav (IRB-banker). Departementet har i dag besluttet å videreføre gulvene på henholdsvis 25 og 35 prosent, og har notifisert dette …",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-03T16:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [
+    "Bolig"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "3036fa493d678e41",
+   "tittel": "Forskrift om endring av forskrift 22. august 2014 nr. 1097 om kapitalkrav og gjennomføring av CRR/CRD-regelverket (IRB-gulv for risikovekting av eiendomslån)",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/forskrift-om-endring-av-forskrift-22.-august-2014-nr.-1097-om-kapitalkrav-og-gjennomforing-av-crrcrd-regelverket-irb-gulv-for-risikovekting-av-eiendomslan/id3195697/",
+   "ingress": "Fastsatt av Finansdepartementet 3. desember 2026 med hjemmel i lov 10. april 2015 nr. 17 om finansforetak og finanskonsern (finansforetaksloven) § 1-8.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Dokument",
+   "dato": "2026-12-03T16:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "bfbd0eb76aa1f947",
+   "tittel": "Gjennomgang av det finansielle systemet i Norge",
+   "lenke": "https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/gjennomgang-av-det-finansielle-systemet-i-norge/",
+   "ingress": "Det internasjonale valutafondet (IMF) har hatt en større gjennomgang av det finansielle systemet i Norge.",
+   "kilde": "Finanstilsynet",
+   "kategori": "Tilsyn",
+   "type": "",
+   "dato": "2026-12-03T15:41:46Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "9b018ff0f69e0ae5",
+   "tittel": "Enighet om ny regulering av datasentre",
+   "lenke": "https://hoyre.no/2026/12/03/enighet-om-ny-regulering-av-datasentre/",
+   "ingress": "Innlegget Enighet om ny regulering av datasentre dukket først opp på Høyre .",
+   "kilde": "Høyre",
+   "kategori": "Parti",
+   "type": "",
+   "dato": "2026-12-03T14:45:00Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "7624dcf6c7e452cd",
+   "tittel": "Regler for fosforbalansegjødsling på høring",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/regler-for-fosforbalansegjodsling-pa-horing/id3195732/",
+   "ingress": "Landbruks- og matdepartementet, Klima- og miljødepartementet og Helse- og omsorgsdepartementet har 3. desember 2026 sendt forslag til endringer i forskrift 29. januar 2025 nr. 115 om lagring og bruk av gjødsel mv. (gjødselbrukforskriften) på høring.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-03T14:24:55Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "5d69ef2be1b4de88",
+   "tittel": "Senterpartiet sikrer kontroll med datasenterutbygging",
+   "lenke": "https://www.senterpartiet.no/aktuelt/senterpartiet-sikrer-kontroll-med-datasenterutbygging",
+   "ingress": "",
+   "kilde": "Senterpartiet",
+   "kategori": "Parti",
+   "type": "",
+   "dato": "2026-12-03T14:23:04Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "f593726f11bf331f",
+   "tittel": "Ekspertpanel foreslår ei samla styrking av behandling, omsorg og vern av barn og unge med rusmiddelproblem",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/ekspertpanel-foreslar-ei-samla-styrking-av-behandling-omsorg-og-vern-av-barn-og-unge-med-rusmiddelproblem/id3195725/",
+   "ingress": "Ekspertpanel foreslår endringar i barnevernet og spesialisthelsetenesta for å gi barn med rusproblem betre behandling. Målet er eit meir heilskapleg tilbod med tydelegare ansvarsdeling og tettare samarbeid.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-03T13:55:19Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "4261c08a9a57f620",
+   "tittel": "Nye ambassadørar frå Ecuador, Bhutan, Namibia og Mauritius",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/nye-ambassadorar-fra-ecuador-bhutan-namibia-og-mauritius/id3195722/",
+   "ingress": "Fire ambassadørar overleverte akkrediteringsbreva sine til Hans Majestet Kong Haakon VIII torsdag 3. desember 2026.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-03T13:36:43Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "e0120ca4930fc817",
+   "tittel": "Norge vil ha strengere visumregler for russiske borgere",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/norge-vil-ha-strengere-visumregler-for-russiske-borgere/id3195694/",
+   "ingress": "Justis- og beredskapsminister Astri Aas-Hansen deltok denne uka på EUs justis- og innenriksrådsmøte i Brussel. På møtet tok Norge til orde for en strengere og mer samordnet visumpolitikk overfor Russland.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-03T13:07:11Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "a1ecb6c646226ea5",
+   "tittel": "Høring: Togskinnene skal brukes bedre",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/horing-togskinnene-skal-brukes-bedre/id3195685/",
+   "ingress": "Samferdselsdepartementet foreslår endringer i jernbaneloven. Målet er å utnytte kapasiteten på togskinnene optimalt. I tillegg blir koordineringen av grensekryssende jernbanetrafikk bedre.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Høring",
+   "dato": "2026-12-03T13:00:32Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "d65eb5a42ca543b2",
+   "tittel": "Høring - forslag om endringer i jernbaneloven",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/horing-forslag-om-endringer-i-jernbaneloven/id3195622/",
+   "ingress": "Samferdselsdepartementet sender med dette på høring et forslag til endringer i jernbaneloven. Disse lovendringene skal tilrettelegge innføring av ny forordning om fordeling av kapasitet på jernbanen og hjemmel for etablering av en jernbaneklagenemnd.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Høring",
+   "dato": "2026-12-03T13:00:31Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [
+    "Ulikhet og fordeling",
+    "EU og EØS"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "a0830e5bdaaf7757",
+   "tittel": "Norsk garanti skal utløse investeringer i fornybar energi",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/norsk-garanti-skal-utlose-investeringer-i-fornybar-energi/id3195690/",
+   "ingress": "Norge stiller en garanti på opptil 50 millioner dollar for å øke private investeringer i fornybar energi og energiinfrastruktur i lav- og mellominntektsland. Garantien skal bidra til å lette finansieringen av prosjekter i markeder der det er vanskelig å få langsiktig finansiering.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-03T12:52:52Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [
+    "Energi og strøm"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "a400881204441e7b",
+   "tittel": "Finanstilsynet skal utrede nye regler om betalingstjenester",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/finanstilsynet-skal-utrede-nye-regler-om-betalingstjenester/id3195675/",
+   "ingress": "Finansdepartementet har i dag gitt Finanstilsynet i oppdrag å utrede hvordan kommende EØS-regelverk om betalingstjenester bør gjennomføres i Norge. Regelverkene omfatter forordninger om straksbetalinger i euro og tilbud av digitale eurotjenester, samt en revisjon av EUs betalingstjenesteregelverk …",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-03T12:47:09Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [
+    "EU og EØS"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "08657869ba425e35",
+   "tittel": "Frp vil gjeninnføre eldreombudet",
+   "lenke": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QNVpHeDgtUzZITG5MTG1faE9rQ3lOZGtiQ2JTYTcxT3RadDhrLTZINUZVWmdvcEdleDJrcFBWQUJWYzdYWFFWb2hSVGUzTGZaRVN6SUU3QmRqZDYyXzdOb1VBaEhHX2hOVS1F?oc=5",
+   "ingress": "",
+   "kilde": "FrP",
+   "kategori": "Parti",
+   "type": "",
+   "dato": "2026-12-03T11:54:00Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "3436f2cdbf3b62e4",
+   "tittel": "Ny rapport om Norges implementering av Istanbulkonvensjonen",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/ny-rapport-om-norges-implementering-av-istanbulkonvensjonen/id3195670/",
+   "ingress": "Overvåkningskomiteen GREVIO har for andre gang gjennomført en evaluering av Norges implementering av Istanbulkonvensjonen.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-03T11:42:43Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "2a9ff1bb9f8688de",
+   "tittel": "Vinterstøtte til vanskeligstilte i Moldova",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/vinterstotte-til-vanskeligstilte-i-moldova/id3195672/",
+   "ingress": "Norge gir 70 millioner kroner for å hjelpe husstander i Moldova som sliter med å få betalt sine kraftig økte energiregninger i vinter.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-03T11:42:17Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [
+    "Energi og strøm"
+   ],
+   "spor": "lopende"
+  },
   {
    "id": "21dcdbe73aaf0340",
    "tittel": "Utdanningsdirektoratet skal vurdere tilsynssaker ved skoler knyttet til Menigheten Samfundet og Det Almindelige Samfund på nytt",
@@ -103,6 +494,20 @@
    "spor": "lopende"
   },
   {
+   "id": "862c6abcda1ed2c0",
+   "tittel": "Høring – Forslag til endringer i gjødselbrukforskriften – fosforbalansegjødsling",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-gjodselbrukforskriften-fosforbalansegjodsling/id3195590/",
+   "ingress": "Landbruks- og matdepartementet, Klima- og miljødepartementet og Helse- og omsorgsdepartementet sender med dette forslag til endringer i forskrift 29. januar 2025 nr. 115 om lagring og bruk av gjødsel mv. (gjødselbrukforskriften) på høring.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Høring",
+   "dato": "2026-12-03T09:15:08Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
    "id": "a3550f89eaaf45ab",
    "tittel": "Emilie Rød Markali",
    "lenke": "https://www.regjeringen.no/no/dep/hod/jobb-i-hod/ansatteintervju/emilie-rod-markali/id3081657/",
@@ -127,6 +532,20 @@
    "dato": "2026-12-03T08:59:45Z",
    "viktig": false,
    "funnet": "2026-12-03T11:29:16Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "1630d0b13fd91cd3",
+   "tittel": "Markering av FNs internasjonale dag for personer med funksjonsnedsettelser",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/markering-av-fns-internasjonale-dag-for-personer-med-funksjonsnedsettelser/id3195678/",
+   "ingress": "",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-03T08:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
    "temaer": [],
    "spor": "lopende"
   },
@@ -296,6 +715,131 @@
    "temaer": [
     "Velferd og privatisering"
    ],
+   "spor": "lopende"
+  },
+  {
+   "id": "e4b6d4c197e71fe9",
+   "tittel": "Innst. 99 L (2026-2027) (Midlertidig)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-099l/",
+   "ingress": "Innstilling fra energi- og miljøkomiteen om Representantforslag fra stortingsrepresentantene Marie Sneve Martinussen, Bjørnar Moxnes, Geir Jørgensen og Terje Kollbotn om stans i datasenterutbygging og kontroll over kraft- og industripolitikken, Representantforslag fra stortingsrepresentantene Lars …",
+   "kilde": "Stortinget – innstillinger",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-03T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [
+    "Energi og strøm"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "121a095680d2f09b",
+   "tittel": "Innstilling frå næringskomiteen om Representantforslag fra stortingsrepresentantene Kari Sofie Bjørnsen, Mahmoud Farahmand, Bård Ludvig Thorheim, Mudassar Kapur, Tage Pettersen og Aleksander Stokkebø om en nasjonal …",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-091s/",
+   "ingress": "Innstilling frå næringskomiteen om Representantforslag fra stortingsrepresentantene Kari Sofie Bjørnsen, Mahmoud Farahmand, Bård Ludvig Thorheim, Mudassar Kapur, Tage Pettersen og Aleksander Stokkebø om en nasjonal strategi for datasenterindustrien",
+   "kilde": "Stortinget – innstillinger",
+   "kategori": "Storting",
+   "type": "Innst. 91 S",
+   "dato": "2026-12-03T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "dokument": "Innst. 91 S (2026-2027)",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "76fe8d8c6677b83c",
+   "tittel": "Innst. 100 S (2026-2027) (Midlertidig)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-100s/",
+   "ingress": "Innstilling fra helse- og omsorgskomiteen om Helsepersonellplan 2040, Representantforslag fra stortingsrepresentantene Hans Edvard Askjer, Ida Lindtveit Røse og Jonas Andersen Sayed om å bruke apotekenes kompetanse bedre for å styrke helse- og omsorgsvesenet, Representantforslag frå …",
+   "kilde": "Stortinget – innstillinger",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-03T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "b26131d914232dd3",
+   "tittel": "Innstilling fra helse- og omsorgskomiteen om samtykke til godkjenning av EØS-komiteen si avgjerd nr. 70/2026 om innlemming av forordninga i EØS-avtalen",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-103s/",
+   "ingress": "Innstilling fra helse- og omsorgskomiteen om samtykke til godkjenning av EØS-komiteen si avgjerd nr. 70/2026 om innlemming av forordninga i EØS-avtalen",
+   "kilde": "Stortinget – innstillinger",
+   "kategori": "Storting",
+   "type": "Innst. 103 S",
+   "dato": "2026-12-03T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "dokument": "Innst. 103 S (2026-2027)",
+   "temaer": [
+    "EU og EØS"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "0ce7d9d449d10c52",
+   "tittel": "Innstilling fra helse- og omsorgskomiteen om Endringar i lov om medisinsk utstyr (gjennomføring av forordning (EU) 2024/568 om gebyrer og avgifter som skal betales til Det europeiske legemiddelbyrå (EMA))",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-102l/",
+   "ingress": "Innstilling fra helse- og omsorgskomiteen om Endringar i lov om medisinsk utstyr (gjennomføring av forordning (EU) 2024/568 om gebyrer og avgifter som skal betales til Det europeiske legemiddelbyrå (EMA))",
+   "kilde": "Stortinget – innstillinger",
+   "kategori": "Storting",
+   "type": "Innst. 102 L",
+   "dato": "2026-12-03T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "dokument": "Innst. 102 L (2026-2027)",
+   "temaer": [
+    "Skatt",
+    "EU og EØS"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "b40851bfb6391779",
+   "tittel": "Lovvedtak om endringer i regnskapsloven mv. (forenkling)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-005/",
+   "ingress": "Vedtak til lov om endringer i regnskapsloven mv. (forenkling)",
+   "kilde": "Stortinget – lovvedtak",
+   "kategori": "Storting",
+   "type": "Lovvedtak 5",
+   "dato": "2026-12-03T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "dokument": "Lovvedtak 5 (2026-2027)",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "712922091606abb0",
+   "tittel": "Lovvedtak om endringer i verdipapirfondloven (adgang til å inngå inntektsdelingsavtaler)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-004/",
+   "ingress": "Vedtak til lov om endringer i verdipapirfondloven (adgang til å inngå inntektsdelingsavtaler)",
+   "kilde": "Stortinget – lovvedtak",
+   "kategori": "Storting",
+   "type": "Lovvedtak 4",
+   "dato": "2026-12-03T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "dokument": "Lovvedtak 4 (2026-2027)",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "0c476b105d0886d7",
+   "tittel": "Lovvedtak om endringer i utlendingsloven (familiegjenforening med barn m.m.)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-003/",
+   "ingress": "Vedtak til lov om endringer i utlendingsloven (familiegjenforening med barn m.m.)",
+   "kilde": "Stortinget – lovvedtak",
+   "kategori": "Storting",
+   "type": "Lovvedtak 3",
+   "dato": "2026-12-03T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-04T07:52:28Z",
+   "dokument": "Lovvedtak 3 (2026-2027)",
+   "temaer": [],
    "spor": "lopende"
   },
   {
@@ -12018,39 +12562,15 @@
  ],
  "kalender": [
   {
-   "dato": "2026-12-04",
-   "tittel": "Rekneskap for ikkje-finansielle føretaks utanlandsfinansiering, Tall for 3. kvartal 2026",
-   "lenke": "https://www.ssb.no/virksomheter-foretak-og-regnskap/regnskap/statistikk/rekneskap-for-ikkje-finansielle-foretaks-utanlandsfinansiering",
-   "temaer": []
-  },
-  {
-   "dato": "2026-12-04",
-   "tittel": "Avfall fra byggeaktivitet, Tall for 2025",
-   "lenke": "https://www.ssb.no/natur-og-miljo/avfall/statistikk/avfall-fra-byggeaktivitet",
-   "temaer": []
-  },
-  {
-   "dato": "2026-12-04",
-   "tittel": "Avfallsregnskapet, Tall for 2025",
-   "lenke": "https://www.ssb.no/natur-og-miljo/avfall/statistikk/avfallsregnskapet",
-   "temaer": []
-  },
-  {
-   "dato": "2026-12-04",
-   "tittel": "Farlig avfall, Tall for 2025",
-   "lenke": "https://www.ssb.no/natur-og-miljo/avfall/statistikk/farlig-avfall",
+   "dato": "2026-12-07",
+   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for oktober 2026",
+   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
    "temaer": []
   },
   {
    "dato": "2026-12-07",
    "tittel": "Omsetning i olje og gass, industri, bergverk og kraftforsyning , Tall for oktober 2026",
    "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/omsetning-i-olje-og-gass-industri-bergverk-og-kraftforsyning",
-   "temaer": []
-  },
-  {
-   "dato": "2026-12-07",
-   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for oktober 2026",
-   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
    "temaer": []
   },
   {
@@ -12191,14 +12711,14 @@
   },
   {
    "dato": "2026-12-15",
-   "tittel": "Byggekostnadsindeks for røyrleggjararbeid i kontor- og forretningsbygg, Tall for november 2026",
-   "lenke": "https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-royrleggjararbeid-i-kontor-og-forretningsbygg",
+   "tittel": "Utenrikshandel med varer, Tall for november 2026",
+   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer",
    "temaer": []
   },
   {
    "dato": "2026-12-15",
-   "tittel": "Utenrikshandel med varer, Tall for november 2026",
-   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer",
+   "tittel": "Byggekostnadsindeks for røyrleggjararbeid i kontor- og forretningsbygg, Tall for november 2026",
+   "lenke": "https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-royrleggjararbeid-i-kontor-og-forretningsbygg",
    "temaer": []
   },
   {
@@ -12271,14 +12791,14 @@
   },
   {
    "dato": "2026-12-21",
-   "tittel": "Internasjonale reservar og valutalikviditet, Tall for november 2026",
-   "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
+   "tittel": "Trafikkulykker med personskade, Tall for november 2026",
+   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
    "temaer": []
   },
   {
    "dato": "2026-12-21",
-   "tittel": "Trafikkulykker med personskade, Tall for november 2026",
-   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
+   "tittel": "Internasjonale reservar og valutalikviditet, Tall for november 2026",
+   "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
    "temaer": []
   },
   {

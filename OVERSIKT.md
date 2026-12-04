@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 03.12.2026 kl. 12:29. Viser de siste 14 dagene (368 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 04.12.2026 kl. 08:53. Viser de siste 14 dagene (397 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -25,8 +25,38 @@ _Sist oppdatert 03.12.2026 kl. 12:29. Viser de siste 14 dagene (368 saker). ★ 
 ## Alt nytt, dag for dag
 
 
+### Fredag 4. desember
+
+- [Framleis stabile utslepp frå jordbruket i 2025](https://www.ssb.no/jord-skog-jakt-og-fiskeri/jordbruk/artikler/framleis-stabile-utslepp-fra-jordbruket-i-2025) — SSB
+- [Nedgang i byggavfallsmengden i 2025](https://www.ssb.no/natur-og-miljo/avfall/statistikk/avfall-fra-byggeaktivitet/artikler/nedgang-i-byggavfallsmengden-i-2025) — SSB
+- [Økning i avfallsmengden i 2025](https://www.ssb.no/natur-og-miljo/avfall/statistikk/avfallsregnskapet/artikler/okning-i-avfallsmengden-i-2025) — SSB
+- [Mesteparten av farlig avfall går til deponering](https://www.ssb.no/natur-og-miljo/avfall/statistikk/farlig-avfall/artikler/mesteparten-av-farlig-avfall-gar-til-deponering) — SSB
+- [Grønnere veitrafikk](https://www.ssb.no/natur-og-miljo/forurensning-og-klima/artikler/gronnere-veitrafikk) — SSB · _Energi og strøm_
+- [Rekneskap for ikkje-finansielle føretaks utanlandsfinansiering](https://www.ssb.no/virksomheter-foretak-og-regnskap/regnskap/statistikk/rekneskap-for-ikkje-finansielle-foretaks-utanlandsfinansiering) — SSB
+- [Avfallsregnskapet](https://www.ssb.no/natur-og-miljo/avfall/statistikk/avfallsregnskapet) — SSB
+- [Avfall fra byggeaktivitet](https://www.ssb.no/natur-og-miljo/avfall/statistikk/avfall-fra-byggeaktivitet) — SSB
+- [Farlig avfall](https://www.ssb.no/natur-og-miljo/avfall/statistikk/farlig-avfall) — SSB
+
 ### Torsdag 3. desember
 
+- [Norge og Storbritannia utvider forsvarssamarbeidet](https://www.regjeringen.no/no/aktuelt/norge-og-storbritannia-utvider-forsvarssamarbeidet/id3195735/) — Regjeringen
+- [Alle parkeringsplassene utenfor rådhuset forsvinner](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZDJHZFNNMENvQzNSdzRxRmtxVThuTEtvaEt2M1B6MWVOQWJ3TjY4a3BLVV9oS2VmRGJHU2JmalhIZVppWll6QjV5ZGVjYVhpMzJZendqWlVZRWhmdy05T2NoQXdjV1pfWlF0M0VLQ2lhRkdfZE4xUVc0WmFSYzlkR3hyTVFXQmdTdjV4SzVn?oc=5) — FrP
+- [Gulv for risikovekting av bolig- og næringseiendomslån i IRB-bankene videreføres](https://www.regjeringen.no/no/aktuelt/gulv-for-risikovekting-av-bolig-og-naringseiendomslan-i-irb-bankene-viderefores/id3195693/) — Regjeringen · _Bolig_
+- [Forskrift om endring av forskrift 22. august 2014 nr. 1097 om kapitalkrav og gjennomføring av CRR/CRD-regelverket (IRB-gulv for risikovekting av eiendomslån)](https://www.regjeringen.no/no/dokumenter/forskrift-om-endring-av-forskrift-22.-august-2014-nr.-1097-om-kapitalkrav-og-gjennomforing-av-crrcrd-regelverket-irb-gulv-for-risikovekting-av-eiendomslan/id3195697/) — Regjeringen · Dokument
+- [Gjennomgang av det finansielle systemet i Norge](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/gjennomgang-av-det-finansielle-systemet-i-norge/) — Finanstilsynet
+- [Enighet om ny regulering av datasentre](https://hoyre.no/2026/12/03/enighet-om-ny-regulering-av-datasentre/) — Høyre
+- [Regler for fosforbalansegjødsling på høring](https://www.regjeringen.no/no/aktuelt/regler-for-fosforbalansegjodsling-pa-horing/id3195732/) — Regjeringen
+- [Senterpartiet sikrer kontroll med datasenterutbygging](https://www.senterpartiet.no/aktuelt/senterpartiet-sikrer-kontroll-med-datasenterutbygging) — Senterpartiet
+- [Ekspertpanel foreslår ei samla styrking av behandling, omsorg og vern av barn og unge med rusmiddelproblem](https://www.regjeringen.no/no/aktuelt/ekspertpanel-foreslar-ei-samla-styrking-av-behandling-omsorg-og-vern-av-barn-og-unge-med-rusmiddelproblem/id3195725/) — Regjeringen
+- [Nye ambassadørar frå Ecuador, Bhutan, Namibia og Mauritius](https://www.regjeringen.no/no/aktuelt/nye-ambassadorar-fra-ecuador-bhutan-namibia-og-mauritius/id3195722/) — Regjeringen
+- [Norge vil ha strengere visumregler for russiske borgere](https://www.regjeringen.no/no/aktuelt/norge-vil-ha-strengere-visumregler-for-russiske-borgere/id3195694/) — Regjeringen
+- [Høring: Togskinnene skal brukes bedre](https://www.regjeringen.no/no/aktuelt/horing-togskinnene-skal-brukes-bedre/id3195685/) — Regjeringen · Høring
+- [Høring - forslag om endringer i jernbaneloven](https://www.regjeringen.no/no/dokumenter/horing-forslag-om-endringer-i-jernbaneloven/id3195622/) — Regjeringen · Høring · _Ulikhet og fordeling, EU og EØS_
+- [Norsk garanti skal utløse investeringer i fornybar energi](https://www.regjeringen.no/no/aktuelt/norsk-garanti-skal-utlose-investeringer-i-fornybar-energi/id3195690/) — Regjeringen · _Energi og strøm_
+- [Finanstilsynet skal utrede nye regler om betalingstjenester](https://www.regjeringen.no/no/aktuelt/finanstilsynet-skal-utrede-nye-regler-om-betalingstjenester/id3195675/) — Regjeringen · _EU og EØS_
+- [Frp vil gjeninnføre eldreombudet](https://news.google.com/rss/articles/CBMia0FVX3lxTE9QNVpHeDgtUzZITG5MTG1faE9rQ3lOZGtiQ2JTYTcxT3RadDhrLTZINUZVWmdvcEdleDJrcFBWQUJWYzdYWFFWb2hSVGUzTGZaRVN6SUU3QmRqZDYyXzdOb1VBaEhHX2hOVS1F?oc=5) — FrP
+- [Ny rapport om Norges implementering av Istanbulkonvensjonen](https://www.regjeringen.no/no/aktuelt/ny-rapport-om-norges-implementering-av-istanbulkonvensjonen/id3195670/) — Regjeringen
+- [Vinterstøtte til vanskeligstilte i Moldova](https://www.regjeringen.no/no/aktuelt/vinterstotte-til-vanskeligstilte-i-moldova/id3195672/) — Regjeringen · _Energi og strøm_
 - [Utdanningsdirektoratet skal vurdere tilsynssaker ved skoler knyttet til Menigheten Samfundet og Det Almindelige Samfund på nytt](https://www.regjeringen.no/no/aktuelt/utdanningsdirektoratet-skal-vurdere-tilsynssaker-ved-skoler-knyttet-til-menigheten-samfundet-og-det-almindelige-samfund-pa-nytt/id3195628/) — Regjeringen
 - [Ein strategi som er lettare å lese](https://www.regjeringen.no/no/aktuelt/ein-strategi-som-er-lettare-a-lese/id3195669/) — Regjeringen
 - [Tildelingsbrev til universiteter og høyskoler 2027](https://www.regjeringen.no/no/dokumenter/tildelingsbrev-til-universiteter-og-hoyskoler-2027/id3195637/) — Regjeringen · Dokument · _Offentlige finanser_
@@ -34,8 +64,10 @@ _Sist oppdatert 03.12.2026 kl. 12:29. Viser de siste 14 dagene (368 saker). ★ 
 - [Invitasjon til debatt: Ytringsberedskap – Hvordan sikre unges plass i ytringsrommet?](https://www.regjeringen.no/no/aktuelt/ytringsberedskap-hvordan-sikre-unges-plass-i-ytringsrommet/id3195388/) — Regjeringen
 - [Slår fast at norsk økonomi har et godt utgangspunkt](https://www.regjeringen.no/no/aktuelt/slar-fast-at-norsk-okonomi-har-et-godt-utgangspunkt/id3195665/) — Regjeringen
 - [Høring – forslag til endringer i gjødselregelverket – fosforbalansegjødsling](https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-gjodselregelverket-fosforbalansegjodsling/id3195590/) — Regjeringen · Høring
+- [Høring – Forslag til endringer i gjødselbrukforskriften – fosforbalansegjødsling](https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-gjodselbrukforskriften-fosforbalansegjodsling/id3195590/) — Regjeringen · Høring
 - [Emilie Rød Markali](https://www.regjeringen.no/no/dep/hod/jobb-i-hod/ansatteintervju/emilie-rod-markali/id3081657/) — Regjeringen
 - [Høyring - om forskriftsreglar om visitasjon og undersøkingar i asylregistreringa](https://www.regjeringen.no/no/dokumenter/hoyring-om-forskriftsreglar-om-visitasjon-og-undersokingar-i-asylregistreringa/id3195638/) — Regjeringen · Dokument
+- [Markering av FNs internasjonale dag for personer med funksjonsnedsettelser](https://www.regjeringen.no/no/aktuelt/markering-av-fns-internasjonale-dag-for-personer-med-funksjonsnedsettelser/id3195678/) — Regjeringen
 - [Finanstilsynets strategi mot 2030](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/finanstilsynets-strategi-mot-2030/) — Finanstilsynet
 - [Finansielt utsyn – desember 2026](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/finansielt-utsyn--desember-2026/) — Finanstilsynet · _Arbeid og trygd, Bolig_
 - [Høy yrkesdeltakelse blant mange norskfødte med innvandrerforeldre](https://www.ssb.no/befolkning/innvandrere/artikler/hoy-yrkesdeltakelse-blant-mange-norskfodte-med-innvandrerforeldre) — SSB · _Arbeid og trygd_
@@ -47,6 +79,14 @@ _Sist oppdatert 03.12.2026 kl. 12:29. Viser de siste 14 dagene (368 saker). ★ 
 - [Kostnadsindeks for buss](https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/kostnadsindeks-for-buss) — SSB
 - [Dokument 8:68 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-068s/) — Stortinget – representantforslag · _Bolig_
 - [Dokument 8:67 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-067s/) — Stortinget – representantforslag · _Velferd og privatisering_
+- [Innst. 99 L (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-099l/) — Stortinget – innstillinger · _Energi og strøm_
+- [Innstilling frå næringskomiteen om Representantforslag fra stortingsrepresentantene Kari Sofie Bjørnsen, Mahmoud Farahmand, Bård Ludvig Thorheim, Mudassar Kapur, Tage Pettersen og Aleksander Stokkebø om en nasjonal …](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-091s/) — Stortinget – innstillinger · Innst. 91 S
+- [Innst. 100 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-100s/) — Stortinget – innstillinger
+- [Innstilling fra helse- og omsorgskomiteen om samtykke til godkjenning av EØS-komiteen si avgjerd nr. 70/2026 om innlemming av forordninga i EØS-avtalen](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-103s/) — Stortinget – innstillinger · Innst. 103 S · _EU og EØS_
+- [Innstilling fra helse- og omsorgskomiteen om Endringar i lov om medisinsk utstyr (gjennomføring av forordning (EU) 2024/568 om gebyrer og avgifter som skal betales til Det europeiske legemiddelbyrå (EMA))](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-102l/) — Stortinget – innstillinger · Innst. 102 L · _Skatt, EU og EØS_
+- [Lovvedtak om endringer i regnskapsloven mv. (forenkling)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-005/) — Stortinget – lovvedtak · Lovvedtak 5
+- [Lovvedtak om endringer i verdipapirfondloven (adgang til å inngå inntektsdelingsavtaler)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-004/) — Stortinget – lovvedtak · Lovvedtak 4
+- [Lovvedtak om endringer i utlendingsloven (familiegjenforening med barn m.m.)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-003/) — Stortinget – lovvedtak · Lovvedtak 3
 
 ### Onsdag 2. desember
 
@@ -423,14 +463,6 @@ _Sist oppdatert 03.12.2026 kl. 12:29. Viser de siste 14 dagene (368 saker). ★ 
 - [KrFs alternative statsbudsjett for 2027](https://krf.no/nyheter/krfs-alternative-statsbudsjett-for-2027/) — KrF · _Offentlige finanser_
 - [Problemene med skjema KRT-1004 Egenmelding fra regnskapsforetak er nå løst](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/problemene-med-skjema-krt-1004-egenmelding-fra-regnskapsforetak-er-na-lost/) — Finanstilsynet
 - [Invitasjon: Fagseminar og presentasjon av Finansielt utsyn 3. desember 2026](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/invitasjon-fagseminar-og-presentasjon-av-finansielt-utsyn-3.-desember-2026) — Finanstilsynet
-- [Folkevekst på 9 700 i 3. kvartal](https://www.ssb.no/befolkning/folketall/statistikk/befolkning/artikler/folkevekst-paa-9-700-i-3-kvartal) — SSB
-- [Nye boliger 5,5 prosent dyrere](https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-nye-boliger/artikler/prisendring-i-nye-boliger) — SSB · _Bolig_
-- [Grunnlag for arbeidsgiveravgift](https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/grunnlag-for-arbeidsgiveravgift) — SSB · _Skatt_
-- [Befolkning](https://www.ssb.no/befolkning/folketall/statistikk/befolkning) — SSB
-- [Prisindeks for nye boliger](https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-nye-boliger) — SSB · _Bolig_
-- [Trafikkulykker med personskade](https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade) — SSB
-- [Internasjonale reservar og valutalikviditet](https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet) — SSB
-- [Unemployment by sex and age - monthly data (UNE_RT_M)](https://ec.europa.eu/eurostat/databrowser/product/page/UNE_RT_M) — Eurostat · Oppdaterte data · _Arbeid og trygd_
 
 ## Status for kildene
 
