@@ -1,5 +1,35 @@
 [
  {
+  "id": "066ecdf0ed5a4259",
+  "tittel": "Norge takker FNs torturkomite for konstruktiv dialog",
+  "lenke": "https://www.regjeringen.no/no/aktuelt/norge-takker-fns-torturkomite-for-konstruktiv-dialog/id3195931/",
+  "ingress": "Norge takker FNs torturkomite for en konstruktiv og grundig dialog i forbindelse med komiteens gjennomgang av Norges etterlevelse av FNs konvensjon mot tortur.",
+  "kilde": "Regjeringen",
+  "kategori": "Regjering",
+  "type": "Nyhet",
+  "dato": "2026-12-04T19:30:00Z",
+  "viktig": false,
+  "funnet": "2026-12-04T23:53:21Z",
+  "temaer": [],
+  "spor": "lopende"
+ },
+ {
+  "id": "3894e58219bb1c7c",
+  "tittel": "Internasjonal skipsfart: Viktige framsteg for ny klimaavtale",
+  "lenke": "https://www.regjeringen.no/no/aktuelt/viktige-framsteg-for-ny-klimaavtale/id3195956/",
+  "ingress": "FNs sjøfartsorganisasjon (IMO) er einig om hovudpunkta til ein ny, bindande klimaavtale for internasjonal skipsfart. Avtalen vil bidra til energiomstilling og store utsleppskutt i skipsfarten.",
+  "kilde": "Regjeringen",
+  "kategori": "Regjering",
+  "type": "Nyhet",
+  "dato": "2026-12-04T17:21:12Z",
+  "viktig": false,
+  "funnet": "2026-12-04T23:53:21Z",
+  "temaer": [
+   "Energi og strøm"
+  ],
+  "spor": "lopende"
+ },
+ {
   "id": "f1d5054c0b557c71",
   "tittel": "Idretts-ildsjeler fra hele landet deltok på mottakelse",
   "lenke": "https://www.regjeringen.no/no/aktuelt/idretts-ildsjeler-fra-hele-landet-deltokpa-mottakelse/id3195928/",
@@ -139,6 +169,22 @@
   "viktig": false,
   "funnet": "2026-12-04T16:57:38Z",
   "temaer": [],
+  "spor": "lopende"
+ },
+ {
+  "id": "0ad14f4a0791ce6f",
+  "tittel": "Budsjettavtalen er klar: Færre flyktninger, mindre byråkrati og mer til skolen",
+  "lenke": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZXFfdm9ydUFmZlAxejVSREV1QlZKSFdURTdqb3hwRkdoOS1nMkZzZHcxLTREZG5ONkZYbE1qd2QxU2w5MnpZeV9Ic2tadTNuay1XQ3B3T1ZwdHROSC14a3RvdzBaU3IwN3Nod2s4TUhXclgyMHI0ZG90Rl84Y1I4b3ItTUxqTEFGTU5HcnJSb18ybjkxaWx1Nkk3UnBocGs1VEtiUlpucWM1RWpPOHF0ZA?oc=5",
+  "ingress": "",
+  "kilde": "FrP",
+  "kategori": "Parti",
+  "type": "",
+  "dato": "2026-12-04T11:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-04T23:53:21Z",
+  "temaer": [
+   "Offentlige finanser"
+  ],
   "spor": "lopende"
  },
  {
@@ -632,6 +678,20 @@
   "dato": "2026-12-03T14:23:04Z",
   "viktig": false,
   "funnet": "2026-12-04T07:52:28Z",
+  "temaer": [],
+  "spor": "lopende"
+ },
+ {
+  "id": "bc26a85b49ee1924",
+  "tittel": "FrP med på enighet om datasentre: - Vil stille strengere krav",
+  "lenke": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUjI5ZW9TSk9hRGl5Q3ltYi1qS256NGZnRWZxRmtJTHFjNGpLVVhhc3RlNWRZVUhUTzI2U1dxMVRvSkJZcXFSWHRlZFB4SVl5TE5sUUI1Y2NUWFJudEtZa1pWcmR2YUF0VjMtNGRRczRyNlE4OExuRVJselFTTlpfazVYMjBnMllBUkE4X3BR?oc=5",
+  "ingress": "",
+  "kilde": "FrP",
+  "kategori": "Parti",
+  "type": "",
+  "dato": "2026-12-03T14:18:00Z",
+  "viktig": false,
+  "funnet": "2026-12-04T23:53:21Z",
   "temaer": [],
   "spor": "lopende"
  },

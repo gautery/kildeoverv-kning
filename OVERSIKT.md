@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 04.12.2026 kl. 17:58. Viser de siste 14 dagene (412 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 05.12.2026 kl. 00:54. Viser de siste 14 dagene (415 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -29,6 +29,8 @@ _Sist oppdatert 04.12.2026 kl. 17:58. Viser de siste 14 dagene (412 saker). ★ 
 
 ### Fredag 4. desember
 
+- [Norge takker FNs torturkomite for konstruktiv dialog](https://www.regjeringen.no/no/aktuelt/norge-takker-fns-torturkomite-for-konstruktiv-dialog/id3195931/) — Regjeringen
+- [Internasjonal skipsfart: Viktige framsteg for ny klimaavtale](https://www.regjeringen.no/no/aktuelt/viktige-framsteg-for-ny-klimaavtale/id3195956/) — Regjeringen · _Energi og strøm_
 - [Idretts-ildsjeler fra hele landet deltok på mottakelse](https://www.regjeringen.no/no/aktuelt/idretts-ildsjeler-fra-hele-landet-deltokpa-mottakelse/id3195928/) — Regjeringen
 - [Arbeidet med kvantesikker kryptografi må prioriteres](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/arbeidet-med-kvantesikker-kryptografi-ma-prioriteres/) — Finanstilsynet
 - [Rammeplanen for ingeniørutdanningen beholdes](https://www.regjeringen.no/no/aktuelt/rammeplanen-for-ingeniorutdanningen-beholdes/id3195927/) — Regjeringen
@@ -39,6 +41,7 @@ _Sist oppdatert 04.12.2026 kl. 17:58. Viser de siste 14 dagene (412 saker). ★ 
 - [Vil gjøre det vanskeligere å være ung kriminell](https://hoyre.no/2026/12/04/vil-gjore-det-vanskeligere-a-vaere-ung-kriminell/) — Høyre
 - [Høring - forslag til endringer i gjeldsinformasjonsloven og gjeldsinformasjonsforskriften](https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-gjeldsinformasjonsloven-og-gjeldsinformasjonsforskriften-endringer-i-bruken-av-gjeldsopplysninger/id3195787/) — Regjeringen · Høring
 - [Høyring av endringar i gjeldsinformasjonslova: Vil endre lova for å hindre misbruk av gjeldsinformasjon](https://www.regjeringen.no/no/aktuelt/vil-endre-lova-for-a-hindre-misbruk-av-gjeldsinformasjon/id3195826/) — Regjeringen
+- [Budsjettavtalen er klar: Færre flyktninger, mindre byråkrati og mer til skolen](https://news.google.com/rss/articles/CBMisAFBVV95cUxOZXFfdm9ydUFmZlAxejVSREV1QlZKSFdURTdqb3hwRkdoOS1nMkZzZHcxLTREZG5ONkZYbE1qd2QxU2w5MnpZeV9Ic2tadTNuay1XQ3B3T1ZwdHROSC14a3RvdzBaU3IwN3Nod2s4TUhXclgyMHI0ZG90Rl84Y1I4b3ItTUxqTEFGTU5HcnJSb18ybjkxaWx1Nkk3UnBocGs1VEtiUlpucWM1RWpPOHF0ZA?oc=5) — FrP · _Offentlige finanser_
 - [Vernar 16 skogområde i Trøndelag og Nordland](https://www.regjeringen.no/no/aktuelt/vernar-16-skogomrade-i-trondelag-og-nordland/id3195836/) — Regjeringen
 - [Kommunene kan innføre cruiseavgift](https://www.regjeringen.no/no/aktuelt/kommunene-kan-innfore-cruiseavgift/id3195815/) — Regjeringen · _Skatt_
 - [Fastsettelse av forskrift om kommunal cruiseavgift (cruiseavgiftsforskriften)](https://www.regjeringen.no/no/dokumenter/fastsettelse-av-forskrift-om-kommunal-cruiseavgift-cruiseavgiftsforskriften/id3195820/) — Regjeringen · Dokument · _Skatt_
@@ -76,6 +79,7 @@ _Sist oppdatert 04.12.2026 kl. 17:58. Viser de siste 14 dagene (412 saker). ★ 
 - [Enighet om ny regulering av datasentre](https://hoyre.no/2026/12/03/enighet-om-ny-regulering-av-datasentre/) — Høyre
 - [Regler for fosforbalansegjødsling på høring](https://www.regjeringen.no/no/aktuelt/regler-for-fosforbalansegjodsling-pa-horing/id3195732/) — Regjeringen
 - [Senterpartiet sikrer kontroll med datasenterutbygging](https://www.senterpartiet.no/aktuelt/senterpartiet-sikrer-kontroll-med-datasenterutbygging) — Senterpartiet
+- [FrP med på enighet om datasentre: - Vil stille strengere krav](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUjI5ZW9TSk9hRGl5Q3ltYi1qS256NGZnRWZxRmtJTHFjNGpLVVhhc3RlNWRZVUhUTzI2U1dxMVRvSkJZcXFSWHRlZFB4SVl5TE5sUUI1Y2NUWFJudEtZa1pWcmR2YUF0VjMtNGRRczRyNlE4OExuRVJselFTTlpfazVYMjBnMllBUkE4X3BR?oc=5) — FrP
 - [Ekspertpanel foreslår ei samla styrking av behandling, omsorg og vern av barn og unge med rusmiddelproblem](https://www.regjeringen.no/no/aktuelt/ekspertpanel-foreslar-ei-samla-styrking-av-behandling-omsorg-og-vern-av-barn-og-unge-med-rusmiddelproblem/id3195725/) — Regjeringen
 - [Nye ambassadørar frå Ecuador, Bhutan, Namibia og Mauritius](https://www.regjeringen.no/no/aktuelt/nye-ambassadorar-fra-ecuador-bhutan-namibia-og-mauritius/id3195722/) — Regjeringen
 - [Norge vil ha strengere visumregler for russiske borgere](https://www.regjeringen.no/no/aktuelt/norge-vil-ha-strengere-visumregler-for-russiske-borgere/id3195694/) — Regjeringen
@@ -476,7 +480,6 @@ _Sist oppdatert 04.12.2026 kl. 17:58. Viser de siste 14 dagene (412 saker). ★ 
 ### Lørdag 21. november
 
 - [Utviklingsministeren: Situasjonen i Jemen er kraftig forverret](https://www.regjeringen.no/no/aktuelt/utviklingsministeren-situasjonen-i-jemen-er-kraftig-forverret/id3194227/) — Regjeringen
-- [Unemployment by sex and age - monthly data (UNE_RT_M)](https://ec.europa.eu/eurostat/databrowser/product/page/UNE_RT_M) — Eurostat · Oppdaterte data · _Arbeid og trygd_
 
 ## Status for kildene
 
