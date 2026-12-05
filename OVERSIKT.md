@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 05.12.2026 kl. 00:54. Viser de siste 14 dagene (415 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 05.12.2026 kl. 08:40. Viser de siste 14 dagene (414 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -476,10 +476,6 @@ _Sist oppdatert 05.12.2026 kl. 00:54. Viser de siste 14 dagene (415 saker). ★ 
 - [Representantforslag om stans i datasenterutbygging og kontroll over kraft- og industripolitikken](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200424) — Stortinget – høringer i komiteene
 - [Horizontal Equity of Taxation: Citizen Beliefs and Policy Preferences -- by Pierre Bachas, Christopher A. Hoy, Anders Jensen, Mahvish Shaukat](https://www.nber.org/papers/w36007) — NBER working papers · _Skatt_
 - [Preconception Medicaid and Maternal and Infant Health: Evidence from Linked Administrative Data -- by Genna Campain, Sarah Miller, Petra Persson, Maya Rossin-Slater, Laura Wherry, Katlyn N. King](https://www.nber.org/papers/w36033) — NBER working papers
-
-### Lørdag 21. november
-
-- [Utviklingsministeren: Situasjonen i Jemen er kraftig forverret](https://www.regjeringen.no/no/aktuelt/utviklingsministeren-situasjonen-i-jemen-er-kraftig-forverret/id3194227/) — Regjeringen
 
 ## Status for kildene
 
