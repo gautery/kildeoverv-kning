@@ -1,5 +1,5 @@
 {
- "oppdatert": "2026-12-05T07:40:00Z",
+ "oppdatert": "2026-12-05T17:10:31Z",
  "utvalgt": [],
  "saker": [
   {
@@ -12901,22 +12901,6 @@
    "temaer": [],
    "dokument": "Lovvedtak 77 (2025-2026)",
    "spor": "lopende"
-  },
-  {
-   "id": "e442f6204860c82f",
-   "tittel": "Pressekonferanse onsdag kl. 12:30: Sikrer myndighetene effektiv ressursbruk i offentlig sektor?",
-   "lenke": "https://kommunikasjon.ntb.no/pressemelding/18935300/pressekonferanse-onsdag-kl-1230-sikrer-myndighetene-effektiv-ressursbruk-i-offentlig-sektor?lang=no",
-   "ingress": "Fra rundt 2030 vil oppstå en ubalanse mellom vekst i inntekter og utgifter i statsbudsjettet. Ubalansen vil forsterke seg over tid. Riksrevisjonen har undersøkt myndighetenes arbeid med å sikre effektiv ressursbruk i offentlig sektor for å møte utfordringen.",
-   "kilde": "Riksrevisjonen",
-   "kategori": "Kontroll",
-   "type": "Riksrevisjonen",
-   "dato": "2026-06-08T10:35:36Z",
-   "viktig": true,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [
-    "Offentlige finanser"
-   ],
-   "spor": "rapporter"
   }
  ],
  "kalender": [
@@ -13070,14 +13054,14 @@
   },
   {
    "dato": "2026-12-15",
-   "tittel": "Byggekostnadsindeks for røyrleggjararbeid i kontor- og forretningsbygg, Tall for november 2026",
-   "lenke": "https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-royrleggjararbeid-i-kontor-og-forretningsbygg",
+   "tittel": "Utenrikshandel med varer, Tall for november 2026",
+   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer",
    "temaer": []
   },
   {
    "dato": "2026-12-15",
-   "tittel": "Utenrikshandel med varer, Tall for november 2026",
-   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer",
+   "tittel": "Byggekostnadsindeks for røyrleggjararbeid i kontor- og forretningsbygg, Tall for november 2026",
+   "lenke": "https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-royrleggjararbeid-i-kontor-og-forretningsbygg",
    "temaer": []
   },
   {
@@ -13150,14 +13134,14 @@
   },
   {
    "dato": "2026-12-21",
-   "tittel": "Internasjonale reservar og valutalikviditet, Tall for november 2026",
-   "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
+   "tittel": "Trafikkulykker med personskade, Tall for november 2026",
+   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
    "temaer": []
   },
   {
    "dato": "2026-12-21",
-   "tittel": "Trafikkulykker med personskade, Tall for november 2026",
-   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
+   "tittel": "Internasjonale reservar og valutalikviditet, Tall for november 2026",
+   "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
    "temaer": []
   },
   {
