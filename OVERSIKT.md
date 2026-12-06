@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 06.12.2026 kl. 14:25. Viser de siste 14 dagene (399 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 06.12.2026 kl. 22:50. Viser de siste 14 dagene (398 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -457,10 +457,6 @@ _Sist oppdatert 06.12.2026 kl. 14:25. Viser de siste 14 dagene (399 saker). ★ 
 - [Energieffektivisering er i vinden](https://www.ssb.no/teknologi-og-innovasjon/forskning-og-innovasjon-i-naeringslivet/statistikk/naeringspolitiske-virkemidler/artikler/energieffektivisering-er-i-vinden) — SSB · _Offentlige finanser, Energi og strøm_
 - [Nærings- og forskningspolitiske virkemidler](https://www.ssb.no/teknologi-og-innovasjon/forskning-og-innovasjon-i-naeringslivet/statistikk/naeringspolitiske-virkemidler) — SSB
 - [Migrasjon og integrering 2025–2026](https://www.regjeringen.no/no/dokumenter/migrasjon-og-integrering-20252026/id3193356/) — Regjeringen · Dokument
-
-### Søndag 22. november
-
-- [FNs klimaforhandlinger avsluttet på overtid: - Vi hadde ønsket større fremskritt](https://www.regjeringen.no/no/aktuelt/cop31-avsluttet2/id3194337/) — Regjeringen · _Energi og strøm_
 
 ## Status for kildene
 
