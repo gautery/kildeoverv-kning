@@ -1,5 +1,5 @@
 {
- "oppdatert": "2026-12-05T23:14:38Z",
+ "oppdatert": "2026-12-06T03:57:16Z",
  "utvalgt": [],
  "saker": [
   {
@@ -12809,111 +12809,19 @@
    "funnet": "2026-11-21T23:14:53Z",
    "temaer": [],
    "spor": "rapporter"
-  },
-  {
-   "id": "890330d6a0867932",
-   "tittel": "Lovvedtak om endringer i energiloven mv. (prioritert tilknytning til strømnettet av hensyn til nasjonale sikkerhetsinteresser)",
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2025-2026/vedtak-202526-082/",
-   "ingress": "Vedtak til lov om endringer i energiloven mv. (prioritert tilknytning til strømnettet av hensyn til nasjonale sikkerhetsinteresser)",
-   "kilde": "Stortinget – lovvedtak",
-   "kategori": "Storting",
-   "type": "Lovvedtak 82",
-   "dato": "2026-06-09T00:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [
-    "Energi og strøm"
-   ],
-   "dokument": "Lovvedtak 82 (2025-2026)",
-   "spor": "lopende"
-  },
-  {
-   "id": "0e2141f5ce61c0ba",
-   "tittel": "Lovvedtak om endringer i sikkerhetsloven (organisering av klareringsmyndigheten)",
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2025-2026/vedtak-202526-081/",
-   "ingress": "Vedtak til lov om endringer i sikkerhetsloven (organisering av klareringsmyndigheten)",
-   "kilde": "Stortinget – lovvedtak",
-   "kategori": "Storting",
-   "type": "Lovvedtak 81",
-   "dato": "2026-06-09T00:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [],
-   "dokument": "Lovvedtak 81 (2025-2026)",
-   "spor": "lopende"
-  },
-  {
-   "id": "2edaa2798828e0e3",
-   "tittel": "Lovvedtak om endringer i politiregisterloven og grenseloven mv. (testing og utvikling av informasjonssystemer)",
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2025-2026/vedtak-202526-080/",
-   "ingress": "Vedtak til lov om endringer i politiregisterloven og grenseloven mv. (testing og utvikling av informasjonssystemer)",
-   "kilde": "Stortinget – lovvedtak",
-   "kategori": "Storting",
-   "type": "Lovvedtak 80",
-   "dato": "2026-06-09T00:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [],
-   "dokument": "Lovvedtak 80 (2025-2026)",
-   "spor": "lopende"
-  },
-  {
-   "id": "90f73ad1852693aa",
-   "tittel": "Lovvedtak om endringer i konkursloven mv. (rekonstruksjonsforhandling)",
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2025-2026/vedtak-202526-079/",
-   "ingress": "Vedtak til lov om endringer i konkursloven mv. (rekonstruksjonsforhandling)",
-   "kilde": "Stortinget – lovvedtak",
-   "kategori": "Storting",
-   "type": "Lovvedtak 79",
-   "dato": "2026-06-09T00:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [],
-   "dokument": "Lovvedtak 79 (2025-2026)",
-   "spor": "lopende"
-  },
-  {
-   "id": "662d368c178db0ae",
-   "tittel": "Lovvedtak om endringar i utleveringsloven (behandlinga av utleveringssaker)",
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2025-2026/vedtak-202526-078/",
-   "ingress": "Vedtak til lov om endringar i utleveringsloven (behandlinga av utleveringssaker)",
-   "kilde": "Stortinget – lovvedtak",
-   "kategori": "Storting",
-   "type": "Lovvedtak 78",
-   "dato": "2026-06-09T00:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [],
-   "dokument": "Lovvedtak 78 (2025-2026)",
-   "spor": "lopende"
-  },
-  {
-   "id": "de96618748e40d4b",
-   "tittel": "Lovvedtak om endringer i straffeloven (involvering av mindreårige i kriminalitet)",
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2025-2026/vedtak-202526-077/",
-   "ingress": "Vedtak til lov om endringer i straffeloven (involvering av mindreårige i kriminalitet)",
-   "kilde": "Stortinget – lovvedtak",
-   "kategori": "Storting",
-   "type": "Lovvedtak 77",
-   "dato": "2026-06-09T00:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [],
-   "dokument": "Lovvedtak 77 (2025-2026)",
-   "spor": "lopende"
   }
  ],
  "kalender": [
   {
    "dato": "2026-12-07",
-   "tittel": "Omsetning i olje og gass, industri, bergverk og kraftforsyning , Tall for oktober 2026",
-   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/omsetning-i-olje-og-gass-industri-bergverk-og-kraftforsyning",
+   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for oktober 2026",
+   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
    "temaer": []
   },
   {
    "dato": "2026-12-07",
-   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for oktober 2026",
-   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
+   "tittel": "Omsetning i olje og gass, industri, bergverk og kraftforsyning , Tall for oktober 2026",
+   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/omsetning-i-olje-og-gass-industri-bergverk-og-kraftforsyning",
    "temaer": []
   },
   {

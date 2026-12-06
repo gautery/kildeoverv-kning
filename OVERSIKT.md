@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 06.12.2026 kl. 00:15. Viser de siste 14 dagene (414 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 06.12.2026 kl. 04:57. Viser de siste 14 dagene (399 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -461,21 +461,6 @@ _Sist oppdatert 06.12.2026 kl. 00:15. Viser de siste 14 dagene (414 saker). ★ 
 ### Søndag 22. november
 
 - [FNs klimaforhandlinger avsluttet på overtid: - Vi hadde ønsket større fremskritt](https://www.regjeringen.no/no/aktuelt/cop31-avsluttet2/id3194337/) — Regjeringen · _Energi og strøm_
-- [Lansering: Ny rapport om skjult eierskap](https://taxjustice.no/artikkel/lansering-ny-rapport-om-skjult-eierskap) — Tax Justice Norge
-- [Representantforslag om ei ny retning for barnevernet sitt institusjonstilbod](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200498) — Stortinget – høringer i komiteene
-- [Endringer i EØS-vareloven mv. (gjennomføring av markedstilsynsforordningen) og samtykke til godkjenning av EØS-komiteens beslutning nr. 317/2023 om innlemmelse i EØS-avtalen av forordning (EU) 2019/1020 om markedstilsyn og produktsamsvar (S-delen)](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200505) — Stortinget – høringer i komiteene · _EU og EØS_
-- [Endringer i EØS-vareloven mv. (gjennomføring av markedstilsynsforordningen) og samtykke til godkjenning av EØS-komiteens beslutning nr. 317/2023 om innlemmelse i EØS-avtalen av forordning (EU) 2019/1020 om markedstilsyn og produktsamsvar (L-delen)](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200509) — Stortinget – høringer i komiteene · _EU og EØS_
-- [Representantforslag om å styrke ambulansetenesta og akuttberedskapen i heile Noreg](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200499) — Stortinget – høringer i komiteene
-- [Representantforslag om å bruke offentlige anskaffelser til å fremme sosial bærekraft og arbeidsinkludering](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200513) — Stortinget – høringer i komiteene
-- [Representantforslag om å midlertidig stanse oppkjøp av Nussir, kobbergruva i Kvalsund](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200511) — Stortinget – høringer i komiteene · _Markedsmakt og konkurranse_
-- [Samtykke til inngåelse av avtale med Kommisjonen om tilknytning til EUs avtale om felles anskaffelse av den felles sentrale plattformen for CBAM](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200493) — Stortinget – høringer i komiteene
-- [Representantforslag om å nytte vernetiltaka og handlingsrommet i EØS-avtalen for å attreise nasjonal styring over kraftpolitikken og stabile og rimelege kraftprisar i Noreg](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200485) — Stortinget – høringer i komiteene · _Energi og strøm, EU og EØS_
-- [Endringer i folketrygdloven (refusjon av forskutterte sykepenger mv.)](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200517) — Stortinget – høringer i komiteene · _Markedsmakt og konkurranse, Arbeid og trygd_
-- [Representantforslag om konsesjonssystem for etablering av datasentre](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200427) — Stortinget – høringer i komiteene
-- [Representantforslag om midlertidig stans av økt strømforbruk til datasentre (S-delen)](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200494) — Stortinget – høringer i komiteene · _Energi og strøm_
-- [Representantforslag om stans i datasenterutbygging og kontroll over kraft- og industripolitikken](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200424) — Stortinget – høringer i komiteene
-- [Horizontal Equity of Taxation: Citizen Beliefs and Policy Preferences -- by Pierre Bachas, Christopher A. Hoy, Anders Jensen, Mahvish Shaukat](https://www.nber.org/papers/w36007) — NBER working papers · _Skatt_
-- [Preconception Medicaid and Maternal and Infant Health: Evidence from Linked Administrative Data -- by Genna Campain, Sarah Miller, Petra Persson, Maya Rossin-Slater, Laura Wherry, Katlyn N. King](https://www.nber.org/papers/w36033) — NBER working papers
 
 ## Status for kildene
 
