@@ -1,5 +1,5 @@
 {
- "oppdatert": "2026-12-06T21:50:19Z",
+ "oppdatert": "2026-12-07T03:26:52Z",
  "utvalgt": [],
  "saker": [
   {
@@ -12737,69 +12737,9 @@
     "Offentlige finanser"
    ],
    "spor": "rapporter"
-  },
-  {
-   "id": "f9235f1e19fc5bf4",
-   "tittel": "Lovvedtak om datadeling og dataforvaltning (dataforvaltningsloven)",
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2025-2026/vedtak-202526-083/",
-   "ingress": "Vedtak til lov om datadeling og dataforvaltning (dataforvaltningsloven)",
-   "kilde": "Stortinget – lovvedtak",
-   "kategori": "Storting",
-   "type": "Lovvedtak 83",
-   "dato": "2026-06-10T00:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [],
-   "dokument": "Lovvedtak 83 (2025-2026)",
-   "spor": "lopende"
-  },
-  {
-   "id": "f795aa3f5dd36aec",
-   "tittel": "Lovvedtak om endringer i straffeprosessloven",
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2025-2026/vedtak-202526-084/",
-   "ingress": "Vedtak til lov om endringer i straffeprosessloven",
-   "kilde": "Stortinget – lovvedtak",
-   "kategori": "Storting",
-   "type": "Lovvedtak 84",
-   "dato": "2026-06-10T00:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [],
-   "dokument": "Lovvedtak 84 (2025-2026)",
-   "spor": "lopende"
   }
  ],
  "kalender": [
-  {
-   "dato": "2026-12-07",
-   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for oktober 2026",
-   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
-   "temaer": []
-  },
-  {
-   "dato": "2026-12-07",
-   "tittel": "Omsetning i olje og gass, industri, bergverk og kraftforsyning , Tall for oktober 2026",
-   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/omsetning-i-olje-og-gass-industri-bergverk-og-kraftforsyning",
-   "temaer": []
-  },
-  {
-   "dato": "2026-12-07",
-   "tittel": "Internasjonale reservar og valutalikviditet, Tall for november 2026",
-   "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
-   "temaer": []
-  },
-  {
-   "dato": "2026-12-07",
-   "tittel": "Omsetningsindeks for tjenester, Tall for oktober 2026",
-   "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/omsetningsindeks-for-tjenester",
-   "temaer": []
-  },
-  {
-   "dato": "2026-12-07",
-   "tittel": "Produksjonsindeks for tjenester, Tall for oktober 2026",
-   "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/produksjonsindeks-for-tjenester",
-   "temaer": []
-  },
   {
    "dato": "2026-12-08",
    "tittel": "Offentlig forvaltnings fordringer og gjeld, Tall for 3. kvartal 2026",
@@ -12920,14 +12860,14 @@
   },
   {
    "dato": "2026-12-15",
-   "tittel": "Utenrikshandel med varer, Tall for november 2026",
-   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer",
+   "tittel": "Byggekostnadsindeks for røyrleggjararbeid i kontor- og forretningsbygg, Tall for november 2026",
+   "lenke": "https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-royrleggjararbeid-i-kontor-og-forretningsbygg",
    "temaer": []
   },
   {
    "dato": "2026-12-15",
-   "tittel": "Byggekostnadsindeks for røyrleggjararbeid i kontor- og forretningsbygg, Tall for november 2026",
-   "lenke": "https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-royrleggjararbeid-i-kontor-og-forretningsbygg",
+   "tittel": "Utenrikshandel med varer, Tall for november 2026",
+   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer",
    "temaer": []
   },
   {
@@ -13000,14 +12940,14 @@
   },
   {
    "dato": "2026-12-21",
-   "tittel": "Trafikkulykker med personskade, Tall for november 2026",
-   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
+   "tittel": "Internasjonale reservar og valutalikviditet, Tall for november 2026",
+   "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
    "temaer": []
   },
   {
    "dato": "2026-12-21",
-   "tittel": "Internasjonale reservar og valutalikviditet, Tall for november 2026",
-   "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
+   "tittel": "Trafikkulykker med personskade, Tall for november 2026",
+   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
    "temaer": []
   },
   {
@@ -13081,6 +13021,26 @@
    "tittel": "Eksport av laks, Tall for uke 52 2026",
    "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
    "temaer": []
+  },
+  {
+   "dato": "2027-01-06",
+   "tittel": "Eksport av laks, Tall for uke 53 2026",
+   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-06",
+   "tittel": "Barnevernsinstitusjoner, Tall for 2025",
+   "lenke": "https://www.ssb.no/sosiale-forhold-og-kriminalitet/barne-og-familievern/statistikk/barnevernsinstitusjoner",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-06",
+   "tittel": "Digitalisering og IKT i offentlig sektor, Tall for 2026",
+   "lenke": "https://www.ssb.no/teknologi-og-innovasjon/informasjons-og-kommunikasjonsteknologi-ikt/statistikk/digitalisering-og-ikt-i-offentlig-sektor",
+   "temaer": [
+    "Offentlige finanser"
+   ]
   }
  ],
  "status": [

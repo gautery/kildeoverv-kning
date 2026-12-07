@@ -1,35 +1,5 @@
 [
  {
-  "dato": "2026-12-07",
-  "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for oktober 2026",
-  "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
-  "temaer": []
- },
- {
-  "dato": "2026-12-07",
-  "tittel": "Omsetning i olje og gass, industri, bergverk og kraftforsyning , Tall for oktober 2026",
-  "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/omsetning-i-olje-og-gass-industri-bergverk-og-kraftforsyning",
-  "temaer": []
- },
- {
-  "dato": "2026-12-07",
-  "tittel": "Internasjonale reservar og valutalikviditet, Tall for november 2026",
-  "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
-  "temaer": []
- },
- {
-  "dato": "2026-12-07",
-  "tittel": "Omsetningsindeks for tjenester, Tall for oktober 2026",
-  "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/omsetningsindeks-for-tjenester",
-  "temaer": []
- },
- {
-  "dato": "2026-12-07",
-  "tittel": "Produksjonsindeks for tjenester, Tall for oktober 2026",
-  "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/produksjonsindeks-for-tjenester",
-  "temaer": []
- },
- {
   "dato": "2026-12-08",
   "tittel": "Offentlig forvaltnings fordringer og gjeld, Tall for 3. kvartal 2026",
   "lenke": "https://www.ssb.no/offentlig-sektor/offentlig-forvaltning/statistikk/offentlig-forvaltnings-fordringer-og-gjeld",
@@ -149,14 +119,14 @@
  },
  {
   "dato": "2026-12-15",
-  "tittel": "Utenrikshandel med varer, Tall for november 2026",
-  "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer",
+  "tittel": "Byggekostnadsindeks for røyrleggjararbeid i kontor- og forretningsbygg, Tall for november 2026",
+  "lenke": "https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-royrleggjararbeid-i-kontor-og-forretningsbygg",
   "temaer": []
  },
  {
   "dato": "2026-12-15",
-  "tittel": "Byggekostnadsindeks for røyrleggjararbeid i kontor- og forretningsbygg, Tall for november 2026",
-  "lenke": "https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-royrleggjararbeid-i-kontor-og-forretningsbygg",
+  "tittel": "Utenrikshandel med varer, Tall for november 2026",
+  "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer",
   "temaer": []
  },
  {
@@ -229,14 +199,14 @@
  },
  {
   "dato": "2026-12-21",
-  "tittel": "Trafikkulykker med personskade, Tall for november 2026",
-  "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
+  "tittel": "Internasjonale reservar og valutalikviditet, Tall for november 2026",
+  "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
   "temaer": []
  },
  {
   "dato": "2026-12-21",
-  "tittel": "Internasjonale reservar og valutalikviditet, Tall for november 2026",
-  "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
+  "tittel": "Trafikkulykker med personskade, Tall for november 2026",
+  "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
   "temaer": []
  },
  {
@@ -310,5 +280,25 @@
   "tittel": "Eksport av laks, Tall for uke 52 2026",
   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
   "temaer": []
+ },
+ {
+  "dato": "2027-01-06",
+  "tittel": "Eksport av laks, Tall for uke 53 2026",
+  "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
+  "temaer": []
+ },
+ {
+  "dato": "2027-01-06",
+  "tittel": "Barnevernsinstitusjoner, Tall for 2025",
+  "lenke": "https://www.ssb.no/sosiale-forhold-og-kriminalitet/barne-og-familievern/statistikk/barnevernsinstitusjoner",
+  "temaer": []
+ },
+ {
+  "dato": "2027-01-06",
+  "tittel": "Digitalisering og IKT i offentlig sektor, Tall for 2026",
+  "lenke": "https://www.ssb.no/teknologi-og-innovasjon/informasjons-og-kommunikasjonsteknologi-ikt/statistikk/digitalisering-og-ikt-i-offentlig-sektor",
+  "temaer": [
+   "Offentlige finanser"
+  ]
  }
 ]
