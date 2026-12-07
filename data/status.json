@@ -146,8 +146,8 @@
  },
  {
   "navn": "NBER working papers",
-  "ok": true,
-  "feil": null
+  "ok": false,
+  "feil": "504 Server Error: Gateway Time-out for url: https://back.nber.org/rss/new.xml"
  },
  {
   "navn": "EU Tax Observatory",

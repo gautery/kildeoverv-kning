@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 07.12.2026 kl. 04:27. Viser de siste 14 dagene (398 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 07.12.2026 kl. 16:13. Viser de siste 14 dagene (404 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -13,7 +13,6 @@ _Sist oppdatert 07.12.2026 kl. 04:27. Viser de siste 14 dagene (398 saker). ★ 
 - **[Påminnelse: To nye rapporter om eldrebølgen](https://kommunikasjon.ntb.no/pressemelding/19151698/paminnelse-to-nye-rapporter-om-eldrebolgen?lang=no)** – Riksrevisjonen, 25.11
 - **[NOU 2026: 15 - Teknisk beregningsutvalg for kommunal og fylkeskommunal økonomi](https://www.regjeringen.no/no/dokumenter/nou-2026-15/id3194640/)** – NOU, 25.11
 - **[God oppfølging av statlige eierselskap](https://kommunikasjon.ntb.no/pressemelding/19151748/god-oppfolging-av-statlige-eierselskap?lang=no)** – Riksrevisjonen, 24.11
-- **[Riksrevisjonen legger frem to nye rapporter om eldrebølgen](https://kommunikasjon.ntb.no/pressemelding/19147828/riksrevisjonen-legger-frem-to-nye-rapporter-om-eldrebolgen?lang=no)** – Riksrevisjonen, 23.11
 
 ## Kommer fra SSB (relevant for temaene dine)
 
@@ -27,6 +26,34 @@ _Sist oppdatert 07.12.2026 kl. 04:27. Viser de siste 14 dagene (398 saker). ★ 
 
 ## Alt nytt, dag for dag
 
+
+### Mandag 7. desember
+
+- [BPA-ekspertutvalget overleverer sin rapport](https://www.regjeringen.no/no/aktuelt/bpa-ekspertutvalget-overleverer-sin-rapport/id3196021/) — Regjeringen
+- [Utenriksdepartementet endrer reiseadvarselen for Malaysia](https://www.regjeringen.no/no/aktuelt/utenriksdepartementet-endrer-reiseadvarselen-for-malaysia/id3196159/) — Regjeringen
+- [Utenriksdepartementet fjerner reiseadvarselen for Cuba](https://www.regjeringen.no/no/aktuelt/utenriksdepartementet-fjerner-reiseadvarselen-for-cuba/id3196157/) — Regjeringen
+- [Innlegg i Stortingets debatt om statsbudsjettet](https://www.regjeringen.no/no/aktuelt/innlegg-i-stortingets-debatt-om-statsbudsjettet/id3196002/) — Regjeringen · _Offentlige finanser_
+- [Sp har sikret at dagens rammevilkår for petroleumsindustrien videreføres](https://www.senterpartiet.no/aktuelt/sp-har-sikret-at-dagens-rammevilkar-for-petroleumsindustrien-viderefores) — Senterpartiet
+- [Presseinvitasjon: Hvordan skal Norge utvikle romkompetansen?](https://www.regjeringen.no/no/aktuelt/presseinvitasjon-hvordan-skal-norge-utvikle-romkompetansen/id3196046/) — Regjeringen
+- [Høring - forslag til revidert forordning om Den europeiske grense- og kystvakt (Frontex)](https://www.regjeringen.no/no/dokumenter/horing-forslag-til-revidert-forordning-om-den-europeiske-grense-og-kystvakt-frontex/id3196042/) — Regjeringen · Høring · _EU og EØS_
+- [– Norge har ikke en styringsdyktig regjering](https://hoyre.no/2026/12/07/norge-har-ikke-en-styringsdyktig-regjering/) — Høyre
+- [MDG kutter utslipp og begrenser oljeleting i Arktis](https://mdg.no/politikk/aktuelt/nyhet/budsjett-2027) — MDG
+- [Programkomiteens endelige utkast til Bergen FrPs partiprogram](https://news.google.com/rss/articles/CBMimwFBVV95cUxOcFpSMUNFNl95WXB5ejljb0RnbWU3UmdSS1BrSkFJeXJzSWIyMHZKQTVGUURIS3pyUWZieVpmRTRaX3MxaC1Cbm4xWkUtUmRBTEc5bmlBNmp0anBsU01fb21yRXJlVlJsOFF0dTFpVm4zU0lKOXgxckpZOWR0T0NOeUdjVmFuZUM4LVU3YVJRcVg4b3BBcUI2UzBDOA?oc=5) — FrP
+- [Presseinvitasjon: Vil mobilisere mer privat kapital til norske vekstbedrifter](https://www.regjeringen.no/no/aktuelt/presseinvitasjon-vil-mobilisere-mer-privat-kapital-til-norske-vekstbedrifter/id3196019/) — Regjeringen
+- [Kompetanse for digital omstilling i offentlig sektor](https://www.regjeringen.no/no/dokumenter/kompetanse-for-digital-omstilling-i-offentlig-sektor/id3195893/) — Regjeringen · Dokument · _Offentlige finanser_
+- [Regjeringa og KS vil ruste leiarar for digital omstilling](https://www.regjeringen.no/no/aktuelt/regjeringa-og-ks-vil-ruste-leiarar-for-digital-omstilling/id3196000/) — Regjeringen
+- [Endelig budsjettenighet](https://www.sv.no/blog/2026/12/07/endelig-budsjettenighet/) — SV · _Ulikhet og fordeling, Offentlige finanser_
+- [Flertall for statsbudsjettet 2027: Senterpartiet sikrer store løft for hele landet](https://www.senterpartiet.no/aktuelt/flertall-for-statsbudsjettet-2027-senterpartiet-sikrer-store-loft-for-hele-landet) — Senterpartiet · _Offentlige finanser_
+- [Tildelingsbrev, årsrapporter og instrukser – Samferdselsdepartementet](https://www.regjeringen.no/no/dokument/dep/sd/tildelingsbrev-arsrapporter-og-instrukser-samferdselsdepartementet/id749211/) — Regjeringen
+- [Svak vekst i industriproduksjonen](https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning/artikler/svak-vekst-i-industriproduksjonen) — SSB
+- [Omsetningen i industrien ned i oktober](https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/omsetning-i-olje-og-gass-industri-bergverk-og-kraftforsyning/artikler/endringer-i-industriomsetningen) — SSB
+- [Håndverkere får oftest godkjent yrkesskade](https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/arbeidsulykker/artikler/handverkere-far-oftest-godkjent-yrkesskade) — SSB
+- [Levekårsundersøkelsen om helse 2025](https://www.ssb.no/helse/helseforhold-og-levevaner/artikler/levekarsundersokelsen-om-helse-2025) — SSB · _EU og EØS_
+- [Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning](https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning) — SSB
+- [Omsetning i olje og gass, industri, bergverk og kraftforsyning](https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/omsetning-i-olje-og-gass-industri-bergverk-og-kraftforsyning) — SSB
+- [Produksjonsindeks for tjenester](https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/produksjonsindeks-for-tjenester) — SSB
+- [Omsetningsindeks for tjenester](https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/omsetningsindeks-for-tjenester) — SSB
+- [Representantforslag om å redde Amandaprisen](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-069s/) — Stortinget – representantforslag · Dokument 8:69 S
 
 ### Fredag 4. desember
 
@@ -439,27 +466,9 @@ _Sist oppdatert 07.12.2026 kl. 04:27. Viser de siste 14 dagene (398 saker). ★ 
 
 - [– Dette fremstår uklokt](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEUWJ4bm0yQTlkQjQ1S0p3em5pbkhzUjRlcmNsWE5nbktZNGFueS16STNjUlFzWFVqX1Fxb2Npa1hRRVIzTXZSeV9qNm03bzJjQjdmVVZ4WEkwRHc4?oc=5) — FrP
 - [Møte med Nord-Fosen siida](https://www.regjeringen.no/no/aktuelt/mote-med-nord-fosen-siida/id3194546/) — Regjeringen
-- [Formål, organisering og historikk for regjeringen.no](https://www.regjeringen.no/no/om-nettstedet/strategi-organisering-og-historikk-/id450433/) — Regjeringen
-- [Presseinvitasjon: Overrekkelse av rapport om bærekraftig fôr](https://www.regjeringen.no/no/aktuelt/overrekkelse-av-rapport-om-barekraftig-for2/id3194453/) — Regjeringen
-- [Skal stanse kriminelle som forsøker å utnytte offentlige ordninger](https://www.regjeringen.no/no/aktuelt/skal-stanse-kriminelle-som-forsoker-a-utnytte-offentlige-ordninger/id3194372/) — Regjeringen
-- [National report United Kingdom: Legal analysis part 1](https://www.fafo.no/publikasjoner/andre-fafo-publikasjoner/national-report-united-kingdom-legal-analysis-part-1) — Fafo
-- [MDGs beste tips til brukte julegaver](https://mdg.no/politikk/aktuelt/nyhet/brukte-julegaver) — MDG
-- [Democratizing Venture Capital: Tax Incentives and the Geographic Expansion of Startup Investing -- by Murillo Campello, Guilherme Junqueira](https://www.nber.org/papers/w36039) — NBER working papers · _Skatt_
-- [Mental Models of Fiscal Policy -- by Francesco Bianchi, Era Dabla-Norris, Radhika Goyal, Victoria Haver, Salma Khalid](https://www.nber.org/papers/w36043) — NBER working papers
-- [Are Republicans and Democrats Different Taxpayers? Evidence From Property Tax Appeals -- by Brad C. Nathan, Ricardo Perez-Truglia, Alejandro Zentner](https://www.nber.org/papers/w36055) — NBER working papers · _Skatt_
-- [Beyond the First Best: Welfare and OPEC Market Power -- by John Asker, Allan Collard-Wexler, Charlotte De Cannière, Jan De Loecker](https://www.nber.org/papers/w36058) — NBER working papers · _Markedsmakt og konkurranse_
-- [Regjeringen vil vite mer om hvorfor mange innvandrere står utenfor arbeidslivet](https://www.regjeringen.no/no/aktuelt/regjeringen-vil-vite-mer-om-hvorfor-mange-innvandrere-star-utenfor-arbeidslivet/id3194401/) — Regjeringen · _Arbeid og trygd_
-- [Presseinvitasjon: Første innspillsmøte om helsereformen holdes i Fredrikstad](https://www.regjeringen.no/no/aktuelt/forste-innspillsmote-om-helsereformen-holdes-i-fredrikstad/id3194400/) — Regjeringen
-- ★ [Riksrevisjonen legger frem to nye rapporter om eldrebølgen](https://kommunikasjon.ntb.no/pressemelding/19147828/riksrevisjonen-legger-frem-to-nye-rapporter-om-eldrebolgen?lang=no) — Riksrevisjonen · Riksrevisjonen
-- [Rana kommune - Innsigelse til kommuneplanens arealdel 2023-2033](https://www.regjeringen.no/no/dokumenter/rana-kommune-innsigelse-til-kommuneplanens-arealdel-2023-2033/id3194385/) — Regjeringen · Dokument
-- [Regjeringen vil styrke atomberedskapen](https://www.regjeringen.no/no/aktuelt/regjeringen-vil-styrke-atomberedskapen/id3194336/) — Regjeringen · _Offentlige finanser, EU og EØS_
-- [18,3 millioner til UNICEF for deres arbeid mot ebola i DR Kongo](https://www.regjeringen.no/no/aktuelt/183-millioner-til-unicef-for-deres-arbeid-mot-ebola-i-dr-kongo/id3194317/) — Regjeringen
-- [Færre sykepleiere og barnehageassistenter i utleienæringen](https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/antall-arbeidsforhold-og-lonn/artikler/faerre-sykepleiere-og-barnehageassistenter-i-utleienaeringen) — SSB · _Arbeid og trygd, Bolig, Velferd og privatisering_
-- [Energieffektivisering er i vinden](https://www.ssb.no/teknologi-og-innovasjon/forskning-og-innovasjon-i-naeringslivet/statistikk/naeringspolitiske-virkemidler/artikler/energieffektivisering-er-i-vinden) — SSB · _Offentlige finanser, Energi og strøm_
-- [Nærings- og forskningspolitiske virkemidler](https://www.ssb.no/teknologi-og-innovasjon/forskning-og-innovasjon-i-naeringslivet/statistikk/naeringspolitiske-virkemidler) — SSB
-- [Migrasjon og integrering 2025–2026](https://www.regjeringen.no/no/dokumenter/migrasjon-og-integrering-20252026/id3193356/) — Regjeringen · Dokument
 
 ## Status for kildene
 
 Disse kildene feilet ved siste kjøring:
 - ⚠️ **Venstre**: klarte ikke å lese strømmen (<unknown>:8:490: not well-formed (invalid token))
+- ⚠️ **NBER working papers**: 504 Server Error: Gateway Time-out for url: https://back.nber.org/rss/new.xml
