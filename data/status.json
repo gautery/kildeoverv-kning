@@ -147,7 +147,7 @@
  {
   "navn": "NBER working papers",
   "ok": false,
-  "feil": "503 Server Error: Service Unavailable for url: https://back.nber.org/rss/new.xml"
+  "feil": "HTTPSConnectionPool(host='www.nber.org', port=443): Read timed out. (read timeout=40)"
  },
  {
   "navn": "EU Tax Observatory",

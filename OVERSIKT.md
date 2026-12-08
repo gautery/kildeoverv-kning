@@ -1,9 +1,11 @@
 # Kildeovervåkning
 
-_Sist oppdatert 08.12.2026 kl. 05:21. Viser de siste 14 dagene (385 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 08.12.2026 kl. 17:41. Viser de siste 14 dagene (406 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
+- **[Norges støtte av våpensystem i tråd med Ukrainas behov](https://kommunikasjon.ntb.no/pressemelding/19165663/norges-stotte-av-vapensystem-i-trad-med-ukrainas-behov?lang=no)** – Riksrevisjonen, 08.12
+- **[Innovasjon Noreg bør forbetre sin praksis for å utløyse prosjekta med størst potensial for vekst og verdiskaping](https://kommunikasjon.ntb.no/pressemelding/19164078/innovasjon-noreg-bor-forbetre-sin-praksis-for-a-utloyse-prosjekta-med-storst-potensial-for-vekst-og-verdiskaping?lang=no)** – Riksrevisjonen, 08.12
 - **[Prop. 33 L (2026–2027) - Lov om beskyttelse av norsk forsvarsteknologi (forsvarsteknologiloven)](https://www.regjeringen.no/no/dokumenter/prop.-33-l-20262027/id3195440/)** – Proposisjon, 04.12
 - **[Prop. 30 L (2026–2027) - Endringer i vassdragsreguleringsloven og vannfallrettighetsloven (felles konsesjonskraftpris)](https://www.regjeringen.no/no/dokumenter/prop.-30-l-20262027/id3195492/)** – Proposisjon, 04.12
 - **[Prop. 32 L (2026–2027) - Endringer i arbeids- og velferdsforvaltningsloven (behandlingsansvar i arbeids- og velferdsforvaltningen)](https://www.regjeringen.no/no/dokumenter/prop.-32-l-20262027/id3194838/)** – Proposisjon, 27.11
@@ -12,7 +14,6 @@ _Sist oppdatert 08.12.2026 kl. 05:21. Viser de siste 14 dagene (385 saker). ★ 
 - **[Eldrebølgen er her nå, bør alarmen gå?](https://kommunikasjon.ntb.no/pressemelding/19154909/eldrebolgen-er-her-na-bor-alarmen-ga?lang=no)** – Riksrevisjonen, 26.11
 - **[Påminnelse: To nye rapporter om eldrebølgen](https://kommunikasjon.ntb.no/pressemelding/19151698/paminnelse-to-nye-rapporter-om-eldrebolgen?lang=no)** – Riksrevisjonen, 25.11
 - **[NOU 2026: 15 - Teknisk beregningsutvalg for kommunal og fylkeskommunal økonomi](https://www.regjeringen.no/no/dokumenter/nou-2026-15/id3194640/)** – NOU, 25.11
-- **[God oppfølging av statlige eierselskap](https://kommunikasjon.ntb.no/pressemelding/19151748/god-oppfolging-av-statlige-eierselskap?lang=no)** – Riksrevisjonen, 24.11
 
 ## Kommer fra SSB (relevant for temaene dine)
 
@@ -27,8 +28,50 @@ _Sist oppdatert 08.12.2026 kl. 05:21. Viser de siste 14 dagene (385 saker). ★ 
 ## Alt nytt, dag for dag
 
 
+### Tirsdag 8. desember
+
+- [Representantforslag om å sikre pendlerparkering ved nye Moss stasjon og ved jernbanestasjoner i hele landet](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200564) — Stortinget – høringer i komiteene
+- [Representantforslag om å gjenreise tilliten til jernbanen](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200562) — Stortinget – høringer i komiteene
+- [Representantforslag om å sikre fremtiden til Kystruten](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200561) — Stortinget – høringer i komiteene
+- [Endringer i vassdragsreguleringsloven og vannfallrettighetsloven (felles konsesjonskraftpris)](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200569) — Stortinget – høringer i komiteene · _Energi og strøm_
+- [To norske prosjekter får strategisk status](https://www.regjeringen.no/no/aktuelt/to-norske-prosjekter-far-strategisk-status/id3196278/) — Regjeringen
+- [Høring om gjennomføring av returforordningen i norsk rett](https://www.regjeringen.no/no/aktuelt/horing-om-gjennomforing-av-returforordningen-i-norsk-rett/id3196468/) — Regjeringen · Høring · _EU og EØS_
+- [Enighet om Oslo-budsjettet!](https://news.google.com/rss/articles/CBMibEFVX3lxTE1NU3pPV0thUHd2VW5RaUEyTFhLTHFKa21waTdRRUFFQnVOTEs2SkN3M0xlX1p0NjNKNXdkRHgtZnpwc0xza1lyTkY0MkdwbWVsQndLRGRSLTM0SVBvWTIxOE5nSTZ2NWtUZEtxQQ?oc=5) — FrP · _Offentlige finanser_
+- [Regjeringen tar grep for mer ombygging og klimavennlig bygging](https://www.regjeringen.no/no/aktuelt/regjeringen-tar-grep-for-mer-ombygging-og-klimavennlig-bygging/id3196244/) — Regjeringen · _Bolig_
+- ★ [Norges støtte av våpensystem i tråd med Ukrainas behov](https://kommunikasjon.ntb.no/pressemelding/19165663/norges-stotte-av-vapensystem-i-trad-med-ukrainas-behov?lang=no) — Riksrevisjonen · Riksrevisjonen
+- [KrF kjemper for styrket kommuneøkonomi](https://krf.no/nyheter/krf-kjemper-for-styrket-kommuneokonomi/) — KrF · _Offentlige finanser, Velferd og privatisering_
+- ★ [Innovasjon Noreg bør forbetre sin praksis for å utløyse prosjekta med størst potensial for vekst og verdiskaping](https://kommunikasjon.ntb.no/pressemelding/19164078/innovasjon-noreg-bor-forbetre-sin-praksis-for-a-utloyse-prosjekta-med-storst-potensial-for-vekst-og-verdiskaping?lang=no) — Riksrevisjonen · Riksrevisjonen
+- [Sp med ros til NRK si distriktssatsing](https://www.senterpartiet.no/aktuelt/sp-med-ros-til-nrk-si-distriktssatsing) — Senterpartiet
+- [Innspill til politiske prosesser i 2026](https://taxjustice.no/artikkel/innspill-til-politiske-prosesser-i-2026) — Tax Justice Norge · _Skatt_
+- [Pressekonferanse med statsministeren og fredsprisvinnaren](https://www.regjeringen.no/no/aktuelt/pressekonferanse-med-statsministeren-og-fredsprisvinnaren/id3195364/) — Regjeringen
+- [Sp med gjennomslag for styrking av sjukehusøkonomien](https://www.senterpartiet.no/aktuelt/sp-med-gjennomslag-for-styrking-av-sjukehusokonomien) — Senterpartiet
+- [Eksportkontroll – oppdatering i varelistene](https://www.regjeringen.no/no/aktuelt/eksportkontroll-oppdatering-i-varelistene/id3196250/) — Regjeringen
+- [Petroleumsvirksomheten bidro til 216 000 arbeidsplasser i Norge i 2025](https://www.regjeringen.no/no/aktuelt/petroleumsvirksomheten-bidro-til-216-000-arbeidsplasser-i-norge-i-2025/id3196238/) — Regjeringen · _Arbeid og trygd, Energi og strøm_
+- [Høring - Forslag til endringer i utlendingsloven for å gjennomføre returforordningen i norsk rett (del I)](https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-utlendingsloven-for-a-gjennomfore-returforordningen-i-norsk-rett-del-i/id3196194/) — Regjeringen · Høring · _EU og EØS_
+- [Norge en betydelig maritim partner for USA viser ny rapport](https://www.regjeringen.no/no/aktuelt/norge-en-betydelig-maritim-partner-for-usa-viser-ny-rapport/id3196187/) — Regjeringen
+- [Norwegian maritime activity in the US](https://www.regjeringen.no/no/dokumenter/norwegian-maritime-activity-in-the-us/id3196190/) — Regjeringen · Dokument
+- [Noreg og Færøyane einige om fiskekvoteavtale for 2027](https://www.regjeringen.no/no/aktuelt/noreg-og-faroyane-einige-om-fiskekvoteavtale-for-2027/id3196182/) — Regjeringen
+- [Kompetanse for et teknologiklart forsvar](https://www.regjeringen.no/no/dokumenter/kompetanse-for-et-teknologiklart-forsvar/id3196068/) — Regjeringen · Dokument
+- [Ny strategi for teknologikompetanse i forsvarssektoren](https://www.regjeringen.no/no/aktuelt/ny-strategi-for-teknologikompetanse-i-forsvarssektoren/id3196062/) — Regjeringen
+- [Mange unge er utenfor arbeid og utdanning – men de fleste i bare en kort periode](https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/mange-unge-er-utenfor-arbeid-og-utdanning-men-de-fleste-i-bare-en-kort-periode) — SSB
+- [En av fem flyktninger har sekundærflyttet](https://www.ssb.no/befolkning/innvandrere/artikler/en-av-fem-flyktninger-har-sekundaerflyttet) — SSB
+- [Mange får høyere inntekt etter flytting](https://www.ssb.no/befolkning/innvandrere/artikler/mange-far-hoyere-inntekt-etter-flytting) — SSB
+- [Det bygges færre fritidsbygg enn tidligere](https://www.ssb.no/natur-og-miljo/areal/statistikk/fritidsbyggomrader/artikler/det-bygges-faerre-fritidsbygg-enn-tidligere) — SSB
+- [Auke av biologisk avfall til biogassproduksjon i Noreg](https://www.ssb.no/natur-og-miljo/avfall/statistikk/avfallshandtering-ved-avfallsanlegg/artikler/auke-av-biologisk-avfall-til-biogassproduksjon-i-noreg) — SSB
+- [Høyere overføringer og subsidier](https://www.ssb.no/offentlig-sektor/offentlig-forvaltning/statistikk/offentlig-forvaltnings-inntekter-og-utgifter/artikler/hoyere-overforinger-og-subsidier) — SSB
+- [Fritidsbyggområder](https://www.ssb.no/natur-og-miljo/areal/statistikk/fritidsbyggomrader) — SSB
+- [Avfallshandtering ved avfallsanlegg](https://www.ssb.no/natur-og-miljo/avfall/statistikk/avfallshandtering-ved-avfallsanlegg) — SSB
+- [Offentlig forvaltnings fordringer og gjeld](https://www.ssb.no/offentlig-sektor/offentlig-forvaltning/statistikk/offentlig-forvaltnings-fordringer-og-gjeld) — SSB
+- [Offentlig forvaltnings inntekter og utgifter](https://www.ssb.no/offentlig-sektor/offentlig-forvaltning/statistikk/offentlig-forvaltnings-inntekter-og-utgifter) — SSB
+- [Dokument 8:71 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-071s/) — Stortinget – representantforslag
+- [Innst. 108 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-108s/) — Stortinget – innstillinger
+- [Innst. 8 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-008s/) — Stortinget – innstillinger · _Offentlige finanser_
+- [Innst. 10 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-010s/) — Stortinget – innstillinger · _Offentlige finanser_
+- [Innst. 109 L (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-109l/) — Stortinget – innstillinger · _Offentlige finanser, Arbeid og trygd_
+
 ### Mandag 7. desember
 
+- [Statsministerens innlegg under finansdebatten i Stortinget](https://www.regjeringen.no/no/aktuelt/statsministerens-innlegg-under-finansdebatten-i-stortinget/id3196231/) — Regjeringen · _Skatt, Energi og strøm, Velferd og privatisering_
 - [BPA-ekspertutvalget overleverer sin rapport](https://www.regjeringen.no/no/aktuelt/bpa-ekspertutvalget-overleverer-sin-rapport/id3196021/) — Regjeringen
 - [Utenriksdepartementet endrer reiseadvarselen for Malaysia](https://www.regjeringen.no/no/aktuelt/utenriksdepartementet-endrer-reiseadvarselen-for-malaysia/id3196159/) — Regjeringen
 - [Utenriksdepartementet fjerner reiseadvarselen for Cuba](https://www.regjeringen.no/no/aktuelt/utenriksdepartementet-fjerner-reiseadvarselen-for-cuba/id3196157/) — Regjeringen
@@ -59,6 +102,7 @@ _Sist oppdatert 08.12.2026 kl. 05:21. Viser de siste 14 dagene (385 saker). ★ 
 
 - [Norge takker FNs torturkomite for konstruktiv dialog](https://www.regjeringen.no/no/aktuelt/norge-takker-fns-torturkomite-for-konstruktiv-dialog/id3195931/) — Regjeringen
 - [Internasjonal skipsfart: Viktige framsteg for ny klimaavtale](https://www.regjeringen.no/no/aktuelt/viktige-framsteg-for-ny-klimaavtale/id3195956/) — Regjeringen · _Energi og strøm_
+- [Statsministerens tale ved en markering for alle kretsvinnerne til «Årets ildsjel»](https://www.regjeringen.no/no/aktuelt/statsministerens-tale-ved-en-markering-for-alle-kretsvinnerne-til-arets-ildsjel/id3196226/) — Regjeringen
 - [Idretts-ildsjeler fra hele landet deltok på mottakelse](https://www.regjeringen.no/no/aktuelt/idretts-ildsjeler-fra-hele-landet-deltokpa-mottakelse/id3195928/) — Regjeringen
 - [Arbeidet med kvantesikker kryptografi må prioriteres](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/arbeidet-med-kvantesikker-kryptografi-ma-prioriteres/) — Finanstilsynet
 - [Rammeplanen for ingeniørutdanningen beholdes](https://www.regjeringen.no/no/aktuelt/rammeplanen-for-ingeniorutdanningen-beholdes/id3195927/) — Regjeringen
@@ -70,6 +114,7 @@ _Sist oppdatert 08.12.2026 kl. 05:21. Viser de siste 14 dagene (385 saker). ★ 
 - [Høring - forslag til endringer i gjeldsinformasjonsloven og gjeldsinformasjonsforskriften](https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-gjeldsinformasjonsloven-og-gjeldsinformasjonsforskriften-endringer-i-bruken-av-gjeldsopplysninger/id3195787/) — Regjeringen · Høring
 - [Høyring av endringar i gjeldsinformasjonslova: Vil endre lova for å hindre misbruk av gjeldsinformasjon](https://www.regjeringen.no/no/aktuelt/vil-endre-lova-for-a-hindre-misbruk-av-gjeldsinformasjon/id3195826/) — Regjeringen
 - [Budsjettavtalen er klar: Færre flyktninger, mindre byråkrati og mer til skolen](https://news.google.com/rss/articles/CBMisAFBVV95cUxOZXFfdm9ydUFmZlAxejVSREV1QlZKSFdURTdqb3hwRkdoOS1nMkZzZHcxLTREZG5ONkZYbE1qd2QxU2w5MnpZeV9Ic2tadTNuay1XQ3B3T1ZwdHROSC14a3RvdzBaU3IwN3Nod2s4TUhXclgyMHI0ZG90Rl84Y1I4b3ItTUxqTEFGTU5HcnJSb18ybjkxaWx1Nkk3UnBocGs1VEtiUlpucWM1RWpPOHF0ZA?oc=5) — FrP · _Offentlige finanser_
+- [Gratulasjon til statsministeren i Sverige](https://www.regjeringen.no/no/dokumenter/gratulasjon-til-statsministeren-i-sverige/id3196241/) — Regjeringen · Dokument
 - [Vernar 16 skogområde i Trøndelag og Nordland](https://www.regjeringen.no/no/aktuelt/vernar-16-skogomrade-i-trondelag-og-nordland/id3195836/) — Regjeringen
 - [Kommunene kan innføre cruiseavgift](https://www.regjeringen.no/no/aktuelt/kommunene-kan-innfore-cruiseavgift/id3195815/) — Regjeringen · _Skatt_
 - [Fastsettelse av forskrift om kommunal cruiseavgift (cruiseavgiftsforskriften)](https://www.regjeringen.no/no/dokumenter/fastsettelse-av-forskrift-om-kommunal-cruiseavgift-cruiseavgiftsforskriften/id3195820/) — Regjeringen · Dokument · _Skatt_
@@ -424,29 +469,9 @@ _Sist oppdatert 08.12.2026 kl. 05:21. Viser de siste 14 dagene (385 saker). ★ 
 - [Representantforslag om strømstøtte til næringslivet](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200510) — Stortinget – høringer i komiteene · _Energi og strøm_
 - [Representantforslag om å nå og forstå Norges klimamål](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200529) — Stortinget – høringer i komiteene
 - [Representantforslag om bedre offentlige anbudskonkurranser med lett tilgjengelig konkurransegrunnlag](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200522) — Stortinget – høringer i komiteene · _Markedsmakt og konkurranse, Velferd og privatisering_
-- [Finansminister Jens Stoltenberg møtte Ukrainas forsvarsminister Yeyhenii Khmara](https://www.regjeringen.no/no/aktuelt/finansminister-jens-stoltenberg-motte-ukrainas-forsvarsminister-yeyhenii-khmara/id3194746/) — Regjeringen
-- [Fisket etter makrellstørje blir tilpasset norske forhold](https://www.regjeringen.no/no/aktuelt/fisket-etter-makrellstorje-blir-tilpasset-norske-forhold/id3194622/) — Regjeringen
-- ★ [God oppfølging av statlige eierselskap](https://kommunikasjon.ntb.no/pressemelding/19151748/god-oppfolging-av-statlige-eierselskap?lang=no) — Riksrevisjonen · Riksrevisjonen
-- [Samiske tall forteller 18](https://www.regjeringen.no/no/dokumenter/samiske-tall-forteller-18/id3194616/) — Regjeringen · Dokument · _Offentlige finanser_
-- [Felles trygghet er et felles ansvar](https://www.regjeringen.no/no/aktuelt/felles-trygghet-er-et-felles-ansvar/id3194612/) — Regjeringen
-- [Anbefaler å utvide hurtigspor for U18-saker til hele landet](https://www.regjeringen.no/no/aktuelt/anbefaler-a-utvide-hurtigspor-for-u18-saker-til-hele-landet/id3194606/) — Regjeringen
-- [Unemployment by sex and age - monthly data (UNE_RT_M)](https://ec.europa.eu/eurostat/databrowser/product/page/UNE_RT_M) — Eurostat · Oppdaterte data · _Arbeid og trygd_
-- [Innspill til ny KI-strategi](https://www.langsikt.no/publikasjoner/innspill-til-ny-ki-strategi) — Langsikt
-- [Presseinvitasjon: Innspillsmøte om helsereformen i Kristiansand](https://www.regjeringen.no/no/aktuelt/innspillsmote-om-helsereformen-i-kristiansand/id3194595/) — Regjeringen
-- [Styrker det norsk-ukrainske sikkerhetssamarbeidet](https://www.regjeringen.no/no/aktuelt/styrker-det-norsk-ukrainske-sikkerhetssamarbeidet/id3194577/) — Regjeringen
-- [Presseinvitasjon: Studentpolitisk toppmøte 2026](https://www.regjeringen.no/no/aktuelt/presseinvitasjon-studentpolitisk-toppmote-2026/id3194584/) — Regjeringen
-- [Redegjørelse om viktige EU- og EØS-saker](https://www.regjeringen.no/no/aktuelt/redegjorelse-om-viktige-eu-og-eos-saker/id3194582/) — Regjeringen · _EU og EØS_
-- [Konkurransetilsynet avslutter etterforskningssak mot bruktbilaktører](https://konkurransetilsynet.no/avslutter-etterforskningssak-mot-bruktbilaktorer/) — Konkurransetilsynet · _Markedsmakt og konkurranse_
-- [Bergen FrP foreslår Marte Monstad på topp](https://news.google.com/rss/articles/CBMigAFBVV95cUxNSWtDLUw4bFl4a0t0dFBKeHdIUWtOMkhNUXNQamRPTkV1REpsdXlBOFhvV1c4Tnk0WlFVX0FZNWo1d1NNY0ZGVEpYeHBadkRrZFFnWG9Cd0tYa1Y5bGd6WnZURjlwSTRETE0zZ2liVGNEUnd2MDkzX08wWXZheG1DSA?oc=5) — FrP
-- [Stabil innenlandsk gjeldsvekst](https://www.ssb.no/bank-og-finansmarked/finansielle-indikatorer/statistikk/kredittindikator/artikler/innenlandsk-gjeld) — SSB
-- [Kan handelsavtale åpne dører til India?](https://www.ssb.no/utenriksokonomi/utenrikshandel/artikler/kan-handelsavtale-apne-dorer-til-india) — SSB · _EU og EØS_
-- [Pengemengde](https://www.ssb.no/bank-og-finansmarked/finansielle-indikatorer/statistikk/pengemengde) — SSB
-- [Kredittindikator](https://www.ssb.no/bank-og-finansmarked/finansielle-indikatorer/statistikk/kredittindikator) — SSB
-- [Indikatorer for kjønnslikestilling i kommunene](https://www.ssb.no/befolkning/likestilling/statistikk/indikatorer-for-kjonnslikestilling-i-kommunene) — SSB
-- [Høring – Endring i tilskuddssatser i RÅK ordningen for 2027](https://www.regjeringen.no/no/dokumenter/horing-endring-i-tilskuddssatser-i-rak-ordningen-for-2027/id3192418/) — Regjeringen · Høring
 
 ## Status for kildene
 
 Disse kildene feilet ved siste kjøring:
 - ⚠️ **Venstre**: klarte ikke å lese strømmen (<unknown>:8:490: not well-formed (invalid token))
-- ⚠️ **NBER working papers**: 503 Server Error: Service Unavailable for url: https://back.nber.org/rss/new.xml
+- ⚠️ **NBER working papers**: HTTPSConnectionPool(host='www.nber.org', port=443): Read timed out. (read timeout=40)
