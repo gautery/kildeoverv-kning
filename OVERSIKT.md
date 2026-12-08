@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 07.12.2026 kl. 16:13. Viser de siste 14 dagene (404 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 08.12.2026 kl. 05:21. Viser de siste 14 dagene (385 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -444,31 +444,9 @@ _Sist oppdatert 07.12.2026 kl. 16:13. Viser de siste 14 dagene (404 saker). ★ 
 - [Kredittindikator](https://www.ssb.no/bank-og-finansmarked/finansielle-indikatorer/statistikk/kredittindikator) — SSB
 - [Indikatorer for kjønnslikestilling i kommunene](https://www.ssb.no/befolkning/likestilling/statistikk/indikatorer-for-kjonnslikestilling-i-kommunene) — SSB
 - [Høring – Endring i tilskuddssatser i RÅK ordningen for 2027](https://www.regjeringen.no/no/dokumenter/horing-endring-i-tilskuddssatser-i-rak-ordningen-for-2027/id3192418/) — Regjeringen · Høring
-- [Representantforslag frå stortingsrepresentantane Trond Helleland, Anne Kristine Linnestad, Erlend Larsen, Erlend Svardal Bøe og Tone Wilhelmsen Trøen om å auke taxfreekvotane](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-059s/) — Stortinget – representantforslag · Dokument 8:59 S
-- [Representantforslag fra stortingsrepresentant Seher Aydar om bedre kontroll og regulering av kosmetiske klinikker](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-060s/) — Stortinget – representantforslag · Dokument 8:60 S
-- [Innst. 66 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-066s/) — Stortinget – innstillinger
-- [Innst. 68 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-068s/) — Stortinget – innstillinger
-- [Innst. 73 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-073s/) — Stortinget – innstillinger
-- [Innst. 69 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-069s/) — Stortinget – innstillinger
-- [Innst. 74 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-074s/) — Stortinget – innstillinger
-- [Innst. 60 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-060s/) — Stortinget – innstillinger · _Offentlige finanser_
-- [Innst. 65 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-065s/) — Stortinget – innstillinger
-- [Innst. 64 L (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-064l/) — Stortinget – innstillinger
-- [Innst. 63 L (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-063l/) — Stortinget – innstillinger
-- [Innst. 67 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-067s/) — Stortinget – innstillinger
-- [Innstilling fra finanskomiteen om representantforslag om å styrke den finansielle robustheten til Statens pensjonsfond utland gjennom å vurdere økt diversifisering og alternative reserveaktiva](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-076s/) — Stortinget – innstillinger · Innst. 76 S · _Offentlige finanser, Arbeid og trygd_
-- [Innst. 72 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-072s/) — Stortinget – innstillinger
-- [Innst. 71 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-071s/) — Stortinget – innstillinger · _Energi og strøm_
-- [Innst. 75 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-075s/) — Stortinget – innstillinger
-- [Innst. 70 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-070s/) — Stortinget – innstillinger · _Bolig, Energi og strøm_
-
-### Mandag 23. november
-
-- [– Dette fremstår uklokt](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEUWJ4bm0yQTlkQjQ1S0p3em5pbkhzUjRlcmNsWE5nbktZNGFueS16STNjUlFzWFVqX1Fxb2Npa1hRRVIzTXZSeV9qNm03bzJjQjdmVVZ4WEkwRHc4?oc=5) — FrP
-- [Møte med Nord-Fosen siida](https://www.regjeringen.no/no/aktuelt/mote-med-nord-fosen-siida/id3194546/) — Regjeringen
 
 ## Status for kildene
 
 Disse kildene feilet ved siste kjøring:
 - ⚠️ **Venstre**: klarte ikke å lese strømmen (<unknown>:8:490: not well-formed (invalid token))
-- ⚠️ **NBER working papers**: 504 Server Error: Gateway Time-out for url: https://back.nber.org/rss/new.xml
+- ⚠️ **NBER working papers**: 503 Server Error: Service Unavailable for url: https://back.nber.org/rss/new.xml

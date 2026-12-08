@@ -1,29 +1,5 @@
 [
  {
-  "dato": "2026-12-08",
-  "tittel": "Offentlig forvaltnings fordringer og gjeld, Tall for 3. kvartal 2026",
-  "lenke": "https://www.ssb.no/offentlig-sektor/offentlig-forvaltning/statistikk/offentlig-forvaltnings-fordringer-og-gjeld",
-  "temaer": []
- },
- {
-  "dato": "2026-12-08",
-  "tittel": "Offentlig forvaltnings inntekter og utgifter, Tall for 3. kvartal 2026",
-  "lenke": "https://www.ssb.no/offentlig-sektor/offentlig-forvaltning/statistikk/offentlig-forvaltnings-inntekter-og-utgifter",
-  "temaer": []
- },
- {
-  "dato": "2026-12-08",
-  "tittel": "Avfallshandtering ved avfallsanlegg, Tall for 2025",
-  "lenke": "https://www.ssb.no/natur-og-miljo/avfall/statistikk/avfallshandtering-ved-avfallsanlegg",
-  "temaer": []
- },
- {
-  "dato": "2026-12-08",
-  "tittel": "Fritidsbyggområder, Tall for 2026",
-  "lenke": "https://www.ssb.no/natur-og-miljo/areal/statistikk/fritidsbyggomrader",
-  "temaer": []
- },
- {
   "dato": "2026-12-09",
   "tittel": "Eksport av laks, Tall for uke 49 2026",
   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
@@ -300,5 +276,23 @@
   "temaer": [
    "Offentlige finanser"
   ]
+ },
+ {
+  "dato": "2027-01-07",
+  "tittel": "Overnattingar, Tall for november 2026",
+  "lenke": "https://www.ssb.no/transport-og-reiseliv/reiseliv/statistikk/overnattingar",
+  "temaer": []
+ },
+ {
+  "dato": "2027-01-07",
+  "tittel": "Produksjonsindeks for bygge- og anleggsvirksomhet , Tall for november 2026",
+  "lenke": "https://www.ssb.no/bygg-bolig-og-eiendom/bygg-og-anlegg/statistikk/produksjonsindeks-for-bygge-og-anleggsvirksomhet",
+  "temaer": []
+ },
+ {
+  "dato": "2027-01-07",
+  "tittel": "Banker og kredittforetak, Tall for november 2026",
+  "lenke": "https://www.ssb.no/bank-og-finansmarked/finansinstitusjoner-og-andre-finansielle-foretak/statistikk/banker-og-kredittforetak",
+  "temaer": []
  }
 ]
