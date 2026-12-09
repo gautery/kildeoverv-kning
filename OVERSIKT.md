@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 08.12.2026 kl. 17:41. Viser de siste 14 dagene (406 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 09.12.2026 kl. 03:37. Viser de siste 14 dagene (416 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -17,7 +17,6 @@ _Sist oppdatert 08.12.2026 kl. 17:41. Viser de siste 14 dagene (406 saker). ★ 
 
 ## Kommer fra SSB (relevant for temaene dine)
 
-- **09.12** – [Statsregnskapets inntekter og utgifter, Tall for 3. kvartal 2026](https://www.ssb.no/offentlig-sektor/statlige-finanser/statistikk/statsregnskapets-inntekter-og-utgifter) · _Offentlige finanser_
 - **15.12** – [Elektrisitet, Tall for november 2026](https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet) · _Energi og strøm_
 - **17.12** – [Skatterekneskap, Tall for november 2026](https://www.ssb.no/offentlig-sektor/skatteregnskap/statistikk/skatterekneskap) · _Skatt_
 - **21.12** – [Grunnlag for arbeidsgiveravgift, Tall for november 2026](https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/grunnlag-for-arbeidsgiveravgift) · _Skatt_
@@ -28,8 +27,18 @@ _Sist oppdatert 08.12.2026 kl. 17:41. Viser de siste 14 dagene (406 saker). ★ 
 ## Alt nytt, dag for dag
 
 
+### Onsdag 9. desember
+
+- [Jobbe i Barne- og familiedepartementet](https://www.regjeringen.no/no/dep/bfd/stillinger/jobbe-i-barne-og-familiedepartementet/id3191026/) — Regjeringen
+- [Distribution of income by quantiles (ILC_DI01)](https://ec.europa.eu/eurostat/databrowser/product/page/ILC_DI01) — Eurostat · Oppdaterte data
+- [Income quintile share ratio S80/S20 for disposable income by sex and age group (ILC_DI11)](https://ec.europa.eu/eurostat/databrowser/product/page/ILC_DI11) — Eurostat · Oppdaterte data
+- [At-risk-of-poverty rate by poverty threshold, age and sex - EU-SILC and ECHP surveys (ILC_LI02)](https://ec.europa.eu/eurostat/databrowser/product/page/ILC_LI02) — Eurostat · Oppdaterte data · _Ulikhet og fordeling, EU og EØS_
+- [Housing cost overburden rate by age, sex and poverty status (ILC_LVHO07A)](https://ec.europa.eu/eurostat/databrowser/product/page/ILC_LVHO07A) — Eurostat · Oppdaterte data · _Ulikhet og fordeling, Bolig_
+- [Persons at risk of poverty or social exclusion by age and sex (ILC_PEPS01N)](https://ec.europa.eu/eurostat/databrowser/product/page/ILC_PEPS01N) — Eurostat · Oppdaterte data · _Ulikhet og fordeling_
+
 ### Tirsdag 8. desember
 
+- [Norge styrker beskyttelse av sivile i Ukraina](https://www.regjeringen.no/no/aktuelt/norge-styrker-beskyttelse-av-sivile-i-ukraina/id3196474/) — Regjeringen
 - [Representantforslag om å sikre pendlerparkering ved nye Moss stasjon og ved jernbanestasjoner i hele landet](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200564) — Stortinget – høringer i komiteene
 - [Representantforslag om å gjenreise tilliten til jernbanen](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200562) — Stortinget – høringer i komiteene
 - [Representantforslag om å sikre fremtiden til Kystruten](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200561) — Stortinget – høringer i komiteene
@@ -37,6 +46,7 @@ _Sist oppdatert 08.12.2026 kl. 17:41. Viser de siste 14 dagene (406 saker). ★ 
 - [To norske prosjekter får strategisk status](https://www.regjeringen.no/no/aktuelt/to-norske-prosjekter-far-strategisk-status/id3196278/) — Regjeringen
 - [Høring om gjennomføring av returforordningen i norsk rett](https://www.regjeringen.no/no/aktuelt/horing-om-gjennomforing-av-returforordningen-i-norsk-rett/id3196468/) — Regjeringen · Høring · _EU og EØS_
 - [Enighet om Oslo-budsjettet!](https://news.google.com/rss/articles/CBMibEFVX3lxTE1NU3pPV0thUHd2VW5RaUEyTFhLTHFKa21waTdRRUFFQnVOTEs2SkN3M0xlX1p0NjNKNXdkRHgtZnpwc0xza1lyTkY0MkdwbWVsQndLRGRSLTM0SVBvWTIxOE5nSTZ2NWtUZEtxQQ?oc=5) — FrP · _Offentlige finanser_
+- [Tildelingsbrev, årsrapporter og instrukser – Justis- og beredskapsdepartementet](https://www.regjeringen.no/no/dokument/dep/jd/tildelingsbrev-arsrapporter-og-instrukser--justis--og-beredskapsdepartementet/id710554/) — Regjeringen
 - [Regjeringen tar grep for mer ombygging og klimavennlig bygging](https://www.regjeringen.no/no/aktuelt/regjeringen-tar-grep-for-mer-ombygging-og-klimavennlig-bygging/id3196244/) — Regjeringen · _Bolig_
 - ★ [Norges støtte av våpensystem i tråd med Ukrainas behov](https://kommunikasjon.ntb.no/pressemelding/19165663/norges-stotte-av-vapensystem-i-trad-med-ukrainas-behov?lang=no) — Riksrevisjonen · Riksrevisjonen
 - [KrF kjemper for styrket kommuneøkonomi](https://krf.no/nyheter/krf-kjemper-for-styrket-kommuneokonomi/) — KrF · _Offentlige finanser, Velferd og privatisering_
@@ -68,6 +78,20 @@ _Sist oppdatert 08.12.2026 kl. 17:41. Viser de siste 14 dagene (406 saker). ★ 
 - [Innst. 8 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-008s/) — Stortinget – innstillinger · _Offentlige finanser_
 - [Innst. 10 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-010s/) — Stortinget – innstillinger · _Offentlige finanser_
 - [Innst. 109 L (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-109l/) — Stortinget – innstillinger · _Offentlige finanser, Arbeid og trygd_
+- [Innst. 4 L (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-004l/) — Stortinget – innstillinger · _Skatt_
+- [Innst. 16 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-016s/) — Stortinget – innstillinger · _Offentlige finanser_
+- [Innst. 15 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-015s/) — Stortinget – innstillinger · _Offentlige finanser, Energi og strøm_
+- [Innst. 9 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-009s/) — Stortinget – innstillinger · _Offentlige finanser, Energi og strøm_
+- [Innst. 11 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-011s/) — Stortinget – innstillinger · _Offentlige finanser_
+- [Lovvedtak om rettidig tilgjengelighet og forsyning av forsvarsprodukter (forsvarsforsyningsloven)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-014/) — Stortinget – lovvedtak · Lovvedtak 14
+- [Lovvedtak om endringer i trossamfunnsloven mv. (taushetsplikt)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-013/) — Stortinget – lovvedtak · Lovvedtak 13
+- [Lovvedtak om endringer i skatteforvaltningsloven](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-012/) — Stortinget – lovvedtak · Lovvedtak 12 · _Skatt_
+- [Lovvedtak om endringer i lov om Statens pensjonsfond](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-011/) — Stortinget – lovvedtak · Lovvedtak 11 · _Offentlige finanser, Arbeid og trygd_
+- [Lovvedtak om endringer i skattebetalingsloven](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-010/) — Stortinget – lovvedtak · Lovvedtak 10 · _Skatt_
+- [Lovvedtak om endringer i skatteloven](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-009/) — Stortinget – lovvedtak · Lovvedtak 9 · _Skatt_
+- [Lovvedtak om endringer i finansmarkedslovgivningen (etablering av felles europeisk tilgangspunkt)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-008/) — Stortinget – lovvedtak · Lovvedtak 8 · _EU og EØS_
+- [Lovvedtak om endringer i verdipapirhandelloven (europeiske grønne obligasjoner)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-007/) — Stortinget – lovvedtak · Lovvedtak 7 · _EU og EØS_
+- [Lovvedtak om endringer i verdipapirhandelloven mv. (lettelser i prospekt- og verdipapirregelverket)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-006/) — Stortinget – lovvedtak · Lovvedtak 6
 
 ### Mandag 7. desember
 
@@ -454,21 +478,6 @@ _Sist oppdatert 08.12.2026 kl. 17:41. Viser de siste 14 dagene (406 saker). ★ 
 - [Naturregnskap](https://www.ssb.no/natur-og-miljo/naturregnskap/statistikk/naturregnskap) — SSB
 - [Produsentprisindekser for tjenester](https://www.ssb.no/priser-og-prisindekser/produsent-og-engrosprisindekser/statistikk/produsentprisindekser-for-tjenester) — SSB
 - [FrP vil ha billigere mat, strøm og drivstoff](https://news.google.com/rss/articles/CBMiekFVX3lxTE5yb3d4WE9ZMVFtTnFtU0R3X2pkMHNyR1hsN0VfS0Nkek90SFVrVzNrVFZYd21ndDhNNVZ1dkdycFhCdDB3SzhVdE14U0Zqbk9QVXBULVpyZnVCZURKbEFJcFlmRU1EVG1kcDBVNGpqUThLY3BFbzhZQVpR?oc=5) — FrP · _Energi og strøm_
-- [Dokument 8:62 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-062s/) — Stortinget – representantforslag
-- [Dokument 8:63 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-063s/) — Stortinget – representantforslag
-- [Dokument 8:61 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-061s/) — Stortinget – representantforslag
-- [Innst. 61 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-061s/) — Stortinget – innstillinger
-- [Lovvedtak om endringer i åndsverkloven mv. (gjennomføring av nett- og videresendingsdirektivet og digitalmarkedsdirektivet)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-002/) — Stortinget – lovvedtak · Lovvedtak 2 · _EU og EØS_
-
-### Tirsdag 24. november
-
-- [Tildelingsbrev, årsrapporter og instrukser - Utenriksdepartementet](https://www.regjeringen.no/no/dep/ud/org/virksomheter_ud/etater_ud/rapport_tildeling/id749659/) — Regjeringen
-- [Kutt i nattambulansen setter liv i fare](https://news.google.com/rss/articles/CBMifkFVX3lxTFBVZERwX1YwdDBiRlZfUlVXSXlDdExDS0UwY3p6MXoteGlWbEFsX2xKVXNDTlpwX3ltX3BpYnVCTU1GcmN2UWJxc0Nhcmh3eHFseHl2cGlyZ0NqeV8tUThKcXdGZEZ5VFkzbjl2dGEybWxFaHYycEVCTUlXa2xPUQ?oc=5) — FrP
-- [Representantforslag om et spleiselag mellom stat og kommune for å redusere husholdningenes gebyrer ved investeringer i nye renseanlegg](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200507) — Stortinget – høringer i komiteene
-- [Representantforslag om at staten må bidra i spleiselaget for å sikre nitrogenrensing av norsk avløpsvann](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200506) — Stortinget – høringer i komiteene
-- [Representantforslag om strømstøtte til næringslivet](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200510) — Stortinget – høringer i komiteene · _Energi og strøm_
-- [Representantforslag om å nå og forstå Norges klimamål](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200529) — Stortinget – høringer i komiteene
-- [Representantforslag om bedre offentlige anbudskonkurranser med lett tilgjengelig konkurransegrunnlag](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200522) — Stortinget – høringer i komiteene · _Markedsmakt og konkurranse, Velferd og privatisering_
 
 ## Status for kildene
 

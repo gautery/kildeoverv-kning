@@ -1,5 +1,111 @@
 [
  {
+  "id": "a5973f0b2b248d3b",
+  "tittel": "Jobbe i Barne- og familiedepartementet",
+  "lenke": "https://www.regjeringen.no/no/dep/bfd/stillinger/jobbe-i-barne-og-familiedepartementet/id3191026/",
+  "ingress": "",
+  "kilde": "Regjeringen",
+  "kategori": "Regjering",
+  "type": "Nyhet",
+  "dato": "2026-12-09T02:34:26Z",
+  "viktig": false,
+  "funnet": "2026-12-09T02:34:26Z",
+  "temaer": [],
+  "spor": "lopende"
+ },
+ {
+  "id": "0c260857786512e1",
+  "tittel": "Distribution of income by quantiles (ILC_DI01)",
+  "lenke": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_DI01",
+  "ingress": "Eurostat-datasett ILC_DI01 har fått nye tall.",
+  "kilde": "Eurostat",
+  "kategori": "Statistikk",
+  "type": "Oppdaterte data",
+  "dato": "2026-12-08T23:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-09T02:34:26Z",
+  "temaer": [],
+  "spor": "tall"
+ },
+ {
+  "id": "416156460adca1cf",
+  "tittel": "Income quintile share ratio S80/S20 for disposable income by sex and age group (ILC_DI11)",
+  "lenke": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_DI11",
+  "ingress": "Eurostat-datasett ILC_DI11 har fått nye tall.",
+  "kilde": "Eurostat",
+  "kategori": "Statistikk",
+  "type": "Oppdaterte data",
+  "dato": "2026-12-08T23:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-09T02:34:26Z",
+  "temaer": [],
+  "spor": "tall"
+ },
+ {
+  "id": "57abbc598d114e64",
+  "tittel": "At-risk-of-poverty rate by poverty threshold, age and sex - EU-SILC and ECHP surveys (ILC_LI02)",
+  "lenke": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_LI02",
+  "ingress": "Eurostat-datasett ILC_LI02 har fått nye tall.",
+  "kilde": "Eurostat",
+  "kategori": "Statistikk",
+  "type": "Oppdaterte data",
+  "dato": "2026-12-08T23:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-09T02:34:26Z",
+  "temaer": [
+   "Ulikhet og fordeling",
+   "EU og EØS"
+  ],
+  "spor": "tall"
+ },
+ {
+  "id": "1032c697590102b6",
+  "tittel": "Housing cost overburden rate by age, sex and poverty status (ILC_LVHO07A)",
+  "lenke": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_LVHO07A",
+  "ingress": "Eurostat-datasett ILC_LVHO07A har fått nye tall.",
+  "kilde": "Eurostat",
+  "kategori": "Statistikk",
+  "type": "Oppdaterte data",
+  "dato": "2026-12-08T23:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-09T02:34:26Z",
+  "temaer": [
+   "Ulikhet og fordeling",
+   "Bolig"
+  ],
+  "spor": "tall"
+ },
+ {
+  "id": "d0501df1873e2aa1",
+  "tittel": "Persons at risk of poverty or social exclusion by age and sex (ILC_PEPS01N)",
+  "lenke": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_PEPS01N",
+  "ingress": "Eurostat-datasett ILC_PEPS01N har fått nye tall.",
+  "kilde": "Eurostat",
+  "kategori": "Statistikk",
+  "type": "Oppdaterte data",
+  "dato": "2026-12-08T23:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-09T02:34:26Z",
+  "temaer": [
+   "Ulikhet og fordeling"
+  ],
+  "spor": "tall"
+ },
+ {
+  "id": "45a3eaf8b1b3f077",
+  "tittel": "Norge styrker beskyttelse av sivile i Ukraina",
+  "lenke": "https://www.regjeringen.no/no/aktuelt/norge-styrker-beskyttelse-av-sivile-i-ukraina/id3196474/",
+  "ingress": "Norge vil bidra til å bygge flere og bedre tilfluktsrom i Ukraina. Målet er å redde flere sivile liv.",
+  "kilde": "Regjeringen",
+  "kategori": "Regjering",
+  "type": "Nyhet",
+  "dato": "2026-12-08T20:47:46Z",
+  "viktig": false,
+  "funnet": "2026-12-09T02:34:26Z",
+  "temaer": [],
+  "spor": "lopende"
+ },
+ {
   "id": "023a70be0a36d33d",
   "tittel": "Representantforslag om å sikre pendlerparkering ved nye Moss stasjon og ved jernbanestasjoner i hele landet",
   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200564",
@@ -101,6 +207,20 @@
   "temaer": [
    "Offentlige finanser"
   ],
+  "spor": "lopende"
+ },
+ {
+  "id": "583c7244453892ef",
+  "tittel": "Tildelingsbrev, årsrapporter og instrukser – Justis- og beredskapsdepartementet",
+  "lenke": "https://www.regjeringen.no/no/dokument/dep/jd/tildelingsbrev-arsrapporter-og-instrukser--justis--og-beredskapsdepartementet/id710554/",
+  "ingress": "Oversikt over tildelingsbrev og instrukser fra Justis- og beredskapsdepartementet til underliggende virksomheter, samt virksomhetenes årsrapporter.",
+  "kilde": "Regjeringen",
+  "kategori": "Regjering",
+  "type": "Nyhet",
+  "dato": "2026-12-08T12:27:49Z",
+  "viktig": false,
+  "funnet": "2026-12-09T02:34:26Z",
+  "temaer": [],
   "spor": "lopende"
  },
  {
@@ -554,6 +674,236 @@
    "Offentlige finanser",
    "Arbeid og trygd"
   ],
+  "spor": "lopende"
+ },
+ {
+  "id": "0402d3b095f7cd40",
+  "tittel": "Innst. 4 L (2026-2027) (Midlertidig)",
+  "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-004l/",
+  "ingress": "Innstilling fra finanskomiteen om skatter og avgifter 2027 – lovsaker",
+  "kilde": "Stortinget – innstillinger",
+  "kategori": "Storting",
+  "type": "",
+  "dato": "2026-12-08T00:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-09T02:34:26Z",
+  "temaer": [
+   "Skatt"
+  ],
+  "spor": "lopende"
+ },
+ {
+  "id": "17e419a384cd1780",
+  "tittel": "Innst. 16 S (2026-2027) (Midlertidig)",
+  "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-016s/",
+  "ingress": "Innstilling fra kommunal- og forvaltningskomiteen om bevilgninger på statsbudsjettet for 2027, kapitler under Digitaliserings- og forvaltningsdepartementet, Finansdepartementet, Justis- og beredskapsdepartementet, Kommunal- og distriktsdepartementet og Arbeids- og inkluderingsdepartementet …",
+  "kilde": "Stortinget – innstillinger",
+  "kategori": "Storting",
+  "type": "",
+  "dato": "2026-12-08T00:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-09T02:34:26Z",
+  "temaer": [
+   "Offentlige finanser"
+  ],
+  "spor": "lopende"
+ },
+ {
+  "id": "a4b67f62f3f6db62",
+  "tittel": "Innst. 15 S (2026-2027) (Midlertidig)",
+  "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-015s/",
+  "ingress": "Innstilling fra arbeids- og sosialkomiteen om bevilgninger på statsbudsjettet for 2027, kapitler under Arbeids- og inkluderingsdepartementet, Digitaliserings- og forvaltningsdepartementet, Kultur- og likestillingsdepartementet, Nærings- og fiskeridepartementet og Energidepartementet (rammeområde 7)",
+  "kilde": "Stortinget – innstillinger",
+  "kategori": "Storting",
+  "type": "",
+  "dato": "2026-12-08T00:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-09T02:34:26Z",
+  "temaer": [
+   "Offentlige finanser",
+   "Energi og strøm"
+  ],
+  "spor": "lopende"
+ },
+ {
+  "id": "1eda72f0e1f5b3cb",
+  "tittel": "Innst. 9 S (2026-2027) (Midlertidig)",
+  "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-009s/",
+  "ingress": "Innstilling fra energi- og miljøkomiteen om bevilgninger på statsbudsjettet for 2027, kapitler under Energidepartementet, Nærings- og fiskeridepartementet og Klima- og miljødepartementet (rammeområdene 12 og 13)",
+  "kilde": "Stortinget – innstillinger",
+  "kategori": "Storting",
+  "type": "",
+  "dato": "2026-12-08T00:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-09T02:34:26Z",
+  "temaer": [
+   "Offentlige finanser",
+   "Energi og strøm"
+  ],
+  "spor": "lopende"
+ },
+ {
+  "id": "00a1d3f6d496d0bd",
+  "tittel": "Innst. 11 S (2026-2027) (Midlertidig)",
+  "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-011s/",
+  "ingress": "Innstilling fra helse- og omsorgskomiteen om bevilgninger på statsbudsjettet for 2027, kapitler under Helse- og omsorgsdepartementet (rammeområde 15)",
+  "kilde": "Stortinget – innstillinger",
+  "kategori": "Storting",
+  "type": "",
+  "dato": "2026-12-08T00:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-09T02:34:26Z",
+  "temaer": [
+   "Offentlige finanser"
+  ],
+  "spor": "lopende"
+ },
+ {
+  "id": "9246bbfdba45f19b",
+  "tittel": "Lovvedtak om rettidig tilgjengelighet og forsyning av forsvarsprodukter (forsvarsforsyningsloven)",
+  "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-014/",
+  "ingress": "Vedtak til lov om rettidig tilgjengelighet og forsyning av forsvarsprodukter (forsvarsforsyningsloven)",
+  "kilde": "Stortinget – lovvedtak",
+  "kategori": "Storting",
+  "type": "Lovvedtak 14",
+  "dato": "2026-12-08T00:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-09T02:34:26Z",
+  "dokument": "Lovvedtak 14 (2026-2027)",
+  "temaer": [],
+  "spor": "lopende"
+ },
+ {
+  "id": "e856728a250b40b2",
+  "tittel": "Lovvedtak om endringer i trossamfunnsloven mv. (taushetsplikt)",
+  "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-013/",
+  "ingress": "Vedtak til lov om endringer i trossamfunnsloven mv. (taushetsplikt)",
+  "kilde": "Stortinget – lovvedtak",
+  "kategori": "Storting",
+  "type": "Lovvedtak 13",
+  "dato": "2026-12-08T00:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-09T02:34:26Z",
+  "dokument": "Lovvedtak 13 (2026-2027)",
+  "temaer": [],
+  "spor": "lopende"
+ },
+ {
+  "id": "02078942a7c689a9",
+  "tittel": "Lovvedtak om endringer i skatteforvaltningsloven",
+  "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-012/",
+  "ingress": "Vedtak til lov om endringer i skatteforvaltningsloven",
+  "kilde": "Stortinget – lovvedtak",
+  "kategori": "Storting",
+  "type": "Lovvedtak 12",
+  "dato": "2026-12-08T00:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-09T02:34:26Z",
+  "dokument": "Lovvedtak 12 (2026-2027)",
+  "temaer": [
+   "Skatt"
+  ],
+  "spor": "lopende"
+ },
+ {
+  "id": "fdcbc903534fd0f2",
+  "tittel": "Lovvedtak om endringer i lov om Statens pensjonsfond",
+  "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-011/",
+  "ingress": "Vedtak til lov om endringer i lov om Statens pensjonsfond",
+  "kilde": "Stortinget – lovvedtak",
+  "kategori": "Storting",
+  "type": "Lovvedtak 11",
+  "dato": "2026-12-08T00:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-09T02:34:26Z",
+  "dokument": "Lovvedtak 11 (2026-2027)",
+  "temaer": [
+   "Offentlige finanser",
+   "Arbeid og trygd"
+  ],
+  "spor": "lopende"
+ },
+ {
+  "id": "18b249351d5c41b8",
+  "tittel": "Lovvedtak om endringer i skattebetalingsloven",
+  "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-010/",
+  "ingress": "Vedtak til lov om endringer i skattebetalingsloven",
+  "kilde": "Stortinget – lovvedtak",
+  "kategori": "Storting",
+  "type": "Lovvedtak 10",
+  "dato": "2026-12-08T00:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-09T02:34:26Z",
+  "dokument": "Lovvedtak 10 (2026-2027)",
+  "temaer": [
+   "Skatt"
+  ],
+  "spor": "lopende"
+ },
+ {
+  "id": "cc0327eec17c23a3",
+  "tittel": "Lovvedtak om endringer i skatteloven",
+  "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-009/",
+  "ingress": "Vedtak til lov om endringer i skatteloven",
+  "kilde": "Stortinget – lovvedtak",
+  "kategori": "Storting",
+  "type": "Lovvedtak 9",
+  "dato": "2026-12-08T00:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-09T02:34:26Z",
+  "dokument": "Lovvedtak 9 (2026-2027)",
+  "temaer": [
+   "Skatt"
+  ],
+  "spor": "lopende"
+ },
+ {
+  "id": "b4d8a51a26fdbbb6",
+  "tittel": "Lovvedtak om endringer i finansmarkedslovgivningen (etablering av felles europeisk tilgangspunkt)",
+  "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-008/",
+  "ingress": "Vedtak til lov om endringer i finansmarkedslovgivningen (etablering av felles europeisk tilgangspunkt)",
+  "kilde": "Stortinget – lovvedtak",
+  "kategori": "Storting",
+  "type": "Lovvedtak 8",
+  "dato": "2026-12-08T00:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-09T02:34:26Z",
+  "dokument": "Lovvedtak 8 (2026-2027)",
+  "temaer": [
+   "EU og EØS"
+  ],
+  "spor": "lopende"
+ },
+ {
+  "id": "7f9be430875382f1",
+  "tittel": "Lovvedtak om endringer i verdipapirhandelloven (europeiske grønne obligasjoner)",
+  "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-007/",
+  "ingress": "Vedtak til lov om endringer i verdipapirhandelloven (europeiske grønne obligasjoner)",
+  "kilde": "Stortinget – lovvedtak",
+  "kategori": "Storting",
+  "type": "Lovvedtak 7",
+  "dato": "2026-12-08T00:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-09T02:34:26Z",
+  "dokument": "Lovvedtak 7 (2026-2027)",
+  "temaer": [
+   "EU og EØS"
+  ],
+  "spor": "lopende"
+ },
+ {
+  "id": "cf740d4669475363",
+  "tittel": "Lovvedtak om endringer i verdipapirhandelloven mv. (lettelser i prospekt- og verdipapirregelverket)",
+  "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-006/",
+  "ingress": "Vedtak til lov om endringer i verdipapirhandelloven mv. (lettelser i prospekt- og verdipapirregelverket)",
+  "kilde": "Stortinget – lovvedtak",
+  "kategori": "Storting",
+  "type": "Lovvedtak 6",
+  "dato": "2026-12-08T00:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-09T02:34:26Z",
+  "dokument": "Lovvedtak 6 (2026-2027)",
+  "temaer": [],
   "spor": "lopende"
  },
  {
@@ -13477,132 +13827,6 @@
    "Arbeid og trygd"
   ],
   "dokument": "Lovvedtak 91 (2025-2026)",
-  "spor": "lopende"
- },
- {
-  "id": "b0fc29e6cad38406",
-  "tittel": "Representantforslag om innføring av rullerende maksimal tillatt biomasse (MTB) for å sikre helårsarbeidsplasser, bidra til bedre miljø og dyrevelferd og økt verdiskaping.",
-  "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2025-2026/dok8-202526-304s/",
-  "ingress": "Representantforslag fra stortingsrepresentantene Bengt Rune Strifeldt, Dagfinn Henrik Olsen, Bjørn Larsen og Helge André Njåstad om innføring av rullerende maksimal tillatt biomasse (MTB) for å sikre helårsarbeidsplasser, bidra til bedre miljø og dyrevelferd og økt verdiskaping.",
-  "kilde": "Stortinget – representantforslag",
-  "kategori": "Storting",
-  "type": "Dokument 8:304 S",
-  "dato": "2026-06-12T00:00:00Z",
-  "viktig": false,
-  "funnet": "2026-11-21T23:14:53Z",
-  "temaer": [
-   "Velferd og privatisering"
-  ],
-  "dokument": "Dokument 8:304 S (2025-2026)",
-  "spor": "lopende"
- },
- {
-  "id": "972b748737a39073",
-  "tittel": "Representantforslag om å legge ned Jernbanedirektoratet",
-  "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2025-2026/dok8-202526-303s/",
-  "ingress": "Representantforslag fra stortingsrepresentantene Geir Inge Lien, Ole Herman Sveian og Bengt Fasteraune om å legge ned Jernbanedirektoratet",
-  "kilde": "Stortinget – representantforslag",
-  "kategori": "Storting",
-  "type": "Dokument 8:303 S",
-  "dato": "2026-06-12T00:00:00Z",
-  "viktig": false,
-  "funnet": "2026-11-21T23:14:53Z",
-  "temaer": [],
-  "dokument": "Dokument 8:303 S (2025-2026)",
-  "spor": "lopende"
- },
- {
-  "id": "8e3c089b9d1ac670",
-  "tittel": "Representantforslag om forenkling og avbyråkratisering i jernbanesektoren",
-  "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2025-2026/dok8-202526-302s/",
-  "ingress": "Representantforslag fra stortingsrepresentantene Geir Inge Lien og Bengt Fasteraune om forenkling og avbyråkratisering i jernbanesektoren",
-  "kilde": "Stortinget – representantforslag",
-  "kategori": "Storting",
-  "type": "Dokument 8:302 S",
-  "dato": "2026-06-12T00:00:00Z",
-  "viktig": false,
-  "funnet": "2026-11-21T23:14:53Z",
-  "temaer": [],
-  "dokument": "Dokument 8:302 S (2025-2026)",
-  "spor": "lopende"
- },
- {
-  "id": "7e73b1afa4b010f7",
-  "tittel": "Representantforslag om å avvise innstramminger i regulering av snus",
-  "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2025-2026/dok8-202526-301s/",
-  "ingress": "Representantforslag fra stortingsrepresentantene Grunde Almeland og Guri Melby om å avvise innstramminger i regulering av snus",
-  "kilde": "Stortinget – representantforslag",
-  "kategori": "Storting",
-  "type": "Dokument 8:301 S",
-  "dato": "2026-06-12T00:00:00Z",
-  "viktig": false,
-  "funnet": "2026-11-21T23:14:53Z",
-  "temaer": [],
-  "dokument": "Dokument 8:301 S (2025-2026)",
-  "spor": "lopende"
- },
- {
-  "id": "a0d99075c36147f9",
-  "tittel": "Lovvedtak om endringer i folketrygdloven (utvidet arbeidsulykkesbegrep og tydeliggjøring av bevisbyrden)",
-  "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2025-2026/vedtak-202526-090/",
-  "ingress": "Vedtak til lov om endringer i folketrygdloven (utvidet arbeidsulykkesbegrep og tydeliggjøring av bevisbyrden)",
-  "kilde": "Stortinget – lovvedtak",
-  "kategori": "Storting",
-  "type": "Lovvedtak 90",
-  "dato": "2026-06-12T00:00:00Z",
-  "viktig": false,
-  "funnet": "2026-11-21T23:14:53Z",
-  "temaer": [
-   "Arbeid og trygd"
-  ],
-  "dokument": "Lovvedtak 90 (2025-2026)",
-  "spor": "lopende"
- },
- {
-  "id": "86d2a6632dcb10be",
-  "tittel": "Lovvedtak om endringer i lov om tilskudd til sysselsetting av arbeidstakere til sjøs",
-  "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2025-2026/vedtak-202526-089/",
-  "ingress": "Vedtak til lov om endringer i lov om tilskudd til sysselsetting av arbeidstakere til sjøs",
-  "kilde": "Stortinget – lovvedtak",
-  "kategori": "Storting",
-  "type": "Lovvedtak 89",
-  "dato": "2026-06-12T00:00:00Z",
-  "viktig": false,
-  "funnet": "2026-11-21T23:14:53Z",
-  "temaer": [
-   "Arbeid og trygd"
-  ],
-  "dokument": "Lovvedtak 89 (2025-2026)",
-  "spor": "lopende"
- },
- {
-  "id": "3fa8c4d3d5cef30d",
-  "tittel": "Lovvedtak om endringer i støtteprosessloven (registreringsplikt)",
-  "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2025-2026/vedtak-202526-088/",
-  "ingress": "Vedtak til lov om endringer i støtteprosessloven (registreringsplikt)",
-  "kilde": "Stortinget – lovvedtak",
-  "kategori": "Storting",
-  "type": "Lovvedtak 88",
-  "dato": "2026-06-12T00:00:00Z",
-  "viktig": false,
-  "funnet": "2026-11-21T23:14:53Z",
-  "temaer": [],
-  "dokument": "Lovvedtak 88 (2025-2026)",
-  "spor": "lopende"
- },
- {
-  "id": "dfcda416e7117622",
-  "tittel": "Lovvedtak om den uavhengige granskingskommisjonen oppnevnt av Stortinget for å undersøke forhold som har blitt aktualisert gjennom offentliggjøringen av Epstein-dokumentene",
-  "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2025-2026/vedtak-202526-087/",
-  "ingress": "Vedtak til lov om den uavhengige granskingskommisjonen oppnevnt av Stortinget for å undersøke forhold som har blitt aktualisert gjennom offentliggjøringen av Epstein-dokumentene",
-  "kilde": "Stortinget – lovvedtak",
-  "kategori": "Storting",
-  "type": "Lovvedtak 87",
-  "dato": "2026-06-12T00:00:00Z",
-  "viktig": false,
-  "funnet": "2026-11-21T23:14:53Z",
-  "temaer": [],
-  "dokument": "Lovvedtak 87 (2025-2026)",
   "spor": "lopende"
  }
 ]
