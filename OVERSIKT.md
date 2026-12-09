@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 09.12.2026 kl. 03:37. Viser de siste 14 dagene (416 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 09.12.2026 kl. 17:35. Viser de siste 14 dagene (403 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -12,8 +12,6 @@ _Sist oppdatert 09.12.2026 kl. 03:37. Viser de siste 14 dagene (416 saker). ★ 
 - **[Prop. 31 LS (2026–2027) - Lov om felleseuropeisk individuelt pensjonsprodukt (PEPP-loven) og samtykke til godkjenning av EØS-komiteens beslutning nr. 71/2024 om innlemmelse i EØS-avtalen av forordning (EU) 2019/1238](https://www.regjeringen.no/no/dokumenter/prop.-31-ls-20262027/id3194784/)** – Proposisjon, 27.11
 - **[Prop. 28 S (2026–2027) - Ny saldering av statsbudsjettet 2026](https://www.regjeringen.no/no/dokumenter/prop.-28-s-20262027/id3194960/)** – Proposisjon, 27.11
 - **[Eldrebølgen er her nå, bør alarmen gå?](https://kommunikasjon.ntb.no/pressemelding/19154909/eldrebolgen-er-her-na-bor-alarmen-ga?lang=no)** – Riksrevisjonen, 26.11
-- **[Påminnelse: To nye rapporter om eldrebølgen](https://kommunikasjon.ntb.no/pressemelding/19151698/paminnelse-to-nye-rapporter-om-eldrebolgen?lang=no)** – Riksrevisjonen, 25.11
-- **[NOU 2026: 15 - Teknisk beregningsutvalg for kommunal og fylkeskommunal økonomi](https://www.regjeringen.no/no/dokumenter/nou-2026-15/id3194640/)** – NOU, 25.11
 
 ## Kommer fra SSB (relevant for temaene dine)
 
@@ -29,7 +27,34 @@ _Sist oppdatert 09.12.2026 kl. 03:37. Viser de siste 14 dagene (416 saker). ★ 
 
 ### Onsdag 9. desember
 
+- [Endringer i utlendingsloven (utvidet adgang til frihetsberøvelse mv. i saker som berører grunnleggende nasjonale interesser)](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200542) — Stortinget – høringer i komiteene
+- [Utbetalinga frå Havbruksfondet er klar](https://www.regjeringen.no/no/aktuelt/ny-side4/id3196527/) — Regjeringen · _Offentlige finanser_
+- [Vil ha fleire unge inn i romsektoren](https://www.regjeringen.no/no/aktuelt/vil-ha-fleire-unge-inn-i-romsektoren/id3196567/) — Regjeringen
+- [– Dette er ikke trygg styring, Støre](https://hoyre.no/2026/12/09/dette-er-ikke-trygg-styring-store/) — Høyre
+- [Noreg med lågast antibiotikaforbruk til dyr i Europa](https://www.regjeringen.no/no/aktuelt/noreg-med-lagast-antibiotikaforbruk-til-dyr-i-europa/id3196480/) — Regjeringen · _EU og EØS_
+- [Svar på henvendelse om en kommunes myndighet til å fastsette lokale bestemmelser om hule eiker som utvalgt naturtype etter naturmangfoldloven § 52](https://www.regjeringen.no/no/dokumenter/svar-pa-henvendelse-om-en-kommunes-myndighet-til-a-fastsette-lokale-bestemmelser-om-hule-eiker-som-utvalgt-naturtype-etter-naturmangfoldloven-kapittel-vi/id3196483/) — Regjeringen · Dokument
+- [Gi innspel til ny handlingsplan mot valdtekt](https://www.regjeringen.no/no/aktuelt/gi-innspel-til-ny-handlingsplan-mot-valdtekt/id3196508/) — Regjeringen
+- [Bevissikring i markedet for kister](https://konkurransetilsynet.no/bevissikring-i-markedet-for-kister/) — Konkurransetilsynet · _Markedsmakt og konkurranse_
+- [Presseinvitasjon: Overlevering av NOU om bustøtte](https://www.regjeringen.no/no/aktuelt/overlevering-av-nou-om-bustotte/id3196486/) — Regjeringen
+- [Fylkesnytt fra Østfold, Buskerud, Oslo og Akershus 2/2026](https://www.regjeringen.no/no/aktuelt/fylkesnytt-oaob/id3196051/) — Regjeringen
+- [Registrerte AIF-forvalteres etterlevelse av hvitvaskingsloven](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/registrerte-aif-forvalteres-etterlevelse-av-hvitvaskingsloven/) — Finanstilsynet
+- [Planarbeidet for Andøya Spaceport gjennomføres som statlig reguleringsplan](https://www.regjeringen.no/no/aktuelt/planarbeidet-for-andoya-spaceport-gjennomfores-som-statlig-reguleringsplan/id3196228/) — Regjeringen
+- [AMLA publiserer retningslinjer for risikovurdering og løpende oppfølging](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/amla-publiserer-retningslinjer-for-risikovurdering-og-lopende-oppfolging/) — Finanstilsynet · _EU og EØS_
+- [Høring om ny familievernforskrift og endringer i familievernkontorloven mv.](https://www.regjeringen.no/no/dokumenter/horing-om-ny-familievernforskrift-og-endringer-i-familievernkontorloven-mv/id3196242/) — Regjeringen · Høring
+- [Regjeringa sender ny familievernforskrift på høyring: Ønskjer å dempe konflikt og fange opp risiko for barn](https://www.regjeringen.no/no/aktuelt/regjeringa-sender-ny-familievernforskrift-pa-hoyring-onskjer-a-dempe-konflikt-og-fange-opp-risiko-for-barn/id3196058/) — Regjeringen
+- [Ber om forslag til kandidater til Bioteknologiråd](https://www.regjeringen.no/no/aktuelt/ber-om-forslag-til-kandidater-til-bioteknologirad/id3196475/) — Regjeringen
+- [Høye olje- og gasspriser trakk opp BNI](https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/statistikk/nasjonalregnskap-inntekts-og-kapitalregnskapet/artikler/hoye-olje-og-gasspriser-trakk-opp-bni) — SSB · _Skatt_
+- [Fortsatt høy prisvekst i industrien](https://www.ssb.no/priser-og-prisindekser/produsent-og-engrosprisindekser/statistikk/produsentprisindeksen/artikler/produsentprisindeksen-endring-siste-maned) — SSB
+- [Valutakurs og marginer: En analyse av norske regnskaps- og tolldata](https://www.ssb.no/utenriksokonomi/utenrikshandel/artikler/valutakurs-og-marginer-en-analyse-av-norske-regnskaps-og-tolldata) — SSB
+- [Nasjonalregnskap, inntekts- og kapitalregnskapet](https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/statistikk/nasjonalregnskap-inntekts-og-kapitalregnskapet) — SSB
+- [Statsregnskapets inntekter og utgifter](https://www.ssb.no/offentlig-sektor/statlige-finanser/statistikk/statsregnskapets-inntekter-og-utgifter) — SSB · _Offentlige finanser_
+- [Produsentprisindeksen](https://www.ssb.no/priser-og-prisindekser/produsent-og-engrosprisindekser/statistikk/produsentprisindeksen) — SSB
+- [Prisindeks for førstegangsomsetning innenlands](https://www.ssb.no/priser-og-prisindekser/produsent-og-engrosprisindekser/statistikk/prisindeks-for-forstegangsomsetning-innenlands) — SSB
 - [Jobbe i Barne- og familiedepartementet](https://www.regjeringen.no/no/dep/bfd/stillinger/jobbe-i-barne-og-familiedepartementet/id3191026/) — Regjeringen
+- [Dokument 8:72 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-072s/) — Stortinget – representantforslag
+- [Innstilling fra valgkomiteen om valg av medlemmer og varamedlemmer til Nobelkomiteen](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-111s/) — Stortinget – innstillinger · Innst. 111 S
+- [Innst. 13 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-013s/) — Stortinget – innstillinger · _Offentlige finanser_
+- [Innst. 3 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-003s/) — Stortinget – innstillinger · _Skatt_
 - [Distribution of income by quantiles (ILC_DI01)](https://ec.europa.eu/eurostat/databrowser/product/page/ILC_DI01) — Eurostat · Oppdaterte data
 - [Income quintile share ratio S80/S20 for disposable income by sex and age group (ILC_DI11)](https://ec.europa.eu/eurostat/databrowser/product/page/ILC_DI11) — Eurostat · Oppdaterte data
 - [At-risk-of-poverty rate by poverty threshold, age and sex - EU-SILC and ECHP surveys (ILC_LI02)](https://ec.europa.eu/eurostat/databrowser/product/page/ILC_LI02) — Eurostat · Oppdaterte data · _Ulikhet og fordeling, EU og EØS_
@@ -43,6 +68,7 @@ _Sist oppdatert 09.12.2026 kl. 03:37. Viser de siste 14 dagene (416 saker). ★ 
 - [Representantforslag om å gjenreise tilliten til jernbanen](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200562) — Stortinget – høringer i komiteene
 - [Representantforslag om å sikre fremtiden til Kystruten](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200561) — Stortinget – høringer i komiteene
 - [Endringer i vassdragsreguleringsloven og vannfallrettighetsloven (felles konsesjonskraftpris)](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200569) — Stortinget – høringer i komiteene · _Energi og strøm_
+- [Utdeling av Kulturrådets ærespris](https://www.regjeringen.no/no/aktuelt/utdeling-av-kulturradets-arespris/id3196526/) — Regjeringen
 - [To norske prosjekter får strategisk status](https://www.regjeringen.no/no/aktuelt/to-norske-prosjekter-far-strategisk-status/id3196278/) — Regjeringen
 - [Høring om gjennomføring av returforordningen i norsk rett](https://www.regjeringen.no/no/aktuelt/horing-om-gjennomforing-av-returforordningen-i-norsk-rett/id3196468/) — Regjeringen · Høring · _EU og EØS_
 - [Enighet om Oslo-budsjettet!](https://news.google.com/rss/articles/CBMibEFVX3lxTE1NU3pPV0thUHd2VW5RaUEyTFhLTHFKa21waTdRRUFFQnVOTEs2SkN3M0xlX1p0NjNKNXdkRHgtZnpwc0xza1lyTkY0MkdwbWVsQndLRGRSLTM0SVBvWTIxOE5nSTZ2NWtUZEtxQQ?oc=5) — FrP · _Offentlige finanser_
@@ -437,47 +463,6 @@ _Sist oppdatert 09.12.2026 kl. 03:37. Viser de siste 14 dagene (416 saker). ★ 
 ### Onsdag 25. november
 
 - [No får du snart melding om at du kan sjekke medlemskap i trus- og livssynssamfunn](https://www.regjeringen.no/no/aktuelt/no-far-du-snart-melding-om-at-du-kan-sjekke-medlemskap-i-trus-og-livssynssamfunn/id3194906/) — Regjeringen
-- [Regionale kulturfond](https://www.regjeringen.no/no/dep/kud/tilskudd/regionale-kulturfond/id3147284/) — Regjeringen · _Offentlige finanser_
-- [Budsjettavtalen: Vi kan mer enn dette. Venstre åpner døra for dem som skal i gang med livet](https://www.venstre.no/artikkel/2026/11/25/vi-kan-mer-enn-dette-venstre-apner-dora-for-dem-som-skal-i-gang-med-livet/) — Venstre · _Offentlige finanser_
-- [Foreslår nye verktøy for å regulere korttidsutleie](https://www.regjeringen.no/no/aktuelt/foreslar-nye-verktoy-for-a-regulere-korttidsutleie/id3194812/) — Regjeringen · _Bolig_
-- [Enighet om budsjett](https://www.arbeiderpartiet.no/aktuelt/enighet-om-budsjett/) — Arbeiderpartiet · _Offentlige finanser_
-- [Senterpartiet sikrar eit budsjett for heile landet](https://www.senterpartiet.no/aktuelt/senterpartiet-sikrar-eit-budsjett-for-heile-landet) — Senterpartiet · _Offentlige finanser_
-- ★ [Påminnelse: To nye rapporter om eldrebølgen](https://kommunikasjon.ntb.no/pressemelding/19151698/paminnelse-to-nye-rapporter-om-eldrebolgen?lang=no) — Riksrevisjonen · Riksrevisjonen
-- [TBU-seminarer](https://www.regjeringen.no/no/dep/kdd/org/styrer-rad-og-utvalg/teknisk-beregningsutvalg-for-kommunal-og/seminarer/id630248/) — Regjeringen
-- [TBU-rapporter](https://www.regjeringen.no/no/dep/kdd/org/styrer-rad-og-utvalg/teknisk-beregningsutvalg-for-kommunal-og/tidligere-rapporter/id572333/) — Regjeringen
-- [Sp sikra stor kulturpakke](https://www.senterpartiet.no/aktuelt/sp-sikra-stor-kulturpakke-i-budsjettavtalen) — Senterpartiet
-- [– Dette er ikke trygg styring](https://hoyre.no/2026/11/25/dette-er-ikke-trygg-styring/) — Høyre
-- [Høring - Endringer i regelverket om samordning av offentlig tjenestepensjon med folketrygdens etterlatteytelser](https://www.regjeringen.no/no/dokumenter/horing-endringer-i-regelverket-om-samordning-av-offentlig-tjenestepensjon-med-folketrygdens-etterlatteytelser/id3194621/) — Regjeringen · Høring · _Arbeid og trygd_
-- [Sommerjobber blant unge](https://www.fafo.no/publikasjoner/fafo-notater/sommerjobber-blant-unge) — Fafo · _Arbeid og trygd_
-- [Senterpartiet sikrer bygging av Ofotbanen i 2027](https://www.senterpartiet.no/aktuelt/senterpartiet-sikrer-bygging-av-ofotbanen-i-2027) — Senterpartiet
-- [Senterpartiet sikrer stipendstøtte til folkehøgskoleelever](https://www.senterpartiet.no/aktuelt/senterpartiet-sikrer-stipendstotte-til-folkehogskoleelever) — Senterpartiet
-- [CO2-avgiften for fiskeri fjernes](https://www.senterpartiet.no/aktuelt/co2-avgiften-for-fiskeri-fjernes) — Senterpartiet · _Skatt_
-- [Posten skal fortsatt fram](https://www.senterpartiet.no/aktuelt/posten-skal-fortsatt-fram) — Senterpartiet
-- [Senterpartiet med milliardpakke til bygg og anlegg og drivstoffgjennomslag](https://www.senterpartiet.no/aktuelt/senterpartiet-med-milliardpakke-til-bygg-og-anlegg-og-drivstoffgjennomslag) — Senterpartiet
-- [Sp med pumpegjennomslag: Største dieselavgiftskutt noensinne](https://www.senterpartiet.no/aktuelt/sp-med-pumpegjennomslag-storste-dieselavgiftskutt-noensinne) — Senterpartiet · _Skatt_
-- [Rapport: Råd for mer bærekraftig fôr](https://www.regjeringen.no/no/aktuelt/rad-for-mer-barekraftig-for/id3194825/) — Regjeringen
-- [SV er enige om statsbudsjettet](https://www.sv.no/blog/2026/11/25/statsbudsjettet2027/) — SV · _Offentlige finanser, Bolig_
-- [Rapport om kapitalkrav i Norden og Baltikum](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/rapport-om-kapitalkrav-i-norden-og-baltikum/) — Finanstilsynet
-- [Bruk av fleksibilitetskvotene i utlånsforskriften i tredje kvartal 2026](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/bruk-av-fleksibilitetskvotene-i-utlansforskriften-i-tredje-kvartal-2026/) — Finanstilsynet · _Bolig_
-- [Fire trafikkskoler får milliongebyr for ulovlig prissamarbeid](https://konkurransetilsynet.no/fire-trafikkskoler-far-milliongebyr-for-ulovlig-prissamarbeid/) — Konkurransetilsynet · _Markedsmakt og konkurranse_
-- [Staten satser på KI-opplæring](https://www.regjeringen.no/no/aktuelt/staten-satser-pa-ki-opplaring/id3194807/) — Regjeringen
-- [Fylkesnytt fra Troms og Finnmark 2/2026](https://www.regjeringen.no/no/aktuelt/fylkesnytt-fra-troms-og-finnmark-22026/id3194387/) — Regjeringen
-- ★ [NOU 2026: 15 - Teknisk beregningsutvalg for kommunal og fylkeskommunal økonomi](https://www.regjeringen.no/no/dokumenter/nou-2026-15/id3194640/) — Regjeringen · NOU · _Offentlige finanser_
-- [Kraftsystemet forvitrer ikke](https://www.regjeringen.no/no/aktuelt/kraftsystemet-forvitrer-ikke/id3194800/) — Regjeringen · _Energi og strøm_
-- [Oversikt over Finansdepartementets rundskriv](https://www.regjeringen.no/no/dokument/dep/fin/rundskriv/arkiv/id446220/) — Regjeringen
-- [Finansdepartementets rundskriv](https://www.regjeringen.no/no/dokument/dep/fin/rundskriv/id446186/) — Regjeringen · _EU og EØS_
-- [Høring - Forslag til endringer i vinmonopolloven - innføring av generalforsamling, opphevelse av bedriftsforsamling mv.](https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-vinmonopolloven-innforing-av-generalforsamling-opphevelse-av-bedriftsforsamling-mv.ny-side/id3194760/) — Regjeringen · Høring · _Markedsmakt og konkurranse_
-- [Arbeidsledigheten på 4,7 prosent](https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen/artikler/arbeidsledigheten-pa-4-7-prosent) — SSB · _Arbeid og trygd_
-- [Naturregnskapet: Slik leser du tallene](https://www.ssb.no/natur-og-miljo/naturregnskap/statistikk/naturregnskap/artikler/naturregnskapet-slik-leser-du-tallene) — SSB
-- [Nasjonalt naturregnskap](https://www.ssb.no/natur-og-miljo/naturregnskap/artikler/metodenotat-om-nasjonalt-naturregnskap) — SSB
-- [Når naturen telles](https://www.ssb.no/natur-og-miljo/naturregnskap/artikler/nar-naturen-telles) — SSB
-- [Naturen kan dekke over 50 prosent av behovet for flomdemping](https://www.ssb.no/natur-og-miljo/naturregnskap/statistikk/naturregnskap/artikler/naturen-kan-dekke-over-50-prosent-av-behovet-for-flomdemping) — SSB
-- [Ressursbruk til forskning i helseforetakene i 2025](https://www.ssb.no/teknologi-og-innovasjon/forskning-og-innovasjon-i-naeringslivet/artikler/ressursbruk-til-forskning-i-helseforetakene-i-2025) — SSB
-- [Arbeidskraftundersøkelsen](https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen) — SSB · _Arbeid og trygd_
-- [Antall arbeidsforhold og lønn](https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/antall-arbeidsforhold-og-lonn) — SSB · _Arbeid og trygd_
-- [Naturregnskap](https://www.ssb.no/natur-og-miljo/naturregnskap/statistikk/naturregnskap) — SSB
-- [Produsentprisindekser for tjenester](https://www.ssb.no/priser-og-prisindekser/produsent-og-engrosprisindekser/statistikk/produsentprisindekser-for-tjenester) — SSB
-- [FrP vil ha billigere mat, strøm og drivstoff](https://news.google.com/rss/articles/CBMiekFVX3lxTE5yb3d4WE9ZMVFtTnFtU0R3X2pkMHNyR1hsN0VfS0Nkek90SFVrVzNrVFZYd21ndDhNNVZ1dkdycFhCdDB3SzhVdE14U0Zqbk9QVXBULVpyZnVCZURKbEFJcFlmRU1EVG1kcDBVNGpqUThLY3BFbzhZQVpR?oc=5) — FrP · _Energi og strøm_
 
 ## Status for kildene
 
