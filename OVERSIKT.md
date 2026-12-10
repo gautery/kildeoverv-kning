@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 09.12.2026 kl. 17:35. Viser de siste 14 dagene (403 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 10.12.2026 kl. 07:51. Viser de siste 14 dagene (403 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -25,8 +25,15 @@ _Sist oppdatert 09.12.2026 kl. 17:35. Viser de siste 14 dagene (403 saker). ★ 
 ## Alt nytt, dag for dag
 
 
+### Torsdag 10. desember
+
+- [Støre lar klimaaktivister diktere](https://news.google.com/rss/articles/CBMibEFVX3lxTE9QTWJuYzYxTzlBWTFqZUl4RTVYZW1YaDRpakdrOWVyR0dveno3LWhVeXhqOGk1TlFSWk9xT2FVMzBPSnpWaHBEckxnWFkxWXh6aGJaOF9jMVBoZHY2ejdBVTVDYU9vNG9Ec01jSw?oc=5) — FrP
+- [Elevundersøkelsen 2026: Motivasjonen går opp og mobbetallene fortsetter å gå ned](https://www.regjeringen.no/no/aktuelt/elevundersokelsen-2026-motivasjonen-gar-opp-og-mobbetallene-fortsetter-a-ga-ned/id3196535/) — Regjeringen
+- [200 millioner kroner til forskning for mer digital motstandskraft](https://www.regjeringen.no/no/aktuelt/200-millioner-kroner-til-forskning-for-mer-digital-motstandskraft/id3196572/) — Regjeringen
+
 ### Onsdag 9. desember
 
+- [Statssekretæren deltok på Nordic Food Waste Summit i København](https://www.regjeringen.no/no/aktuelt/statssekretaren-deltok-pa-nordic-food-waste-summit-i-kobenhavn/id3196052/) — Regjeringen
 - [Endringer i utlendingsloven (utvidet adgang til frihetsberøvelse mv. i saker som berører grunnleggende nasjonale interesser)](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200542) — Stortinget – høringer i komiteene
 - [Utbetalinga frå Havbruksfondet er klar](https://www.regjeringen.no/no/aktuelt/ny-side4/id3196527/) — Regjeringen · _Offentlige finanser_
 - [Vil ha fleire unge inn i romsektoren](https://www.regjeringen.no/no/aktuelt/vil-ha-fleire-unge-inn-i-romsektoren/id3196567/) — Regjeringen
@@ -456,16 +463,9 @@ _Sist oppdatert 09.12.2026 kl. 17:35. Viser de siste 14 dagene (403 saker). ★ 
 - [Sjøfiske etter laks og sjøaure](https://www.ssb.no/jord-skog-jakt-og-fiskeri/fiske-og-fangst/statistikk/sjofiske-etter-laks-og-sjoaure) — SSB
 - [Nasjonalregnskap](https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/statistikk/nasjonalregnskap) — SSB
 - [Reiseundersøkelsen](https://www.ssb.no/transport-og-reiseliv/reiseliv/statistikk/reiseundersokelsen) — SSB
-- [Et lønnsomt næringsliv](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03TEFiUkxLNVo3Rl9hNnBQczg5cDVDX1VGbVd1SXZSMG4wSjIwZnNINkx2a29hOThxRURNZHF5ekdFd28ybkl4V094ZUpZdTFRLXhpRklHRzFtQUozemlr?oc=5) — FrP · _Arbeid og trygd_
-- [Ny rapport: Reelt eierskap i Norge](https://taxjustice.no/artikkel/ny-rapport-reelt-eierskap-i-norge-2) — Tax Justice Norge
-- [Rapport: Reelt eierskap i Norge](https://taxjustice.no/artikkel/ny-rapport-reelt-eierskap-i-norge) — Tax Justice Norge
-
-### Onsdag 25. november
-
-- [No får du snart melding om at du kan sjekke medlemskap i trus- og livssynssamfunn](https://www.regjeringen.no/no/aktuelt/no-far-du-snart-melding-om-at-du-kan-sjekke-medlemskap-i-trus-og-livssynssamfunn/id3194906/) — Regjeringen
 
 ## Status for kildene
 
 Disse kildene feilet ved siste kjøring:
 - ⚠️ **Venstre**: klarte ikke å lese strømmen (<unknown>:8:490: not well-formed (invalid token))
-- ⚠️ **NBER working papers**: HTTPSConnectionPool(host='www.nber.org', port=443): Read timed out. (read timeout=40)
+- ⚠️ **NBER working papers**: klarte ikke å lese strømmen (<unknown>:53:2: mismatched tag)
