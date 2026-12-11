@@ -1,16 +1,19 @@
 # Kildeovervåkning
 
-_Sist oppdatert 11.12.2026 kl. 01:05. Viser de siste 14 dagene (403 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 11.12.2026 kl. 15:59. Viser de siste 14 dagene (399 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
+- **[Prop. 39 L (2026–2027) - Endringer i jordlova og skogbrukslova (omdisponering fra skog til innmarksbeite, overtredelsesgebyr mv.)](https://www.regjeringen.no/no/dokumenter/prop.-39-l-20262027/id3196539/)** – Proposisjon, 11.12
+- **[Prop. 35 L (2026–2027) - Endringer i plan- og bygningsloven (tidsfrister i byggesaker)](https://www.regjeringen.no/no/dokumenter/prop.-35-l-20262027/id3196494/)** – Proposisjon, 11.12
+- **[Prop. 38 L (2026–2027) - Lov om lønnsnemndbehandling av arbeidstvisten mellom Fagforbundet/LO og NHO Geneo/NHO i forbindelse med tariffrevisjonen 2026 av BPA-overenskomsten](https://www.regjeringen.no/no/dokumenter/prop.-38-l-20262027/id3196601/)** – Proposisjon, 11.12
+- **[Prop. 37 L (2026–2027) - Endringer i hvitvaskingsloven, finansavtaleloven og finansforetaksloven (forenklinger, samordning av kontantgrenser mv.)](https://www.regjeringen.no/no/dokumenter/prop.-37-l-20262027/id3196511/)** – Proposisjon, 11.12
+- **[Prop. 34 L (2026–2027) - Endringer i lov om helligdager og helligdagsfred (unntak for kinoforestillinger)](https://www.regjeringen.no/no/dokumenter/prop.-34-l-20262027/id3196255/)** – Proposisjon, 11.12
+- **[Prop. 36 L (2026–2027) - Endringer i politiloven (skjulte tvangsmidler i forebyggende øyemed)](https://www.regjeringen.no/no/dokumenter/prop.-36-l-20262027/id3196210/)** – Proposisjon, 11.12
 - **[Norges støtte av våpensystem i tråd med Ukrainas behov](https://kommunikasjon.ntb.no/pressemelding/19165663/norges-stotte-av-vapensystem-i-trad-med-ukrainas-behov?lang=no)** – Riksrevisjonen, 08.12
 - **[Innovasjon Noreg bør forbetre sin praksis for å utløyse prosjekta med størst potensial for vekst og verdiskaping](https://kommunikasjon.ntb.no/pressemelding/19164078/innovasjon-noreg-bor-forbetre-sin-praksis-for-a-utloyse-prosjekta-med-storst-potensial-for-vekst-og-verdiskaping?lang=no)** – Riksrevisjonen, 08.12
 - **[Prop. 33 L (2026–2027) - Lov om beskyttelse av norsk forsvarsteknologi (forsvarsteknologiloven)](https://www.regjeringen.no/no/dokumenter/prop.-33-l-20262027/id3195440/)** – Proposisjon, 04.12
 - **[Prop. 30 L (2026–2027) - Endringer i vassdragsreguleringsloven og vannfallrettighetsloven (felles konsesjonskraftpris)](https://www.regjeringen.no/no/dokumenter/prop.-30-l-20262027/id3195492/)** – Proposisjon, 04.12
-- **[Prop. 32 L (2026–2027) - Endringer i arbeids- og velferdsforvaltningsloven (behandlingsansvar i arbeids- og velferdsforvaltningen)](https://www.regjeringen.no/no/dokumenter/prop.-32-l-20262027/id3194838/)** – Proposisjon, 27.11
-- **[Prop. 31 LS (2026–2027) - Lov om felleseuropeisk individuelt pensjonsprodukt (PEPP-loven) og samtykke til godkjenning av EØS-komiteens beslutning nr. 71/2024 om innlemmelse i EØS-avtalen av forordning (EU) 2019/1238](https://www.regjeringen.no/no/dokumenter/prop.-31-ls-20262027/id3194784/)** – Proposisjon, 27.11
-- **[Prop. 28 S (2026–2027) - Ny saldering av statsbudsjettet 2026](https://www.regjeringen.no/no/dokumenter/prop.-28-s-20262027/id3194960/)** – Proposisjon, 27.11
 
 ## Kommer fra SSB (relevant for temaene dine)
 
@@ -26,7 +29,39 @@ _Sist oppdatert 11.12.2026 kl. 01:05. Viser de siste 14 dagene (403 saker). ★ 
 
 ### Fredag 11. desember
 
+- [Statsminister Støre møtte fredsprisvinner Navi Pillay](https://www.regjeringen.no/no/aktuelt/statsminister-store-motte-fredsprisvinner-navi-pillay/id3196963/) — Regjeringen
+- [Håndbok for politisk ledelse](https://www.regjeringen.no/no/dokumenter/handbok-for-politisk-ledelse2/id2478689/) — Regjeringen · Dokument
+- [Et godt budsjett for folk flest](https://news.google.com/rss/articles/CBMic0FVX3lxTE9OcnFnTDVuOTFsX19Xd2hmMHlDWkRLVlRXMTRuQkI2UmRmWm1SMEl4R0NNbXIxazVlSjNmeXI0RzBHX3NhanpHcUhCc3U3OUFTbENNYXBqektGa2FiME1BLTk4N3pxUU0zNlhHdkxOeXlfeUE?oc=5) — FrP · _Offentlige finanser_
+- [Regjeringen samler arbeidet med å etablere vinterbeite for Fosen-reinen hos energiministeren](https://www.regjeringen.no/no/aktuelt/regjeringen-samler-arbeidet-med-a-etablere-vinterbeite-for-fosen-reinen-hos-energiministeren/id3196931/) — Regjeringen · _Energi og strøm_
+- [Konsekvensutredninger: anerkjent metodikk og databaser for innlegging av data](https://www.regjeringen.no/no/dokumenter/konsekvensutredninger-anerkjent-metodikk-og-databaser-for-innlegging-av-data/id2655039/) — Regjeringen · Dokument
+- ★ [Prop. 39 L (2026–2027) - Endringer i jordlova og skogbrukslova (omdisponering fra skog til innmarksbeite, overtredelsesgebyr mv.)](https://www.regjeringen.no/no/dokumenter/prop.-39-l-20262027/id3196539/) — Regjeringen · Proposisjon
+- ★ [Prop. 35 L (2026–2027) - Endringer i plan- og bygningsloven (tidsfrister i byggesaker)](https://www.regjeringen.no/no/dokumenter/prop.-35-l-20262027/id3196494/) — Regjeringen · Proposisjon
+- [For første gong: ein milliard kroner til Norges idrettsforbund](https://www.regjeringen.no/no/aktuelt/for-forste-gong-ein-milliard-kroner-til-norges-idrettsforbund/id3196879/) — Regjeringen
+- ★ [Prop. 38 L (2026–2027) - Lov om lønnsnemndbehandling av arbeidstvisten mellom Fagforbundet/LO og NHO Geneo/NHO i forbindelse med tariffrevisjonen 2026 av BPA-overenskomsten](https://www.regjeringen.no/no/dokumenter/prop.-38-l-20262027/id3196601/) — Regjeringen · Proposisjon · _Arbeid og trygd_
+- ★ [Prop. 37 L (2026–2027) - Endringer i hvitvaskingsloven, finansavtaleloven og finansforetaksloven (forenklinger, samordning av kontantgrenser mv.)](https://www.regjeringen.no/no/dokumenter/prop.-37-l-20262027/id3196511/) — Regjeringen · Proposisjon
+- [Styrker PSTs evne til å forebygge ulovlig etterretningsvirksomhet, sabotasje og brudd på eksportkontrollregelverket](https://www.regjeringen.no/no/aktuelt/styrker-psts-evne-til-a-forebygge-ulovlig-etterretningsvirksomhet-sabotasje-og-brudd-pa-eksportkontrollregelverket/id3196877/) — Regjeringen
+- ★ [Prop. 34 L (2026–2027) - Endringer i lov om helligdager og helligdagsfred (unntak for kinoforestillinger)](https://www.regjeringen.no/no/dokumenter/prop.-34-l-20262027/id3196255/) — Regjeringen · Proposisjon
+- [Opnar for kino søndag føremiddag](https://www.regjeringen.no/no/aktuelt/opnar-for-kino-sondag-foremiddag/id3196764/) — Regjeringen
+- [Foreslår forenklinger i hvitvaskingsreglene og forbud mot kontantbetaling over 10 000 kroner](https://www.regjeringen.no/no/aktuelt/foreslar-forenklinger-i-hvitvaskingsreglene-og-forbud-mot-kontantbetaling-over-10-000-kroner/id3196891/) — Regjeringen
+- [Tydeleggjer reglar for saksbehandlingsfristar i byggesaker](https://www.regjeringen.no/no/aktuelt/tydeleggjer-reglar-for-saksbehandlingsfristar-i-byggesaker/id3196682/) — Regjeringen
+- ★ [Prop. 36 L (2026–2027) - Endringer i politiloven (skjulte tvangsmidler i forebyggende øyemed)](https://www.regjeringen.no/no/dokumenter/prop.-36-l-20262027/id3196210/) — Regjeringen · Proposisjon
+- [Offisielt frå statsrådet 11. desember 2026](https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-11.-desember-2026/id3196840/) — Regjeringen
+- [Pendlere i distriktene tar støyten](https://www.senterpartiet.no/aktuelt/pendlere-i-distriktene-tar-stoyten) — Senterpartiet
+- [Kommuneoverskridende arealtema - utredning om problemstillinger innenfor planlegging som strekker seg utover den enkelte kommune](https://www.regjeringen.no/no/dokumenter/kommuneoverskridende-arealtema-utredning-om-problemstillinger-innenfor-planlegging-som-strekker-seg-utover-den-enkelte-kommune/id3196884/) — Regjeringen · Dokument
+- [Gruppeopptak til utenrikstjenestens profesjonsprogram – admiranter og aspiranter](https://www.regjeringen.no/no/dep/ud/dep/aspirantopptaket/id450753/) — Regjeringen
+- [Strakstiltak skal gjøre togtilbudet best mulig for flest mulig](https://www.regjeringen.no/no/aktuelt/strakstiltak-skal-gjore-togtilbudet-best-mulig-for-flest-mulig/id3196829/) — Regjeringen
+- [Regjeringen støtter nye forskningssentre for petroleum](https://www.regjeringen.no/no/aktuelt/regjeringen-stotter-nye-forskningssentre-for-petroleum/id3196811/) — Regjeringen
+- [Liten oppgang i villreinjakta](https://www.ssb.no/jord-skog-jakt-og-fiskeri/jakt/statistikk/villreinjakt/artikler/liten-oppgang-i-villreinjakta) — SSB
+- [Byggeareal](https://www.ssb.no/bygg-bolig-og-eiendom/bygg-og-anlegg/statistikk/byggeareal) — SSB
+- [Villreinjakt](https://www.ssb.no/jord-skog-jakt-og-fiskeri/jakt/statistikk/villreinjakt) — SSB
+- [Nye rettsakter i EØS-avtalen 10. desember](https://www.regjeringen.no/no/aktuelt/nye-rettsakter-i-eos-avtalen-10.-desember/id3196790/) — Regjeringen · _EU og EØS_
 - [Representantforslag om å bekjempe vold og trusler i norsk skole](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200528) — Stortinget – høringer i komiteene
+- [Innst. 17 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-017s/) — Stortinget – innstillinger · _Offentlige finanser_
+- [Innst. 6 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-006s/) — Stortinget – innstillinger · _Offentlige finanser_
+- [Innst. 110 L (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-110l/) — Stortinget – innstillinger
+- [Lovvedtak om lønnsnemndbehandling av arbeidstvisten mellom Fagforbundet/LO og NHO Geneo / NHO i forbindelse med tariffrevisjonen 2026 av Overenskomst 453 – Blindeforbundet, barnevern, asylmottak, kino, m.fl.](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-019/) — Stortinget – lovvedtak · Lovvedtak 19 · _Arbeid og trygd_
+- [Lovvedtak om endringer i lov om god handelsskikk i dagligvarekjeden mv. (presiseringer i god handelsskikk-standarden mv.)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-018/) — Stortinget – lovvedtak · Lovvedtak 18 · _Markedsmakt og konkurranse_
+- [Lovvedtak om endringar i lov om medisinsk utstyr (gjennomføring av forordning (EU) 2024/568 om gebyrer og avgifter som skal betales til Det europeiske legemiddelbyrå (EMA))](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-017/) — Stortinget – lovvedtak · Lovvedtak 17 · _Skatt, EU og EØS_
 
 ### Torsdag 10. desember
 
@@ -164,6 +199,7 @@ _Sist oppdatert 11.12.2026 kl. 01:05. Viser de siste 14 dagene (403 saker). ★ 
 - [Lovvedtak om endringer i finansmarkedslovgivningen (etablering av felles europeisk tilgangspunkt)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-008/) — Stortinget – lovvedtak · Lovvedtak 8 · _EU og EØS_
 - [Lovvedtak om endringer i verdipapirhandelloven (europeiske grønne obligasjoner)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-007/) — Stortinget – lovvedtak · Lovvedtak 7 · _EU og EØS_
 - [Lovvedtak om endringer i verdipapirhandelloven mv. (lettelser i prospekt- og verdipapirregelverket)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-006/) — Stortinget – lovvedtak · Lovvedtak 6
+- [Representantforslag om lovfestet rett til barnehageplass for barn født i desember](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-070l/) — Stortinget – representantforslag · Dokument 8:70 L · _Velferd og privatisering_
 
 ### Mandag 7. desember
 
@@ -425,43 +461,6 @@ _Sist oppdatert 11.12.2026 kl. 01:05. Viser de siste 14 dagene (403 saker). ★ 
 ### Fredag 27. november
 
 - [Næringsministeren varsler eierskapskontroll i gruveselskap](https://www.regjeringen.no/no/aktuelt/ny-side9/id3195225/) — Regjeringen
-- [Noreg og Sverige inngår felles avtale om skybaserte tryggingstenester](https://www.regjeringen.no/no/aktuelt/noreg-og-sverige-inngar-felles-avtale-om-skybaserte-tryggingstenester/id3195221/) — Regjeringen
-- [Statssekretær Kravik til Den internasjonale straffedomstolen](https://www.regjeringen.no/no/aktuelt/statssekretar-kravik-til-den-internasjonale-straffedomstolen/id3195216/) — Regjeringen
-- [Oppfølgingsmøte med hestenæringen](https://www.regjeringen.no/no/aktuelt/oppfolgingsmote-med-hestenaringen/id3195212/) — Regjeringen
-- [Særavtale om oppdrag på petroleumsinnretninger til havs](https://www.regjeringen.no/no/dokumenter/saravtale-om-oppdrag-pa-petroleumsinnretninger-til-havs/id3082804/) — Regjeringen · Dokument
-- [Store KrF-gjennomslag i Helsepersonellplan 2040](https://krf.no/nyheter/store-krf-gjennomslag-i-helsepersonellplan-2040/) — KrF
-- [Landbruks- og matdepartementet har fastsatt forholdstallet for produksjon av ku- og geitemelk i 2027](https://www.regjeringen.no/no/aktuelt/landbruks-og-matdepartementet-har-fastsatt-forholdstallet-for-produksjon-av-ku-og-geitemelk-i-2027/id3195169/) — Regjeringen
-- [Mandat NOU mediestøtte](https://www.regjeringen.no/no/aktuelt/dep/kud/pressemeldinger/2026/ekspertutvalg-skal-foresla-fremtidens-mediestotte/nou-mandat-mediestotte/id3195174/) — Regjeringen
-- [Regjeringen ønsker innspill til Finansmarkedsmeldingen 2027](https://www.regjeringen.no/no/aktuelt/regjeringen-onsker-innspill-til-finansmarkedsmeldingen-2027/id3195108/) — Regjeringen
-- [Frihet og trygghet i hverdagen](https://news.google.com/rss/articles/CBMigwFBVV95cUxObUdsUV9YZElDWFFZOTlnc0VsUUJzaW01SWpzS3A3cVcwOHBXa1A1d0tYbDVXN0d2Rzd1TnZUWTV2enBmVDlqQUR2Z2pyQVNDSzlVVUhkWVBabnhJNE9UOWJ3RmpmblBBYkxjblRwRzBRcGY5a0hWQW9ROWp1UzBxWmhLRQ?oc=5) — FrP
-- [Stipender til årets beste skogfagstudenter](https://www.regjeringen.no/no/aktuelt/stipender-til-arets-beste-skogfagstudenter/id3195158/) — Regjeringen
-- [Fellesføringer i tildelingsbrev 2027-2029](https://www.regjeringen.no/no/dokumenter/fellesforinger-i-tildelingsbrev-2027-2029/id3193988/) — Regjeringen · Dokument
-- [Ekspertutvalg skal foreslå fremtidens mediestøtte](https://www.regjeringen.no/no/aktuelt/ekspertutvalg-skal-foresla-fremtidens-mediestotte/id3195123/) — Regjeringen
-- [Strømmetjenestene pålegges investeringsplikt fra nyttår](https://www.regjeringen.no/no/aktuelt/strommetjenestene-palegges-investeringsplikt-fra-nyttar/id3195120/) — Regjeringen · _Energi og strøm_
-- [Regjeringen vil øke erstatningen ved yrkesskader](https://www.regjeringen.no/no/aktuelt/regjeringen-vil-oke-erstatningen-ved-yrkesskader/id3195106/) — Regjeringen
-- [Politiet får klarere adgang til å dele opplysninger med privat sektor](https://www.regjeringen.no/no/aktuelt/politiet-far-klarere-adgang-til-a-dele-opplysninger-med-privat-sektor/id3195121/) — Regjeringen
-- [Ny yrkessjukdomsliste blir forsenka](https://www.regjeringen.no/no/aktuelt/ny-yrkessjukdomsliste-blir-forsenka/id3195111/) — Regjeringen
-- [Fremmer lovforslag om felleseuropeisk individuelt pensjonsprodukt](https://www.regjeringen.no/no/aktuelt/fremmer-lovforslag-om-felleseuropeisk-individuelt-pensjonsprodukt/id3194901/) — Regjeringen · _Arbeid og trygd, EU og EØS_
-- [Nytt kapitalkravsregelverk for verdipapirforetak trer i kraft 1. januar 2027](https://www.regjeringen.no/no/aktuelt/nytt-kapitalkravsregelverk-for-verdipapirforetak-trer-i-kraft-1.-januar-2027/id3194903/) — Regjeringen · _EU og EØS_
-- ★ [Prop. 32 L (2026–2027) - Endringer i arbeids- og velferdsforvaltningsloven (behandlingsansvar i arbeids- og velferdsforvaltningen)](https://www.regjeringen.no/no/dokumenter/prop.-32-l-20262027/id3194838/) — Regjeringen · Proposisjon · _Arbeid og trygd, Velferd og privatisering_
-- ★ [Prop. 31 LS (2026–2027) - Lov om felleseuropeisk individuelt pensjonsprodukt (PEPP-loven) og samtykke til godkjenning av EØS-komiteens beslutning nr. 71/2024 om innlemmelse i EØS-avtalen av forordning (EU) 2019/1238](https://www.regjeringen.no/no/dokumenter/prop.-31-ls-20262027/id3194784/) — Regjeringen · Proposisjon · _Arbeid og trygd, EU og EØS_
-- [Nysaldert budsjett: Oppdaterte budsjettall for 2026](https://www.regjeringen.no/no/aktuelt/oppdaterte-budsjettall-for-2026/id3194806/) — Regjeringen · _Offentlige finanser, Arbeid og trygd_
-- ★ [Prop. 28 S (2026–2027) - Ny saldering av statsbudsjettet 2026](https://www.regjeringen.no/no/dokumenter/prop.-28-s-20262027/id3194960/) — Regjeringen · Proposisjon · _Offentlige finanser_
-- [Mer frihet og trygghet](https://news.google.com/rss/articles/CBMijAFBVV95cUxONUItUHJlWkNUZEFXNWxoYnVVVXRjWmQwYXRlc3IxMGoyRXR2SnpDTURFakdJNU5nQ0FOSW9jVFZnY3VpU056cV9YOEs4V0F5dXcwSDRoMHpOSVNvb0Y1RzJDR181U0Y0U3lXUlFKYV9FNHAtaHBCYVY4MGc3RjdBYTF1eU53Tm9FN1d5cQ?oc=5) — FrP
-- [Offisielt frå statsrådet 27. november 2026](https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-27.-november-2026/id3195074/) — Regjeringen
-- [Presseinvitasjon: Regjeringen inviterer ildsjeler fra hele landet til mottakelse](https://www.regjeringen.no/no/aktuelt/presseinvitasjon-regjeringen-inviterer-ildsjeler-fra-hele-landet-til-mottakelse/id3195029/) — Regjeringen
-- [Økonomiske virkninger av reguleringsplanforslag](https://www.regjeringen.no/no/dokumenter/okonomiske-virkninger-av-reguleringsplanforslag/id3195032/) — Regjeringen · Dokument
-- [– Foreldrenes jobb å lære barna folkeskikk](https://hoyre.no/2026/11/27/foreldrenes-jobb-a-laere-barna-folkeskikk/) — Høyre
-- [Høring - forslag til endringer i utenrikstjenesteloven](https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-utenrikstjenesteloven/id3195086/) — Regjeringen · Høring
-- [Renteutvikling](https://www.ssb.no/bank-og-finansmarked/finansinstitusjoner-og-andre-finansielle-foretak/statistikk/renter-i-banker-og-kredittforetak/artikler/renteutvikling) — SSB · _Bolig_
-- [5,2 millionar reiste med fly i oktober](https://www.ssb.no/transport-og-reiseliv/luftfart/statistikk/lufttransport/artikler/antall-flypassasjerer-ved-norske-flyplasser) — SSB
-- [Detaljhandelen noe opp i oktober](https://www.ssb.no/varehandel-og-tjenesteyting/varehandel/statistikk/varehandelsindeksen/artikler/detaljhandelen-noe-opp-i-oktober) — SSB
-- [Renter i banker og kredittforetak](https://www.ssb.no/bank-og-finansmarked/finansinstitusjoner-og-andre-finansielle-foretak/statistikk/renter-i-banker-og-kredittforetak) — SSB · _Ulikhet og fordeling_
-- [Elektrisitetsnæringens økonomiske utvikling](https://www.ssb.no/virksomheter-foretak-og-regnskap/virksomheter-og-foretak/statistikk/elektrisitetsnaeringens-okonomiske-utvikling) — SSB · _Energi og strøm_
-- [Lufttransport](https://www.ssb.no/transport-og-reiseliv/luftfart/statistikk/lufttransport) — SSB · _Velferd og privatisering_
-- [Varehandelsindeksen](https://www.ssb.no/varehandel-og-tjenesteyting/varehandel/statistikk/varehandelsindeksen) — SSB
-- [Kommunalnytt](https://www.regjeringen.no/no/dokument/dep/kdd/nyhetsbrev_kdd/kommunalnytt/id2360628/) — Regjeringen
-- [Skal forske på hvordan KI endrer kulturlivet](https://www.regjeringen.no/no/aktuelt/skal-forske-pa-hvordan-ki-endrer-kulturlivet/id3195035/) — Regjeringen
 
 ## Status for kildene
 
