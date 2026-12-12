@@ -1,5 +1,37 @@
 [
  {
+  "id": "d841629388cab85e",
+  "tittel": "Varslar forbod mot Evinys oppkjøp av Mer",
+  "lenke": "https://konkurransetilsynet.no/varslar-forbod-mot-evinys-oppkjop-av-mer/",
+  "ingress": "Konkurransetilsynet vurderer å forby Evinys oppkjøp av Mer fordi oppkjøpet vil svekkje konkurransen om lading, og føre til høgare prisar og dårlegare ladetilbod. Eviny Elektrifisering og Statkraft si ladeverksemd, Mer Norway, er blant dei største ladeoperatørane i Noreg. Begge selskapa eig og driv …",
+  "kilde": "Konkurransetilsynet",
+  "kategori": "Tilsyn",
+  "type": "",
+  "dato": "2026-12-11T17:12:28Z",
+  "viktig": false,
+  "funnet": "2026-12-12T07:41:41Z",
+  "temaer": [
+   "Markedsmakt og konkurranse"
+  ],
+  "spor": "lopende"
+ },
+ {
+  "id": "6063908c7c7e016b",
+  "tittel": "Norges Bank selger valuta og kjøper kroner for å finansiere rente- og utbyttebetalinger",
+  "lenke": "https://www.norges-bank.no/aktuelt/nyheter/Pressemeldinger/2026/2026-12-11-overforinger-til-staten/",
+  "ingress": "Norges Banks hovedstyre har besluttet å selge valuta og kjøpe kroner for å finansiere betalingene av renter og utbytte til staten for regnskapsåret 2026. Hovedstyret har også besluttet å finansiere Norges Banks netto rentebetalinger til bankene på samme måte. Kronekjøpene hindrer at rente- og …",
+  "kilde": "Norges Bank – pressemeldinger",
+  "kategori": "Norges Bank",
+  "type": "",
+  "dato": "2026-12-11T15:30:00Z",
+  "viktig": false,
+  "funnet": "2026-12-12T07:41:41Z",
+  "temaer": [
+   "Skatt"
+  ],
+  "spor": "tall"
+ },
+ {
   "id": "f7179219bbda7f5e",
   "tittel": "Statsminister Støre møtte fredsprisvinner Navi Pillay",
   "lenke": "https://www.regjeringen.no/no/aktuelt/statsminister-store-motte-fredsprisvinner-navi-pillay/id3196963/",
@@ -480,6 +512,22 @@
   "temaer": [
    "Skatt",
    "EU og EØS"
+  ],
+  "spor": "lopende"
+ },
+ {
+  "id": "e33d8ed37b248c2f",
+  "tittel": "Innst. 7 S (2026-2027) (Midlertidig)",
+  "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-007s/",
+  "ingress": "Innstilling fra utenriks- og forsvarskomiteen om bevilgninger på statsbudsjettet for 2027, kapitler under Utenriksdepartementet mv. (rammeområde 4) og Forsvarsdepartementet mv. (rammeområde 8)",
+  "kilde": "Stortinget – innstillinger",
+  "kategori": "Storting",
+  "type": "",
+  "dato": "2026-12-11T00:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-12T07:41:41Z",
+  "temaer": [
+   "Offentlige finanser"
   ],
   "spor": "lopende"
  },
@@ -15245,102 +15293,6 @@
   "viktig": false,
   "funnet": "2026-11-21T23:14:53Z",
   "temaer": [],
-  "spor": "lopende"
- },
- {
-  "id": "cac7984dcf6c75c6",
-  "tittel": "Lovvedtak om endringar i skatteloven",
-  "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2025-2026/vedtak-202526-092/",
-  "ingress": "Vedtak til lov om endringar i skatteloven",
-  "kilde": "Stortinget – lovvedtak",
-  "kategori": "Storting",
-  "type": "Lovvedtak 92",
-  "dato": "2026-06-15T00:00:00Z",
-  "viktig": false,
-  "funnet": "2026-11-21T23:14:53Z",
-  "temaer": [
-   "Skatt"
-  ],
-  "dokument": "Lovvedtak 92 (2025-2026)",
-  "spor": "lopende"
- },
- {
-  "id": "d3325b56591b926f",
-  "tittel": "Lovvedtak om endringar i lov om endringer i merverdiavgiftsloven",
-  "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2025-2026/vedtak-202526-096/",
-  "ingress": "Vedtak til lov om endringar i lov om endringer i merverdiavgiftsloven",
-  "kilde": "Stortinget – lovvedtak",
-  "kategori": "Storting",
-  "type": "Lovvedtak 96",
-  "dato": "2026-06-15T00:00:00Z",
-  "viktig": false,
-  "funnet": "2026-11-21T23:14:53Z",
-  "temaer": [
-   "Skatt"
-  ],
-  "dokument": "Lovvedtak 96 (2025-2026)",
-  "spor": "lopende"
- },
- {
-  "id": "d6e14d7593bb44dc",
-  "tittel": "Lovvedtak om endringar i lov om kompensasjonsordning for kjemikalieskadde oljepionerar",
-  "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2025-2026/vedtak-202526-095/",
-  "ingress": "Vedtak til lov om endringar i lov om kompensasjonsordning for kjemikalieskadde oljepionerar",
-  "kilde": "Stortinget – lovvedtak",
-  "kategori": "Storting",
-  "type": "Lovvedtak 95",
-  "dato": "2026-06-15T00:00:00Z",
-  "viktig": false,
-  "funnet": "2026-11-21T23:14:53Z",
-  "temaer": [],
-  "dokument": "Lovvedtak 95 (2025-2026)",
-  "spor": "lopende"
- },
- {
-  "id": "20df440c65042807",
-  "tittel": "Lovvedtak om endringar i innkrevingsloven",
-  "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2025-2026/vedtak-202526-094/",
-  "ingress": "Vedtak til lov om endringar i innkrevingsloven",
-  "kilde": "Stortinget – lovvedtak",
-  "kategori": "Storting",
-  "type": "Lovvedtak 94",
-  "dato": "2026-06-15T00:00:00Z",
-  "viktig": false,
-  "funnet": "2026-11-21T23:14:53Z",
-  "temaer": [],
-  "dokument": "Lovvedtak 94 (2025-2026)",
-  "spor": "lopende"
- },
- {
-  "id": "58a6724285869e9c",
-  "tittel": "Lovvedtak om endringar i vareførselsloven",
-  "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2025-2026/vedtak-202526-093/",
-  "ingress": "Vedtak til lov om endringar i vareførselsloven",
-  "kilde": "Stortinget – lovvedtak",
-  "kategori": "Storting",
-  "type": "Lovvedtak 93",
-  "dato": "2026-06-15T00:00:00Z",
-  "viktig": false,
-  "funnet": "2026-11-21T23:14:53Z",
-  "temaer": [],
-  "dokument": "Lovvedtak 93 (2025-2026)",
-  "spor": "lopende"
- },
- {
-  "id": "85168bb3a829073b",
-  "tittel": "Lovvedtak om endringar i folketrygdloven",
-  "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2025-2026/vedtak-202526-091/",
-  "ingress": "Vedtak til lov om endringar i folketrygdloven",
-  "kilde": "Stortinget – lovvedtak",
-  "kategori": "Storting",
-  "type": "Lovvedtak 91",
-  "dato": "2026-06-15T00:00:00Z",
-  "viktig": false,
-  "funnet": "2026-11-21T23:14:53Z",
-  "temaer": [
-   "Arbeid og trygd"
-  ],
-  "dokument": "Lovvedtak 91 (2025-2026)",
   "spor": "lopende"
  }
 ]

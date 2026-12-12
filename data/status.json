@@ -147,7 +147,7 @@
  {
   "navn": "NBER working papers",
   "ok": false,
-  "feil": "klarte ikke å lese strømmen (<unknown>:53:2: mismatched tag)"
+  "feil": "HTTPSConnectionPool(host='www.nber.org', port=443): Read timed out. (read timeout=40)"
  },
  {
   "navn": "EU Tax Observatory",

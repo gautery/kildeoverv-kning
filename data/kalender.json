@@ -268,5 +268,37 @@
   "tittel": "Renter i banker og kredittforetak, Tall for november 2026",
   "lenke": "https://www.ssb.no/bank-og-finansmarked/finansinstitusjoner-og-andre-finansielle-foretak/statistikk/renter-i-banker-og-kredittforetak",
   "temaer": []
+ },
+ {
+  "dato": "2027-01-11",
+  "tittel": "Konsumprisindeksen, Tall for desember 2026",
+  "lenke": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+  "temaer": []
+ },
+ {
+  "dato": "2027-01-11",
+  "tittel": "Prisindeks for førstegangsomsetning innenlands, Tall for desember 2026",
+  "lenke": "https://www.ssb.no/priser-og-prisindekser/produsent-og-engrosprisindekser/statistikk/prisindeks-for-forstegangsomsetning-innenlands",
+  "temaer": []
+ },
+ {
+  "dato": "2027-01-11",
+  "tittel": "Produsentprisindeksen, Tall for desember 2026",
+  "lenke": "https://www.ssb.no/priser-og-prisindekser/produsent-og-engrosprisindekser/statistikk/produsentprisindeksen",
+  "temaer": []
+ },
+ {
+  "dato": "2027-01-11",
+  "tittel": "Internasjonale reservar og valutalikviditet, Tall for desember 2026",
+  "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
+  "temaer": []
+ },
+ {
+  "dato": "2027-01-11",
+  "tittel": "Prisindeks for brukte boliger, Tall for 4. kvartal 2026",
+  "lenke": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger",
+  "temaer": [
+   "Bolig"
+  ]
  }
 ]

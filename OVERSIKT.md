@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 11.12.2026 kl. 15:59. Viser de siste 14 dagene (399 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 12.12.2026 kl. 08:45. Viser de siste 14 dagene (401 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -23,12 +23,15 @@ _Sist oppdatert 11.12.2026 kl. 15:59. Viser de siste 14 dagene (399 saker). ★ 
 - **22.12** – [Antall arbeidsforhold og lønn, Tall for november 2026](https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/antall-arbeidsforhold-og-lonn) · _Arbeid og trygd_
 - **22.12** – [Skatt for personer, Tall for 2025](https://www.ssb.no/inntekt-og-forbruk/skatt-for-personer/statistikk/skatt-for-personer) · _Skatt_
 - **06.01** – [Digitalisering og IKT i offentlig sektor, Tall for 2026](https://www.ssb.no/teknologi-og-innovasjon/informasjons-og-kommunikasjonsteknologi-ikt/statistikk/digitalisering-og-ikt-i-offentlig-sektor) · _Offentlige finanser_
+- **11.01** – [Prisindeks for brukte boliger, Tall for 4. kvartal 2026](https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger) · _Bolig_
 
 ## Alt nytt, dag for dag
 
 
 ### Fredag 11. desember
 
+- [Varslar forbod mot Evinys oppkjøp av Mer](https://konkurransetilsynet.no/varslar-forbod-mot-evinys-oppkjop-av-mer/) — Konkurransetilsynet · _Markedsmakt og konkurranse_
+- [Norges Bank selger valuta og kjøper kroner for å finansiere rente- og utbyttebetalinger](https://www.norges-bank.no/aktuelt/nyheter/Pressemeldinger/2026/2026-12-11-overforinger-til-staten/) — Norges Bank – pressemeldinger · _Skatt_
 - [Statsminister Støre møtte fredsprisvinner Navi Pillay](https://www.regjeringen.no/no/aktuelt/statsminister-store-motte-fredsprisvinner-navi-pillay/id3196963/) — Regjeringen
 - [Håndbok for politisk ledelse](https://www.regjeringen.no/no/dokumenter/handbok-for-politisk-ledelse2/id2478689/) — Regjeringen · Dokument
 - [Et godt budsjett for folk flest](https://news.google.com/rss/articles/CBMic0FVX3lxTE9OcnFnTDVuOTFsX19Xd2hmMHlDWkRLVlRXMTRuQkI2UmRmWm1SMEl4R0NNbXIxazVlSjNmeXI0RzBHX3NhanpHcUhCc3U3OUFTbENNYXBqektGa2FiME1BLTk4N3pxUU0zNlhHdkxOeXlfeUE?oc=5) — FrP · _Offentlige finanser_
@@ -62,6 +65,7 @@ _Sist oppdatert 11.12.2026 kl. 15:59. Viser de siste 14 dagene (399 saker). ★ 
 - [Lovvedtak om lønnsnemndbehandling av arbeidstvisten mellom Fagforbundet/LO og NHO Geneo / NHO i forbindelse med tariffrevisjonen 2026 av Overenskomst 453 – Blindeforbundet, barnevern, asylmottak, kino, m.fl.](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-019/) — Stortinget – lovvedtak · Lovvedtak 19 · _Arbeid og trygd_
 - [Lovvedtak om endringer i lov om god handelsskikk i dagligvarekjeden mv. (presiseringer i god handelsskikk-standarden mv.)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-018/) — Stortinget – lovvedtak · Lovvedtak 18 · _Markedsmakt og konkurranse_
 - [Lovvedtak om endringar i lov om medisinsk utstyr (gjennomføring av forordning (EU) 2024/568 om gebyrer og avgifter som skal betales til Det europeiske legemiddelbyrå (EMA))](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-017/) — Stortinget – lovvedtak · Lovvedtak 17 · _Skatt, EU og EØS_
+- [Innst. 7 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-007s/) — Stortinget – innstillinger · _Offentlige finanser_
 
 ### Torsdag 10. desember
 
@@ -458,12 +462,8 @@ _Sist oppdatert 11.12.2026 kl. 15:59. Viser de siste 14 dagene (399 saker). ★ 
 
 - [Søviknes på topp – her er fylkestingslista til Vestland FrP](https://news.google.com/rss/articles/CBMikgFBVV95cUxOSWJkNndzc0t2SDhhYUQ5NkxmZzctTW50bkRuOUI1SzFPNGEwTmFfRWZnQWpVRkp0N0g0NDJiZV9lSDVudzdtRDZQdzQtWXMtcWxuR3RTR0lxbHdOT2Z2YkRHM0RadDgyOUdDMXljSnUwZ2hab3NxNXZoTmxZV0RwVXhsQWt4MFMyLWNxNlE5WDg0Zw?oc=5) — FrP
 
-### Fredag 27. november
-
-- [Næringsministeren varsler eierskapskontroll i gruveselskap](https://www.regjeringen.no/no/aktuelt/ny-side9/id3195225/) — Regjeringen
-
 ## Status for kildene
 
 Disse kildene feilet ved siste kjøring:
 - ⚠️ **Venstre**: klarte ikke å lese strømmen (<unknown>:8:490: not well-formed (invalid token))
-- ⚠️ **NBER working papers**: klarte ikke å lese strømmen (<unknown>:53:2: mismatched tag)
+- ⚠️ **NBER working papers**: HTTPSConnectionPool(host='www.nber.org', port=443): Read timed out. (read timeout=40)
