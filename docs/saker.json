@@ -1,7 +1,21 @@
 {
- "oppdatert": "2026-12-13T00:02:27Z",
+ "oppdatert": "2026-12-13T13:22:17Z",
  "utvalgt": [],
  "saker": [
+  {
+   "id": "0dd80ca327498042",
+   "tittel": "Norge gir 25 millioner kroner til sultrammede i Sudan",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/norge-gir-25-millioner-kroner-til-sultrammede-i-sudan/id3196996/",
+   "ingress": "Over halvparten av befolkningen i Sudan er rammet av sult og matmangel, og 13 millioner mennesker er på flukt.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-13T07:05:12Z",
+   "viktig": false,
+   "funnet": "2026-12-13T13:22:17Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
   {
    "id": "d841629388cab85e",
    "tittel": "Varslar forbod mot Evinys oppkjøp av Mer",
@@ -15241,34 +15255,6 @@
    "temaer": [],
    "dokument": "Dokument 8:305 S (2025-2026)",
    "spor": "lopende"
-  },
-  {
-   "id": "ebd0329ba55014f7",
-   "tittel": "Etter 10 års skule: Urovekkjande mange elevar har ikkje lært å lese, skrive og rekne skikkeleg",
-   "lenke": "https://kommunikasjon.ntb.no/pressemelding/18954119/etter-10-ars-skule-urovekkjande-mange-elevar-har-ikkje-laert-a-lese-skrive-og-rekne-skikkeleg?lang=no",
-   "ingress": "Trass i ei langvarig satsing og høg prioritet frå Stortinget, har svært mange elevar svake grunnleggjande ferdigheiter etter grunnskulen.",
-   "kilde": "Riksrevisjonen",
-   "kategori": "Kontroll",
-   "type": "Riksrevisjonen",
-   "dato": "2026-06-16T11:00:00Z",
-   "viktig": true,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [],
-   "spor": "rapporter"
-  },
-  {
-   "id": "b8876a965b3fda1c",
-   "tittel": "Bærum | Fremskrittspartiet",
-   "lenke": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SOVRCMjZmNkVSbHBic0lQdjhMLTVHUGxiZVdtRkdBUlVHMDA5ZTVvdnM3QUtFV2ZSLXFULS1VTDQwaUFTZ01XTnNQN0FpMG41UWdZQ09uVWs?oc=5",
-   "ingress": "",
-   "kilde": "FrP",
-   "kategori": "Parti",
-   "type": "",
-   "dato": "2026-06-16T07:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-23T22:37:55Z",
-   "temaer": [],
-   "spor": "lopende"
   }
  ],
  "kalender": [
@@ -15742,7 +15728,7 @@
   {
    "navn": "NBER working papers",
    "ok": false,
-   "feil": "HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x7dcaa9af22a0>, 'Co"
+   "feil": "HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x71c6c8892420>, 'Co"
   },
   {
    "navn": "EU Tax Observatory",

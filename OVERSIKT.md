@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 13.12.2026 kl. 01:06. Viser de siste 14 dagene (400 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 13.12.2026 kl. 14:25. Viser de siste 14 dagene (401 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -27,6 +27,10 @@ _Sist oppdatert 13.12.2026 kl. 01:06. Viser de siste 14 dagene (400 saker). ★ 
 
 ## Alt nytt, dag for dag
 
+
+### Søndag 13. desember
+
+- [Norge gir 25 millioner kroner til sultrammede i Sudan](https://www.regjeringen.no/no/aktuelt/norge-gir-25-millioner-kroner-til-sultrammede-i-sudan/id3196996/) — Regjeringen
 
 ### Fredag 11. desember
 
@@ -462,4 +466,4 @@ _Sist oppdatert 13.12.2026 kl. 01:06. Viser de siste 14 dagene (400 saker). ★ 
 
 Disse kildene feilet ved siste kjøring:
 - ⚠️ **Venstre**: klarte ikke å lese strømmen (<unknown>:8:490: not well-formed (invalid token))
-- ⚠️ **NBER working papers**: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x7dcaa9af22a0>, 'Co
+- ⚠️ **NBER working papers**: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x71c6c8892420>, 'Co
