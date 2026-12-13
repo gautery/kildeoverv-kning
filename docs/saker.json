@@ -1,5 +1,5 @@
 {
- "oppdatert": "2026-12-12T07:41:41Z",
+ "oppdatert": "2026-12-13T00:02:27Z",
  "utvalgt": [],
  "saker": [
   {
@@ -15269,34 +15269,6 @@
    "funnet": "2026-11-23T22:37:55Z",
    "temaer": [],
    "spor": "lopende"
-  },
-  {
-   "id": "fe513019b45ee154",
-   "tittel": "Pressekonferanse tysdag om elevar sine grunnleggjande ferdigheiter",
-   "lenke": "https://kommunikasjon.ntb.no/pressemelding/18951857/pressekonferanse-tysdag-om-elevar-sine-grunnleggjande-ferdigheiter?lang=no",
-   "ingress": "Riksrevisjonen har undersøkt Kunnskapsdepartementet sitt arbeid for å styrkje lese-, skrive- og rekneferdigheitene hos elevane i grunnskulen. Velkommen til pressekonferanse tysdag kl. 13.",
-   "kilde": "Riksrevisjonen",
-   "kategori": "Kontroll",
-   "type": "Riksrevisjonen",
-   "dato": "2026-06-15T10:16:38Z",
-   "viktig": true,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [],
-   "spor": "rapporter"
-  },
-  {
-   "id": "33e88424ef603cfd",
-   "tittel": "Ny politikk vedtatt: Venstre vil slippe talentene fri",
-   "lenke": "https://www.venstre.no/artikkel/2026/06/15/ny-politikk-vedtatt-venstre-vil-slippe-talentene-fri/",
-   "ingress": "Venstres landsstyre vedtok i helgen ny politikk for skole, økonomi og næringsliv. Budskapet er enkelt: Norge sløser med talentene sine. Det skal vi gjøre noe […] The post Ny politikk vedtatt: Venstre vil slippe talentene fri appeared first on Venstre .",
-   "kilde": "Venstre",
-   "kategori": "Parti",
-   "type": "",
-   "dato": "2026-06-15T09:56:05Z",
-   "viktig": false,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [],
-   "spor": "lopende"
   }
  ],
  "kalender": [
@@ -15334,14 +15306,14 @@
   },
   {
    "dato": "2026-12-15",
-   "tittel": "Utenrikshandel med varer, Tall for november 2026",
-   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer",
+   "tittel": "Byggekostnadsindeks for røyrleggjararbeid i kontor- og forretningsbygg, Tall for november 2026",
+   "lenke": "https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-royrleggjararbeid-i-kontor-og-forretningsbygg",
    "temaer": []
   },
   {
    "dato": "2026-12-15",
-   "tittel": "Byggekostnadsindeks for røyrleggjararbeid i kontor- og forretningsbygg, Tall for november 2026",
-   "lenke": "https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-royrleggjararbeid-i-kontor-og-forretningsbygg",
+   "tittel": "Utenrikshandel med varer, Tall for november 2026",
+   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer",
    "temaer": []
   },
   {
@@ -15420,14 +15392,14 @@
   },
   {
    "dato": "2026-12-21",
-   "tittel": "Trafikkulykker med personskade, Tall for november 2026",
-   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
+   "tittel": "Internasjonale reservar og valutalikviditet, Tall for november 2026",
+   "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
    "temaer": []
   },
   {
    "dato": "2026-12-21",
-   "tittel": "Internasjonale reservar og valutalikviditet, Tall for november 2026",
-   "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
+   "tittel": "Trafikkulykker med personskade, Tall for november 2026",
+   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
    "temaer": []
   },
   {
@@ -15548,6 +15520,12 @@
   },
   {
    "dato": "2027-01-08",
+   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
+   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-08",
    "tittel": "Omsetningsindeks for tjenester, Tall for november 2026",
    "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/omsetningsindeks-for-tjenester",
    "temaer": []
@@ -15556,12 +15534,6 @@
    "dato": "2027-01-08",
    "tittel": "Produksjonsindeks for tjenester, Tall for november 2026",
    "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/produksjonsindeks-for-tjenester",
-   "temaer": []
-  },
-  {
-   "dato": "2027-01-08",
-   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
-   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
    "temaer": []
   },
   {
@@ -15601,6 +15573,24 @@
    "temaer": [
     "Bolig"
    ]
+  },
+  {
+   "dato": "2027-01-12",
+   "tittel": "Byggeareal, Tall for desember 2026",
+   "lenke": "https://www.ssb.no/bygg-bolig-og-eiendom/bygg-og-anlegg/statistikk/byggeareal",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-12",
+   "tittel": "Byggekostnadsindeks for bustader, Tall for desember 2026",
+   "lenke": "https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-bustader",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-12",
+   "tittel": "Bedrifter, Tall for 2027",
+   "lenke": "https://www.ssb.no/virksomheter-foretak-og-regnskap/virksomheter-og-foretak/statistikk/virksomheter",
+   "temaer": []
   }
  ],
  "status": [
@@ -15752,7 +15742,7 @@
   {
    "navn": "NBER working papers",
    "ok": false,
-   "feil": "HTTPSConnectionPool(host='www.nber.org', port=443): Read timed out. (read timeout=40)"
+   "feil": "HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x7dcaa9af22a0>, 'Co"
   },
   {
    "navn": "EU Tax Observatory",

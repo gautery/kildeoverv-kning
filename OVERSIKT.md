@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 12.12.2026 kl. 08:45. Viser de siste 14 dagene (401 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 13.12.2026 kl. 01:06. Viser de siste 14 dagene (400 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -458,12 +458,8 @@ _Sist oppdatert 12.12.2026 kl. 08:45. Viser de siste 14 dagene (401 saker). ★ 
 - [Innst. 77 L (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-077l/) — Stortinget – innstillinger · _EU og EØS_
 - [Innst. 2 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-002s/) — Stortinget – innstillinger · _Offentlige finanser_
 
-### Lørdag 28. november
-
-- [Søviknes på topp – her er fylkestingslista til Vestland FrP](https://news.google.com/rss/articles/CBMikgFBVV95cUxOSWJkNndzc0t2SDhhYUQ5NkxmZzctTW50bkRuOUI1SzFPNGEwTmFfRWZnQWpVRkp0N0g0NDJiZV9lSDVudzdtRDZQdzQtWXMtcWxuR3RTR0lxbHdOT2Z2YkRHM0RadDgyOUdDMXljSnUwZ2hab3NxNXZoTmxZV0RwVXhsQWt4MFMyLWNxNlE5WDg0Zw?oc=5) — FrP
-
 ## Status for kildene
 
 Disse kildene feilet ved siste kjøring:
 - ⚠️ **Venstre**: klarte ikke å lese strømmen (<unknown>:8:490: not well-formed (invalid token))
-- ⚠️ **NBER working papers**: HTTPSConnectionPool(host='www.nber.org', port=443): Read timed out. (read timeout=40)
+- ⚠️ **NBER working papers**: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x7dcaa9af22a0>, 'Co
