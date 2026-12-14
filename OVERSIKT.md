@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 13.12.2026 kl. 14:25. Viser de siste 14 dagene (401 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 14.12.2026 kl. 06:04. Viser de siste 14 dagene (398 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -458,12 +458,9 @@ _Sist oppdatert 13.12.2026 kl. 14:25. Viser de siste 14 dagene (401 saker). ★ 
 - [Norge bidrar til å sikre kulturarv og holde kulturlivet i Ukraina i gang](https://www.regjeringen.no/no/aktuelt/norge-bidrar-til-a-sikre-kulturarv-og-holde-kulturlivet-i-ukraina-i-gang/id3195245/) — Regjeringen
 - [Norske små og mellomstore bedrifter vil kunne få opp mot 50 millioner til ny forsvarsteknologi](https://www.regjeringen.no/no/aktuelt/norske-sma-og-mellomstore-bedrifter-vil-kunne-fa-opp-mot-50-millioner-til-ny-forsvarsteknologi/id3195117/) — Regjeringen · _EU og EØS_
 - [Vil kutte elavgift for næringslivet](https://news.google.com/rss/articles/CBMicEFVX3lxTE84Mmk1elI5VzRsY0RRZUc2OENBVW9oY0E3SWl0YUZheFIwMUhWVDNFdFZnY2xoODNlUUFhaXJnRktaQ25uT0pxYlFacGFWVWgxbnVuSHgtNW14UUNadE9qMUk2U0lVRmNyN1IyVVVrNjU?oc=5) — FrP · _Skatt_
-- [Innst. 78 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-078s/) — Stortinget – innstillinger · _EU og EØS_
-- [Innst. 77 L (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-077l/) — Stortinget – innstillinger · _EU og EØS_
-- [Innst. 2 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-002s/) — Stortinget – innstillinger · _Offentlige finanser_
 
 ## Status for kildene
 
 Disse kildene feilet ved siste kjøring:
 - ⚠️ **Venstre**: klarte ikke å lese strømmen (<unknown>:8:490: not well-formed (invalid token))
-- ⚠️ **NBER working papers**: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x71c6c8892420>, 'Co
+- ⚠️ **NBER working papers**: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x77dbd16945c0>, 'Co
