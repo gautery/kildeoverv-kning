@@ -1,7 +1,486 @@
 {
- "oppdatert": "2026-12-14T05:02:06Z",
+ "oppdatert": "2026-12-14T22:30:15Z",
  "utvalgt": [],
  "saker": [
+  {
+   "id": "3668e1b8cb2cd9e0",
+   "tittel": "Representantforslag om trygge barneboliger",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200568",
+   "ingress": "",
+   "kilde": "Stortinget – høringer i komiteene",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-14T22:30:15Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [
+    "Bolig"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "ca076415d3f0ace3",
+   "tittel": "Foreslår å begrense sekundærflytting",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/regjeringen-sender-na-pa-horing-forslag-om-a-begrense-sekundarflytting-for-personer-med-flyktningbakgrunn-i-inntil-ti-ar/id3197167/",
+   "ingress": "Regjeringen sender nå på høring forslag om å begrense sekundærflytting for personer med flyktningbakgrunn i inntil ti år.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-14T18:30:21Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "5ec29136d9b1ef56",
+   "tittel": "Forslag til endringer i integreringsloven mv. (regulere sekundærflytting blant flyktninger)",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/ny-side2/id3196485/",
+   "ingress": "",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Dokument",
+   "dato": "2026-12-14T18:00:23Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "a9745ff6ca1a0a03",
+   "tittel": "Tettare handelssamarbeid med Sør-Amerika",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/tettare-handelssamarbeid-med-sor-amerika/id3197201/",
+   "ingress": "Frihandelsavtalen med Mercosur gir norske bedrifter betre tilgang til marknadene i Sør-Amerika. På Mercosur-toppmøtet i Uruguay 4. desember trekte statssekretær Astrid Bergmål fram nye moglegheiter for norsk eksport og næringslivssamarbeid.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-14T17:16:31Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "dd797536ff7f296e",
+   "tittel": "Costa Blanca Eiendom S.L. - markedsføring av salg av eiendom i Spania til norske kjøpere",
+   "lenke": "https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/costa-blanca-eiendom-s.l.---markedsforing-av-salg-av-eiendom-i-spania-til-norske-kjopere",
+   "ingress": "Finanstilsynet gjør oppmerksom på at det spanskregistrerte foretaket Costa Blanca Eiendom S.L. ved merkenavnet Costa Blanca Eiendom ikke har tillatelse til å drive virksomhet etter norsk lov om eiendomsmegling.",
+   "kilde": "Finanstilsynet",
+   "kategori": "Tilsyn",
+   "type": "",
+   "dato": "2026-12-14T13:53:24Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "810d4a57a2ccde9b",
+   "tittel": "Forslag til forbud mot bruk av fossile brensler til indirekte fyring sendes på høring",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/forslag-til-forbud-mot-bruk-av-fossile-brensler-til-indirekte-fyring-sendes-pa-horing/id3197103/",
+   "ingress": "Klima- og miljødepartementet sender på høring et forslag om å forby bruk av fossile brensler som olje og gass til indirekte fyring i industri som er omfattet av EUs klimakvotesystem.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-14T13:13:05Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "739d9f8d88891452",
+   "tittel": "Regjeringa ber EU verne om kvotesystemet",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/regjeringa-ber-eu-verne-om-kvotesystemet/id3197100/",
+   "ingress": "I eit brev kjem regjeringa med sitt syn på korleis EU klimakvotesystem bør sjå ut i åra framover.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-14T12:09:16Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [
+    "EU og EØS"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "a6e644dd3cf97ca2",
+   "tittel": "Endringer i regelverket for innleie av arbeidskraft – virkninger for virksomheter, ansatte og arbeidsmarkedet",
+   "lenke": "https://www.fafo.no/publikasjoner/fafo-rapporter/endringer-i-regelverket-for-innleie-av-arbeids-kraft-virkninger-for-virksomheter-ansatte-og-arbeidsmarkedet",
+   "ingress": "Våren 2023 trådte nye regler for bruk av innleie fra bemanningsforetak i kraft, med blant annet et forbud mot innleie i byggebransjen i Oslo-området. I denne rapporten analyseres virkninger av endringene, både for arbeidstakere, virksomheter og arbeidsmarkedet.",
+   "kilde": "Fafo",
+   "kategori": "Forskning",
+   "type": "",
+   "dato": "2026-12-14T11:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [],
+   "spor": "rapporter"
+  },
+  {
+   "id": "05bdff51f679ed7b",
+   "tittel": "Informasjons- og påseplikten og solidaransvaret i allmenngjøringsordningen",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/informasjons-og-paseplikten-og-solidaransvaret-i-allmenngjoringsordningen/id3197027/",
+   "ingress": "Samfunnsøkonomisk analyse har på oppdrag fra Arbeids- og inkluderingsdepartementet kartlagt hvordan informasjons- og påseplikten og solidaransvaret i allmenngjøringsordningen fungerer. Dette er regler som skal bidra til at allmenngjøringsordningen fungerer effektivt, slik at arbeidstakere i …",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Dokument",
+   "dato": "2026-12-14T10:56:42Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "99c5818fb27d79e6",
+   "tittel": "Forventer at matbudbransjen også betaler bompenger",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/forventer-at-matbudbransjen-ogsa-betaler-bompenger/id3197047/",
+   "ingress": "– Alle som kjører på veiene våre, skal betale for seg. Når noen systematisk driver med juks, svekker det legitimiteten til hele bompengeordningen. Dette er også et spørsmål om et anstendig arbeidsliv, kampen mot sosial dumping, og en rettferdig konkurranse for de mange bedriftene og sjåførene som …",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-14T10:15:43Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [
+    "Markedsmakt og konkurranse",
+    "Arbeid og trygd"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "6b30e4537c1e9dfe",
+   "tittel": "AMLA lanserer oversikt over utviklinga av EUs felles kvitvaskingsregelverk",
+   "lenke": "https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/amla-lanserer-oversikt-over-utviklinga-av-eus-felles-kvitvaskingsregelverk/",
+   "ingress": "Den europeiske myndigheita for kamp mot kvitvasking og terrorfinansiering (AMLA) har lansert Single Rulebook Tracker, ei digital oversikt over utviklinga av EUs felles regelverk for kamp mot kvitvasking og terrorfinansiering.",
+   "kilde": "Finanstilsynet",
+   "kategori": "Tilsyn",
+   "type": "",
+   "dato": "2026-12-14T10:02:50Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [
+    "EU og EØS"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "3fa78d21c98a5eef",
+   "tittel": "Presseinvitasjon: Korleis skal vi motvirke hets og hat i Noreg?",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/korleis-skal-vi-motvirke-hets-og-hat-i-noreg/id3197045/",
+   "ingress": "Arbeidarparti-regjeringa skal lage ein ny strategi mot hatytringar og ber no om innspel. Tysdag 15. desember inviterer kultur- og likestillingsministeren til innspelsmøte med mellom anna forskarar, organisasjonar og personar som har opplevd hets.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-14T09:49:50Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "dc254ea32ada9903",
+   "tittel": "Presseinvitasjon: Regjeringen legger frem ny demensplan",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/regjeringen-legger-frem-ny-demensplan/id3197044/",
+   "ingress": "Torsdag 17. desember legger regjeringen frem ny demensplan hos Nasjonalforeningen for folkehelse. Pressen er velkommen til å delta.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-14T09:40:37Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "a52e2f82d45f81a6",
+   "tittel": "Enighet mellom Norge og EU om adgang for å fiske norsk vårgytende sild og kolmule i 2027",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/enighet-mellom-norge-og-eu-om-adgang-for-a-fiske-norsk-vargytende-sild-og-kolmule-i-2027/id3197036/",
+   "ingress": "Norge og EU har kommet til enighet om en avtale om adgang i hverandres farvann for fiske etter norsk vårgytende sild (nvg-sild) og kolmule i 2027.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-14T09:00:23Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [
+    "EU og EØS"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "d4aa5f84117d26a3",
+   "tittel": "Energiministeren i Stortinget",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/energiministeren-i-stortinget3/id3197183/",
+   "ingress": "",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-14T09:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [
+    "Energi og strøm"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "e1dc089d01a272bf",
+   "tittel": "Høyring med forslag om endringar i spesielle opptakskrav i opptaksforskrifta",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/horing-hfi/id3196181/",
+   "ingress": "I samband med innføring av dei to nye faga statistikk og matematikk for økonomi i vidaregåande opplæring, sender departementet ut ei høyring med forslag om endring i to ulike spesielle opptakskrav. Departementet foreslår at dei to nye faga blir ein del av opptakskrava til veterinærmedisin og til …",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Høring",
+   "dato": "2026-12-14T08:46:38Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "99a66f711041b078",
+   "tittel": "Endringar i ankeordningen til Trygderetten frå 1. januar 2027",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/endringer-i-ankeordningen-til-trygderetten-fra-1.-januar-2027/id3197023/",
+   "ingress": "Frå 1. januar 2027 endrar vi måten ein ankar trygde- og pensjonssaker til Trygderetten. Frå nyttår skal du sende anken direkte til Trygderetten. Du skal altså ikkje lenger sende anken til ankemotparten slik som før. Dermed får Trygderetten større ansvar for å førebu ankesakene. Som hovudregel skal …",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-14T08:39:56Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [
+    "Arbeid og trygd"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "1a9d3eb811a9cb72",
+   "tittel": "Følgeevaluering av nye innleieregler",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/folgeevaluering-av-nye-innleieregler/id3197024/",
+   "ingress": "Fafo har på oppdrag fra Arbeids- og inkluderingsdepartementet gjennomført en følgeevaluering av konsekvensene av de nye reglene om innleie fra bemanningsbyråer som ble innført i 2023.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Dokument",
+   "dato": "2026-12-14T07:40:19Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "b17bd2324dc89f7c",
+   "tittel": "Norge gir 1,8 milliarder kroner til FNs nødhjelpsfond",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/norge-gir-18-milliarder-kroner-til-fns-nodhjelpsfond/id3197021/",
+   "ingress": "Norge viderefører støtten til FNs nødhjelpsfond (CERF) med 450 millioner kroner årlig de neste fire årene. Den nye avtalen på totalt 1,8 milliarder kroner skal bidra til at FN raskt kan gi livreddende hjelp til mennesker rammet av krig, konflikt og naturkatastrofer.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-14T07:30:16Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "642a055d779139b3",
+   "tittel": "Slik kan du planlegge for ei trygg jul",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/slik-kan-du-planlegge-for-ei-trygg-jul/id3197015/",
+   "ingress": "Justis- og beredskapsminister Astri Aas-Hansen (Ap) oppfordrer alle til å ta noen enkle grep for ei trygg og fredfull jul.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-14T07:27:41Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "207986c9848805ce",
+   "tittel": "Lokalmat, ei julegåve som passar for alle",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/lokalmat-ei-julegave-som-passar-alle/id3197012/",
+   "ingress": "Norsk lokalmat og -drikke blir berre meir og meir populært. Kanskje ventar ein lokal matskatt på deg under treet til jul.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-14T07:13:13Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [
+    "Skatt"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "d7012eb5ed02894c",
+   "tittel": "Ny rapport om kompetansebehovet innen realfag og teknologi: Størst mangel på fagarbeidere",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/ny-rapport-om-kompetansebehovet-innen-realfag-og-teknologi-storst-mangel-pa-fagarbeidere/id3196984/",
+   "ingress": "Til tross for at flere enn noen gang tar fagarbeiderutdanning innenfor realfag og teknologi, er det stor mangel på folk med denne kompetansen. Aller størst er behovet for tekniske fagarbeidere innen bygg- og anleggsfag, og elektrofag.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-14T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "3966a632352a84dc",
+   "tittel": "Private aktører i hjemmetjenesten - tjenestetilbud og personellsammensetning",
+   "lenke": "https://www.ssb.no/helse/helsetjenester/artikler/private-aktorer-i-hjemmetjenesten-tjenestetilbud-og-personellsammensetning",
+   "ingress": "Private aktører får en stadig større rolle i hjemmetjenesten, særlig innen spesialtilbud med få brukere som brukerstyrt personlig assistanse (BPA) og enetiltak. Kommunenes utgifter til kjøp av hjemmetjenester fra private har økt fra 3,9 milliarder kroner i 2015 til 13,3 milliarder kroner i 2025.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-14T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [],
+   "spor": "rapporter"
+  },
+  {
+   "id": "39e9078b2b0ce95c",
+   "tittel": "Økonomiske analyser 5/2026",
+   "lenke": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/okonomiske-analyser/okonomiske-analyser-5-2026",
+   "ingress": "Her presenteres konjunkturutviklingen i norsk og internasjonal økonomi.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-14T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [],
+   "spor": "tall"
+  },
+  {
+   "id": "1ec0d7a8323da7de",
+   "tittel": "Veksten i norsk økonomi vil ta seg opp",
+   "lenke": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/konjunkturer/statistikk/konjunkturtendensene/artikler/veksten-i-norsk-okonomi-vil-ta-seg-opp",
+   "ingress": "Veksten stoppet nesten opp fra slutten av 2025 til september i år. Fra neste år ventes økt forbruk i husholdningene å løfte aktiviteten i norsk økonomi.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-14T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [],
+   "spor": "tall"
+  },
+  {
+   "id": "48fb62b3d99e9ae3",
+   "tittel": "Stabilt driftsresultat for offentlig eide foretak",
+   "lenke": "https://www.ssb.no/offentlig-sektor/statlige-finanser/statistikk/offentlige-foretak-regnskap/artikler/stabilt-driftsresultat-for-offentlig-eide-foretak",
+   "ingress": "Driftsresultatet for offentlig eide ikke-finansielle foretak ble marginalt redusert med en halv prosent fra 2024 til 2025",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-14T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [],
+   "spor": "tall"
+  },
+  {
+   "id": "4174e1a0a4aa78d5",
+   "tittel": "Konjunkturtendensene",
+   "lenke": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/konjunkturer/statistikk/konjunkturtendensene",
+   "ingress": "Konjunkturtendensene beskriver den økonomiske situasjonen i Norge og utlandet, og gir prognoser for økonomiske hovedstørrelser for inneværende og tre påfølgende år.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-14T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [],
+   "spor": "tall"
+  },
+  {
+   "id": "00d9140238d80fa3",
+   "tittel": "Offentlige foretak, regnskap",
+   "lenke": "https://www.ssb.no/offentlig-sektor/statlige-finanser/statistikk/offentlige-foretak-regnskap",
+   "ingress": "Omhandler offentlig eide ikke-finansielle foretak",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-14T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [],
+   "spor": "tall"
+  },
+  {
+   "id": "65956e9c6b80dc71",
+   "tittel": "Byggekostnadsindeks for bustader",
+   "lenke": "https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-bustader",
+   "ingress": "Statistikken måler månadleg kostnadsutvikling på innsatsfaktorane til bygging av einebustad av tre og bustadblokk. Har også ein kalkulator.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-14T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [],
+   "spor": "tall"
+  },
+  {
+   "id": "1ba5863ef6762c43",
+   "tittel": "Innleieforbudet fungerer etter hensikten",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/innleieforbudet-fungerer-etter-hensikten/id3196928/",
+   "ingress": "Flere arbeidstakere har fått faste og direkte ansettelser, og virksomheter som før benyttet mye innleie fra bemanningsbyråer, leier nå inn fra andre produksjonsbedrifter og bruker underleverandører. Det viser en ny rapport fra forskningsstiftelsen Fafo.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-14T06:00:34Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "1bd77f9b740d7c29",
+   "tittel": "Norge deltar på G20-toppmøtet i USA",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/norge-deltar-pa-g20-toppmotet-i-usa/id3197007/",
+   "ingress": "For tredje år på rad deltar Norge på G20-toppmøtet. I år leder USA G20, og statsminister Jonas Gahr Støre skal på toppmøtet i Miami i Florida.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-14T05:30:00Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "5452a8d899564f13",
+   "tittel": "Dokument 8:78 S (2026-2027) (Midlertidig)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-078s/",
+   "ingress": "Representantforslag fra stortingsrepresentantene Kristoffer Sivertsen, Tor Mikkel Wara, Rikard Spets og Morten Stordalen om å stanse klimakrav for offshorefartøy",
+   "kilde": "Stortinget – representantforslag",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-14T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "3a87bba929889263",
+   "tittel": "Dokument 8:77 S (2026-2027) (Midlertidig)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-077s/",
+   "ingress": "Representantforslag fra stortingsrepresentantene Bjørn Larsen, Helge André Njåstad, Rune Midtun og Erlend Wiborg om retur og utsendelse av syrere i Norge",
+   "kilde": "Stortinget – representantforslag",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-14T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
   {
    "id": "0dd80ca327498042",
    "tittel": "Norge gir 25 millioner kroner til sultrammede i Sudan",
@@ -13,6 +492,20 @@
    "dato": "2026-12-13T07:05:12Z",
    "viktig": false,
    "funnet": "2026-12-13T13:22:17Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "f90cc80aa45b6da8",
+   "tittel": "Å bli utsatt for voldtekt kan ødelegge liv",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/a-bli-utsatt-for-voldtekt-kan-odelegge-liv/id3197050/",
+   "ingress": "Vi må bli bedre til å forebygge. Kunnskap om samtykke, seksualitet og grenser må styrkes. Utsatte må møtes med respekt og tillit, skriver justisminister Astri Aas-Hansen.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-12T08:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-14T22:30:15Z",
    "temaer": [],
    "spor": "lopende"
   },
@@ -15271,14 +15764,14 @@
   },
   {
    "dato": "2026-12-15",
-   "tittel": "Kollektivtransport , Tall for 3. kvartal 2026",
-   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/kollektivtransport",
+   "tittel": "Jernbanetransport, Tall for 3. kvartal 2026",
+   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/jernbanetransport",
    "temaer": []
   },
   {
    "dato": "2026-12-15",
-   "tittel": "Jernbanetransport, Tall for 3. kvartal 2026",
-   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/jernbanetransport",
+   "tittel": "Kollektivtransport , Tall for 3. kvartal 2026",
+   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/kollektivtransport",
    "temaer": []
   },
   {
@@ -15435,12 +15928,6 @@
   },
   {
    "dato": "2027-01-06",
-   "tittel": "Barnevernsinstitusjoner, Tall for 2025",
-   "lenke": "https://www.ssb.no/sosiale-forhold-og-kriminalitet/barne-og-familievern/statistikk/barnevernsinstitusjoner",
-   "temaer": []
-  },
-  {
-   "dato": "2027-01-06",
    "tittel": "Digitalisering og IKT i offentlig sektor, Tall for 2026",
    "lenke": "https://www.ssb.no/teknologi-og-innovasjon/informasjons-og-kommunikasjonsteknologi-ikt/statistikk/digitalisering-og-ikt-i-offentlig-sektor",
    "temaer": [
@@ -15455,14 +15942,14 @@
   },
   {
    "dato": "2027-01-07",
-   "tittel": "Produksjonsindeks for bygge- og anleggsvirksomhet , Tall for november 2026",
-   "lenke": "https://www.ssb.no/bygg-bolig-og-eiendom/bygg-og-anlegg/statistikk/produksjonsindeks-for-bygge-og-anleggsvirksomhet",
+   "tittel": "Banker og kredittforetak, Tall for november 2026",
+   "lenke": "https://www.ssb.no/bank-og-finansmarked/finansinstitusjoner-og-andre-finansielle-foretak/statistikk/banker-og-kredittforetak",
    "temaer": []
   },
   {
    "dato": "2027-01-07",
-   "tittel": "Banker og kredittforetak, Tall for november 2026",
-   "lenke": "https://www.ssb.no/bank-og-finansmarked/finansinstitusjoner-og-andre-finansielle-foretak/statistikk/banker-og-kredittforetak",
+   "tittel": "Produksjonsindeks for bygge- og anleggsvirksomhet , Tall for november 2026",
+   "lenke": "https://www.ssb.no/bygg-bolig-og-eiendom/bygg-og-anlegg/statistikk/produksjonsindeks-for-bygge-og-anleggsvirksomhet",
    "temaer": []
   },
   {
@@ -15526,6 +16013,12 @@
    "temaer": [
     "Bolig"
    ]
+  },
+  {
+   "dato": "2027-01-12",
+   "tittel": "Byggekostnadsindeks for bustader, Tall for desember 2026",
+   "lenke": "https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-bustader",
+   "temaer": []
   },
   {
    "dato": "2027-01-12",
@@ -15713,7 +16206,7 @@
   {
    "navn": "NBER working papers",
    "ok": false,
-   "feil": "HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x77dbd16945c0>, 'Co"
+   "feil": "HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x70f636ea14c0>, 'Co"
   },
   {
    "navn": "EU Tax Observatory",

@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 14.12.2026 kl. 06:04. Viser de siste 14 dagene (398 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 14.12.2026 kl. 23:33. Viser de siste 14 dagene (403 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -28,9 +28,49 @@ _Sist oppdatert 14.12.2026 kl. 06:04. Viser de siste 14 dagene (398 saker). ★ 
 ## Alt nytt, dag for dag
 
 
+### Mandag 14. desember
+
+- [Representantforslag om trygge barneboliger](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200568) — Stortinget – høringer i komiteene · _Bolig_
+- [Foreslår å begrense sekundærflytting](https://www.regjeringen.no/no/aktuelt/regjeringen-sender-na-pa-horing-forslag-om-a-begrense-sekundarflytting-for-personer-med-flyktningbakgrunn-i-inntil-ti-ar/id3197167/) — Regjeringen
+- [Forslag til endringer i integreringsloven mv. (regulere sekundærflytting blant flyktninger)](https://www.regjeringen.no/no/dokumenter/ny-side2/id3196485/) — Regjeringen · Dokument
+- [Tettare handelssamarbeid med Sør-Amerika](https://www.regjeringen.no/no/aktuelt/tettare-handelssamarbeid-med-sor-amerika/id3197201/) — Regjeringen
+- [Costa Blanca Eiendom S.L. - markedsføring av salg av eiendom i Spania til norske kjøpere](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/costa-blanca-eiendom-s.l.---markedsforing-av-salg-av-eiendom-i-spania-til-norske-kjopere) — Finanstilsynet
+- [Forslag til forbud mot bruk av fossile brensler til indirekte fyring sendes på høring](https://www.regjeringen.no/no/aktuelt/forslag-til-forbud-mot-bruk-av-fossile-brensler-til-indirekte-fyring-sendes-pa-horing/id3197103/) — Regjeringen
+- [Regjeringa ber EU verne om kvotesystemet](https://www.regjeringen.no/no/aktuelt/regjeringa-ber-eu-verne-om-kvotesystemet/id3197100/) — Regjeringen · _EU og EØS_
+- [Endringer i regelverket for innleie av arbeidskraft – virkninger for virksomheter, ansatte og arbeidsmarkedet](https://www.fafo.no/publikasjoner/fafo-rapporter/endringer-i-regelverket-for-innleie-av-arbeids-kraft-virkninger-for-virksomheter-ansatte-og-arbeidsmarkedet) — Fafo
+- [Informasjons- og påseplikten og solidaransvaret i allmenngjøringsordningen](https://www.regjeringen.no/no/dokumenter/informasjons-og-paseplikten-og-solidaransvaret-i-allmenngjoringsordningen/id3197027/) — Regjeringen · Dokument
+- [Forventer at matbudbransjen også betaler bompenger](https://www.regjeringen.no/no/aktuelt/forventer-at-matbudbransjen-ogsa-betaler-bompenger/id3197047/) — Regjeringen · _Markedsmakt og konkurranse, Arbeid og trygd_
+- [AMLA lanserer oversikt over utviklinga av EUs felles kvitvaskingsregelverk](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/amla-lanserer-oversikt-over-utviklinga-av-eus-felles-kvitvaskingsregelverk/) — Finanstilsynet · _EU og EØS_
+- [Presseinvitasjon: Korleis skal vi motvirke hets og hat i Noreg?](https://www.regjeringen.no/no/aktuelt/korleis-skal-vi-motvirke-hets-og-hat-i-noreg/id3197045/) — Regjeringen
+- [Presseinvitasjon: Regjeringen legger frem ny demensplan](https://www.regjeringen.no/no/aktuelt/regjeringen-legger-frem-ny-demensplan/id3197044/) — Regjeringen
+- [Enighet mellom Norge og EU om adgang for å fiske norsk vårgytende sild og kolmule i 2027](https://www.regjeringen.no/no/aktuelt/enighet-mellom-norge-og-eu-om-adgang-for-a-fiske-norsk-vargytende-sild-og-kolmule-i-2027/id3197036/) — Regjeringen · _EU og EØS_
+- [Energiministeren i Stortinget](https://www.regjeringen.no/no/aktuelt/energiministeren-i-stortinget3/id3197183/) — Regjeringen · _Energi og strøm_
+- [Høyring med forslag om endringar i spesielle opptakskrav i opptaksforskrifta](https://www.regjeringen.no/no/dokumenter/horing-hfi/id3196181/) — Regjeringen · Høring
+- [Endringar i ankeordningen til Trygderetten frå 1. januar 2027](https://www.regjeringen.no/no/aktuelt/endringer-i-ankeordningen-til-trygderetten-fra-1.-januar-2027/id3197023/) — Regjeringen · _Arbeid og trygd_
+- [Følgeevaluering av nye innleieregler](https://www.regjeringen.no/no/dokumenter/folgeevaluering-av-nye-innleieregler/id3197024/) — Regjeringen · Dokument
+- [Norge gir 1,8 milliarder kroner til FNs nødhjelpsfond](https://www.regjeringen.no/no/aktuelt/norge-gir-18-milliarder-kroner-til-fns-nodhjelpsfond/id3197021/) — Regjeringen
+- [Slik kan du planlegge for ei trygg jul](https://www.regjeringen.no/no/aktuelt/slik-kan-du-planlegge-for-ei-trygg-jul/id3197015/) — Regjeringen
+- [Lokalmat, ei julegåve som passar for alle](https://www.regjeringen.no/no/aktuelt/lokalmat-ei-julegave-som-passar-alle/id3197012/) — Regjeringen · _Skatt_
+- [Ny rapport om kompetansebehovet innen realfag og teknologi: Størst mangel på fagarbeidere](https://www.regjeringen.no/no/aktuelt/ny-rapport-om-kompetansebehovet-innen-realfag-og-teknologi-storst-mangel-pa-fagarbeidere/id3196984/) — Regjeringen
+- [Private aktører i hjemmetjenesten - tjenestetilbud og personellsammensetning](https://www.ssb.no/helse/helsetjenester/artikler/private-aktorer-i-hjemmetjenesten-tjenestetilbud-og-personellsammensetning) — SSB
+- [Økonomiske analyser 5/2026](https://www.ssb.no/nasjonalregnskap-og-konjunkturer/okonomiske-analyser/okonomiske-analyser-5-2026) — SSB
+- [Veksten i norsk økonomi vil ta seg opp](https://www.ssb.no/nasjonalregnskap-og-konjunkturer/konjunkturer/statistikk/konjunkturtendensene/artikler/veksten-i-norsk-okonomi-vil-ta-seg-opp) — SSB
+- [Stabilt driftsresultat for offentlig eide foretak](https://www.ssb.no/offentlig-sektor/statlige-finanser/statistikk/offentlige-foretak-regnskap/artikler/stabilt-driftsresultat-for-offentlig-eide-foretak) — SSB
+- [Konjunkturtendensene](https://www.ssb.no/nasjonalregnskap-og-konjunkturer/konjunkturer/statistikk/konjunkturtendensene) — SSB
+- [Offentlige foretak, regnskap](https://www.ssb.no/offentlig-sektor/statlige-finanser/statistikk/offentlige-foretak-regnskap) — SSB
+- [Byggekostnadsindeks for bustader](https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-bustader) — SSB
+- [Innleieforbudet fungerer etter hensikten](https://www.regjeringen.no/no/aktuelt/innleieforbudet-fungerer-etter-hensikten/id3196928/) — Regjeringen
+- [Norge deltar på G20-toppmøtet i USA](https://www.regjeringen.no/no/aktuelt/norge-deltar-pa-g20-toppmotet-i-usa/id3197007/) — Regjeringen
+- [Dokument 8:78 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-078s/) — Stortinget – representantforslag
+- [Dokument 8:77 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-077s/) — Stortinget – representantforslag
+
 ### Søndag 13. desember
 
 - [Norge gir 25 millioner kroner til sultrammede i Sudan](https://www.regjeringen.no/no/aktuelt/norge-gir-25-millioner-kroner-til-sultrammede-i-sudan/id3196996/) — Regjeringen
+
+### Lørdag 12. desember
+
+- [Å bli utsatt for voldtekt kan ødelegge liv](https://www.regjeringen.no/no/aktuelt/a-bli-utsatt-for-voldtekt-kan-odelegge-liv/id3197050/) — Regjeringen
 
 ### Fredag 11. desember
 
@@ -427,40 +467,8 @@ _Sist oppdatert 14.12.2026 kl. 06:04. Viser de siste 14 dagene (398 saker). ★ 
 - [Innstilling fra familie- og kulturkomiteen om representantforslag om å gi stortingsrepresentanter og regjeringsmedlemmer vigselsrett](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-095s/) — Stortinget – innstillinger · Innst. 95 S
 - [Innstilling fra finanskomiteen om samtykke til godkjenning av EØS-komiteens beslutninger nr. 303/2025, 304/2025 og 305/2025](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-082s/) — Stortinget – innstillinger · Innst. 82 S · _EU og EØS_
 
-### Mandag 30. november
-
-- [Endringer i rettsgebyrloven (nedjustering av gebyret for behandling av begjæringer om tvangssalg etter tvangsfullbyrdelsesloven)](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200518) — Stortinget – høringer i komiteene
-- [Nye regler fra EU om krisehåndtering av banker gjennomføres i CRR/CRD-forskriften og finansforetaksforskriften](https://www.regjeringen.no/no/aktuelt/nye-regler-fra-eu-om-krisehandtering-av-banker-gjennomfores-i-crrcrd-forskriften-og-finansforetaksforskriften/id3195339/) — Regjeringen · _EU og EØS_
-- [Forskrift om endring i CRR/CRD-forskriften og finansforetaksforskriften](https://www.regjeringen.no/no/dokumenter/forskrift-om-endring-i-crrcrd-forskriften-og-finansforetaksforskriften/id3195338/) — Regjeringen · Dokument
-- [Tildelings- og oppdragsbrev fra Helse- og omsorgsdepartementet](https://www.regjeringen.no/no/dokument/dep/hod/tildelingsbrev_hod/id748567/) — Regjeringen
-- [Senere oppstart av lisensfelling av ulv](https://www.regjeringen.no/no/aktuelt/senere-oppstart-av-lisensfelling-av-ulv/id3195326/) — Regjeringen
-- [Staten anker innleiesaken til Høyesterett](https://www.regjeringen.no/no/aktuelt/staten-anker-innleiesaken-til-hoyesterett/id3195322/) — Regjeringen · _EU og EØS_
-- [Åpner ny rakettfabrikk: – Viktig for Europas tilgang til verdensrommet](https://www.regjeringen.no/no/aktuelt/apner-ny-rakettfabrikk-viktig-for-europas-tilgang-til-verdensrommet/id3195304/) — Regjeringen
-- [Vega kommune får innføre besøksbidrag](https://www.regjeringen.no/no/aktuelt/vega-kommune-far-innfore-besoksbidrag/id3195291/) — Regjeringen
-- [Auka nasjonalt cyberrisikonivå og rapporteringsplikt av IKT-hendingar](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/auka-nasjonalt-cyberrisikoniva-og-rapporteringsplikt-av-ikt-hendingar/) — Finanstilsynet
-- [Landbruks- og matministeren møtte KS](https://www.regjeringen.no/no/aktuelt/landbruks-og-matministeren-motte-ks/id3195110/) — Regjeringen
-- [Kartlegginger av tilstand og evalueringer av tiltak mot sosial dumping og arbeidslivskriminalitet 2017–2025](https://www.regjeringen.no/no/dokumenter/kartlegginger-av-tilstand-og-evalueringer-av-tiltak-mot-sosial-dumping-og-arbeidslivskriminalitet-20172025/id3194583/) — Regjeringen · Dokument · _Arbeid og trygd_
-- [Global helse i endring - en samtale mellom Erna Solberg, Helen Clark og Åsmund Aukrust](https://www.regjeringen.no/no/aktuelt/global-helse-i-endring-en-samtale-mellom-erna-solberg-helen-clark-og-asmund-aukrust/id3195298/) — Regjeringen · _Offentlige finanser_
-- [Tiltak mot sosial dumping og arbeidslivskriminalitet gir resultater](https://www.regjeringen.no/no/aktuelt/tiltak-mot-sosial-dumping-og-arbeidslivskriminalitet-gir-resultater/id3195283/) — Regjeringen · _Arbeid og trygd_
-- [Fornøyde pasienter etterspør økt tilgjengelighet](https://www.regjeringen.no/no/aktuelt/fornoyde-pasienter-etterspor-okt-tilgjengelighet/id3195280/) — Regjeringen
-- [Kartlegginger av tilstand og evalueringer av tiltak mot sosial dumping og arbeidslivskriminalitet 2017–2025](https://www.fafo.no/publikasjoner/fafo-rapporter/kartlegginger-av-tilstand-og-evalueringer-av-tiltak-mot-sosial-dumping-og-arbeidslivskriminalitet-2017-2025) — Fafo · _Arbeid og trygd, EU og EØS_
-- [Påminnelse: Finanstilsynet inviterer til fagseminar og presentasjon av Finansielt utsyn 3. desember 2026](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/paminnelse-fagseminar-og-presentasjon-av-finansielt-utsyn-3.-desember-2026) — Finanstilsynet
-- [Uttalelse fra utenriksminister Eide på Den internasjonale solidaritetsdagen for det palestinske folk](https://www.regjeringen.no/no/aktuelt/uttalelse-fra-utenriksminister-eide-pa-den-internasjonale-solidaritetsdagen-for-det-palestinske-folk/id3195294/) — Regjeringen
-- [Valutatransaksjonar i desember 2026](https://www.norges-bank.no/aktuelt/nyheter/Pressemeldinger/2026/2026-11-30-valuta/) — Norges Bank – pressemeldinger
-- [32,8 millioner til Newton-rom og vitensentre: – Barn må forstå kunstig intelligens, ikke bare være passive mottakere](https://www.venstre.no/artikkel/2026/11/30/328-millioner-til-newton-rom-og-vitensentre-barn-ma-forsta-kunstig-intelligens-ikke-bare-vaere-passive-mottakere/) — Venstre · _Offentlige finanser_
-- [Food Systems and the Wealth of Nations: Food, Nitrogen, People and Power over Twelve Thousand Years -- by Jeffrey D. Sachs](https://www.nber.org/papers/w36062) — NBER working papers · _Ulikhet og fordeling_
-- [Easy to Collect, Costly to Bear: Mobile Money Taxation and Network Spillovers in Tanzania -- by Youssef Benzarti, Santiago Garriga, Darío Tortarolo](https://www.nber.org/papers/w36065) — NBER working papers · _Skatt_
-- [Competitive Effects of Vertical Integration Under Uncertainty and Incomplete Insurance -- by Ali Hortaçsu, Keisuke Ito, Eric Richert](https://www.nber.org/papers/w36073) — NBER working papers
-- [Husbanken lanserer rettleiar om bustadsosialt arbeid](https://www.regjeringen.no/no/aktuelt/husbanken-lanserer-rettleiar-om-bustadsosialt-arbeid/id3195157/) — Regjeringen
-- [Sterk økning i antall syriske familieinnvandrere i 2025](https://www.ssb.no/befolkning/innvandrere/artikler/sterk-okning-i-antall-syriske-familieinnvandrere-i-2025) — SSB
-- [Private aktører i hjemmetjenesten](https://www.ssb.no/helse/helsetjenester/artikler/private-aktorer-i-hjemmetjenesten) — SSB
-- [Fire av ti innenfor kulturell og kreativ næring jobber i Oslo](https://www.ssb.no/kultur-og-fritid/kultur/artikler/sysselsatte-i-kulturell-og-kreativ-naering) — SSB
-- [Norge bidrar til å sikre kulturarv og holde kulturlivet i Ukraina i gang](https://www.regjeringen.no/no/aktuelt/norge-bidrar-til-a-sikre-kulturarv-og-holde-kulturlivet-i-ukraina-i-gang/id3195245/) — Regjeringen
-- [Norske små og mellomstore bedrifter vil kunne få opp mot 50 millioner til ny forsvarsteknologi](https://www.regjeringen.no/no/aktuelt/norske-sma-og-mellomstore-bedrifter-vil-kunne-fa-opp-mot-50-millioner-til-ny-forsvarsteknologi/id3195117/) — Regjeringen · _EU og EØS_
-- [Vil kutte elavgift for næringslivet](https://news.google.com/rss/articles/CBMicEFVX3lxTE84Mmk1elI5VzRsY0RRZUc2OENBVW9oY0E3SWl0YUZheFIwMUhWVDNFdFZnY2xoODNlUUFhaXJnRktaQ25uT0pxYlFacGFWVWgxbnVuSHgtNW14UUNadE9qMUk2U0lVRmNyN1IyVVVrNjU?oc=5) — FrP · _Skatt_
-
 ## Status for kildene
 
 Disse kildene feilet ved siste kjøring:
 - ⚠️ **Venstre**: klarte ikke å lese strømmen (<unknown>:8:490: not well-formed (invalid token))
-- ⚠️ **NBER working papers**: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x77dbd16945c0>, 'Co
+- ⚠️ **NBER working papers**: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x70f636ea14c0>, 'Co
