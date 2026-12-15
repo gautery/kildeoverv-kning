@@ -1,7 +1,946 @@
 {
- "oppdatert": "2026-12-14T22:30:15Z",
+ "oppdatert": "2026-12-15T16:46:00Z",
  "utvalgt": [],
  "saker": [
+  {
+   "id": "24ef2a83fe53016d",
+   "tittel": "Representantforslag om ei styrking av praktisk-estetiske fag for at fleire elevar skal kunna oppleva meistring",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200578",
+   "ingress": "",
+   "kilde": "Stortinget – høringer i komiteene",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-15T16:46:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "701c0b696c53d134",
+   "tittel": "Representantforslag om lovfestet rett til barnehageplass for barn født i desember",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200575",
+   "ingress": "",
+   "kilde": "Stortinget – høringer i komiteene",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-15T16:46:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [
+    "Velferd og privatisering"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "b1d03f538b3f88d8",
+   "tittel": "Representantforslag om tid og omsorg til barselkvinnene",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200581",
+   "ingress": "",
+   "kilde": "Stortinget – høringer i komiteene",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-15T16:46:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "1a5254f9f3042216",
+   "tittel": "Representantforslag om et nasjonalt tilsyn av eldreomsorgen",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200567",
+   "ingress": "",
+   "kilde": "Stortinget – høringer i komiteene",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-15T16:46:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [
+    "Velferd og privatisering"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "cb26300c5e2f7645",
+   "tittel": "Representantforslag om å oppheve aldersgrense for kjøreseddel",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200577",
+   "ingress": "",
+   "kilde": "Stortinget – høringer i komiteene",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-15T16:46:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "a2415d413e73e1f8",
+   "tittel": "Programkomiteens endelige forslag til valgprogram 2027-2031",
+   "lenke": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HSTd4Z3FTR0w4N1gydGM4UFBjZWJhWHdQRl9NOEJjM2ZOYnR3ekhvLVNTYS1kdkZjTGhsUlh6OHVYTEozX0ZVUFdUeHMyVnZxbFhMRnJQcW1TYk5Wc2w0TzFEcUgzMXFyUU1xSEZjTDRoX091U1ZBZ3Q5c3BaQQ?oc=5",
+   "ingress": "",
+   "kilde": "FrP",
+   "kategori": "Parti",
+   "type": "",
+   "dato": "2026-12-15T15:30:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "775d481bb9b86889",
+   "tittel": "Merarbeid og overtidsbetaling for deltidsansatte",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/merarbeid-og-overtidsbetaling-for-deltidsansatte/id3197457/",
+   "ingress": "Arbeids- og inkluderingsminister Kjersti Stenseng ga den 24. september 2026 samfunnsøkonom og professor Steinar Holden og advokat Ingeborg Moen Borgerud («Ekspertgruppen») i oppdrag å foreslå løsninger som forhindrer forskjellsbehandling av deltidsansatte når de jobber ekstra.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Dokument",
+   "dato": "2026-12-15T14:20:35Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "76124b3ed00b9ea4",
+   "tittel": "Tildelingsbrev, årsrapporter og instrukser - Finansdepartementet",
+   "lenke": "https://www.regjeringen.no/no/dokument/dep/fin/tildelingsbrev/id499309/",
+   "ingress": "Oversikt over tildelingsbrev og instrukser fra Finansdepartementet til underliggende virksomheter, samt virksomhetenes årsrapporter.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-15T14:18:32Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "abf99feb34aa0469",
+   "tittel": "Strengare krav for offentleg sektor ved bruk av tolk frå nyttår",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/strengare-krav-for-offentleg-sektor-ved-bruk-av-tolk-fra-nyttar/id3197449/",
+   "ingress": "Frå 1. januar 2027 må fleire offentlege organ som hovudregel bruke kvalifisert tolk når dei har plikt til å bruke tolk. Det betyr at unntaket frå dette kravet berre gjeld ut 2026.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-15T13:23:41Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "d7ce8135458d204a",
+   "tittel": "Mulige beredskapsløsninger for kvalifisering av flyktninger ved fremtidige høye ankomster",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/mulige-beredskapslosninger-for-kvalifisering-av-flyktninger-ved-fremtidige-hoye-ankomster/id3197049/",
+   "ingress": "By- og regionsforskingsinstituttet NIBR har, på oppdrag fra Arbeids- og inkluderingsdepartementet, utredet alternative beredskapsløsninger for kvalifisering av flyktninger ved fremtidige høye ankomster.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Dokument",
+   "dato": "2026-12-15T12:53:14Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "753c6a6fbebb7c63",
+   "tittel": "Endringar i lovar og reglar frå 1. januar 2027 frå Kultur- og likestillingsdepartementet",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/endringar-i-lovar-og-reglar-fra-1.-januar-2027-fra-kultur-og-likestillingsdepartementet/id3196243/",
+   "ingress": "Her er oversyn over viktige regelendringar frå 1. januar 2027 på Kultur- og likestillingsdepartementet sitt ansvarsområde.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-15T12:40:53Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "81519b6d2f5bb229",
+   "tittel": "Høyeste jordbruksinntekt på ti år i 2025",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/hoyeste-jordbruksinntekt-pa-ti-ar-i-2025/id3197416/",
+   "ingress": "NIBIO har i dag lagt frem Driftsgranskningene for 2025. Tallene viser at bøndene i 2025 hadde den høyeste jordbruksinntekten i hele perioden som analyseres (2016–2025). Den gjennomsnittlige jordbruksinntekten økte med 17 prosent fra 2024 til 2025, til 574 000 kroner per årsverk.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-15T12:05:45Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "7ae6f6d26a47f431",
+   "tittel": "Norge og Storbritannia har inngått kyststatsavtale om norsk vårgytende sild",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/kyststatsavtale/id3197415/",
+   "ingress": "Norge og Storbritannia har i dag inngått en bilateral kyststatsavtale om kyststatsandeler til norsk vårgytende sild (nvg-sild). Avtalen gir Storbritannia en kyststatsandel på 1, 95 % av totalkvoten og norsk andel er fastsatt til 64,18 % av totalkvoten.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-15T12:02:04Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "60c164349f212c86",
+   "tittel": "Begrenser energileddet i nettleien",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/begrenser-energileddet-i-nettleien/id3197320/",
+   "ingress": "Energidepartementet gir nå nettselskapene mulighet til å begrense kraftprisens utslag på energileddet i nettleien i 2027. For flere industribedrifter kan dette utgjøre millioner av kroner i 2027.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-15T11:59:54Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [
+    "Energi og strøm"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "78e8694f20b8a65d",
+   "tittel": "Enighet mellom Norge og Storbritannia om bilateral fiskeriavtale for 2027",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/bilateral-avtale-mellom-norge-og-uk/id3197314/",
+   "ingress": "Norge og Storbritannia har i dag blitt enige om en bilateral fiskeriavtale for 2027, som inkluderer gjensidig adgang på bunnfisk og sild, samt bytte av fiskekvoter.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-15T11:58:10Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "67fe2eac9417beaf",
+   "tittel": "25 milliarder til CO₂-fangst og -lagring: Arbeidet med å sikre gevinster bør styrkes",
+   "lenke": "https://kommunikasjon.ntb.no/pressemelding/19177030/25-milliarder-til-co-fangst-og-lagring-arbeidet-med-a-sikre-gevinster-bor-styrkes?lang=no",
+   "ingress": "Langskip er Norges demonstrasjonsprosjekt for CO₂-fangst og -lagring. Dette er et viktig prosjekt for å redusere klimagassutslipp.",
+   "kilde": "Riksrevisjonen",
+   "kategori": "Kontroll",
+   "type": "Riksrevisjonen",
+   "dato": "2026-12-15T11:29:47Z",
+   "viktig": true,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "rapporter"
+  },
+  {
+   "id": "496415a560e68029",
+   "tittel": "Rammevilkår for meierisektoren framover",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/rammevilkar-for-meierisektoren-framover/id3197317/",
+   "ingress": "Landbruks- og matdepartementet vil i nær framtid legge fram et samlet forslag til endringer i flere forskjellige regelverk som berører markedsordningen for melk og konkurransen mellom meieriselskaper i Norge. For å forberede grunnlaget for forslaget som skal sendes på høring, har Landbruks- og …",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-15T11:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [
+    "Markedsmakt og konkurranse"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "5a6a3340c4d368f4",
+   "tittel": "§ 12- 8 – Varsel om oppstart av planarbeid ved endringer underveis i planarbeidet",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/-12-8-varsel-om-oppstart-av-planarbeid-ved-endringer-underveis-i-planarbeidet/id3197319/",
+   "ingress": "",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Dokument",
+   "dato": "2026-12-15T10:45:51Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "5dbdbab293066644",
+   "tittel": "Sp vil stanse økning av nettleie på strøm",
+   "lenke": "https://www.senterpartiet.no/aktuelt/sp-vil-fryse-okning-av-nettleie-pa-strom",
+   "ingress": "",
+   "kilde": "Senterpartiet",
+   "kategori": "Parti",
+   "type": "",
+   "dato": "2026-12-15T10:36:26Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [
+    "Energi og strøm"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "552dc06645a3cb39",
+   "tittel": "Statement from Minister Eide on conversation with Foreign Minister Yair Lapid",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/statement-from-minister-eide-on-conversation-with-foreign-minister-yair-lapid/id3197316/",
+   "ingress": "",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-15T10:21:34Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "498aac4279b8ae2a",
+   "tittel": "Norge gir 800 millioner kroner til høyere utdanning og forskning i Afrika",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/norge-gir-800-millioner-kroner-til-hoyere-utdanning-og-forskning-i-afrika/id3197274/",
+   "ingress": "Regjeringen viderefører satsingen på høyere utdanning og forskning i utviklingsland med inntil 800 millioner kroner over seks år. Pengene skal bidra til å styrke universiteter og forskningsinstitusjoner i Afrika sør for Sahara. Programmet skal gi flere tilgang til høyere utdanning av god kvalitet …",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-15T10:05:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "9f5867808f5fe6ff",
+   "tittel": "Eksperter leverer sin utredning om kompensasjon for merarbeid",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/eksperter-leverer-sin-utredning-om-kompensasjon-for-merarbeid/id3197263/",
+   "ingress": "I dag leverte de to ekspertene sin utredning med forslag til helhetlige løsninger som forhindrer forskjellsbehandling av deltidsansatte når det gjelder kompensasjon for merarbeid, og som samtidig sikrer at det i størst mulig grad lønner seg å velge heltid.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-15T09:30:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [
+    "Arbeid og trygd"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "694c3fd18a74765b",
+   "tittel": "Høring - Forslag om endringer i havenergilova - kraftforsyningssikkerhet- og beredskap",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/horing-forslag-om-endringer-i-havenergilova-kraftforsyningssikkerhet-og-beredskap/id3197111/",
+   "ingress": "Energidepartementet sender med dette på høring forslag til endringer i lov 4. juni 2010 nr. 21 om fornybar energiproduksjon til havs (havenergilova).",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Høring",
+   "dato": "2026-12-15T09:07:05Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [
+    "Energi og strøm"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "be38bf8e98ebf885",
+   "tittel": "Redningsmann Adrian Willyson Brask hedres for sin tapperhet til sjøs",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/redningsmann-adrian-willyson-brask-hedres-for-sin-tapperhet-til-sjos/id3197223/",
+   "ingress": "Adrian Willyson Brask ble mandag 14. desember 2026 hedret etter sin død med FNs sjøfartsorganisasjons (IMO) høyeste utmerkelse for tapperhet til sjøs. Prisen ble overrakt under en seremoni i London, der familien mottok medaljen på hans vegne. IMO la særlig vekt på Brasks ekstraordinære mot og …",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-15T08:06:18Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "e19fabab672fdf00",
+   "tittel": "Norge gir 200 millioner kroner for å styrke atomsikkerheten i Ukraina",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/norge-gir-200-millioner-kroner-for-a-styrke-atomsikkerheten-i-ukraina/id3197212/",
+   "ingress": "Russlands angrep på Ukrainas energiforsyning øker faren for atomulykker. Nå gir Norge 200 millioner kroner til Det internasjonale atomenergibyrået (IAEA) for å gjøre ukrainske kjernekraftverk tryggere.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-15T07:15:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [
+    "Energi og strøm"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "2cfb23bee0fd2673",
+   "tittel": "Høring av rapporten Med andre ord Videreutvikling av Nasjonalt kvalifikasjonsrammeverk for livslang læring",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/med-andre-ord-videreutvikling-av-nasjonalt-kvalifikasjonsrammeverk-for-livslang-laring/id3196018/",
+   "ingress": "Kunnskapsdepartementet sender med dette på høring rapporten «Med andre ord – Videreutvikling av Nasjonalt kvalifikasjonsrammeverk for livslang læring». Rapporten er utarbeidet av Direktoratet for høyere utdanning og kompetanse (HK-dir) i samarbeid med Nasjonalt organ for kvalitet i utdanningen …",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Høring",
+   "dato": "2026-12-15T07:00:23Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "0bec3b5543947264",
+   "tittel": "Regjeringen utvider påmeldingsfristen for Norgespris",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/regjeringen-utvider-pameldingsfristen-for-norgespris/id3197219/",
+   "ingress": "Tirsdag 5. januar 2027 åpnes det for bestilling av Norgespris for 2027. Dersom du bestiller Norgespris innen 20. januar vil du få Norgespris for hele januar.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-15T07:00:22Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "42cfd25b47c19c0d",
+   "tittel": "Høyring: Forslag til endringar for fagskular, høgskular og universitet i Nasjonalt kvalifikasjonsrammeverk",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/hoyring-forslag-til-endringar-for-fagskular-hogskular-og-universitet-i-nasjonalt-kvalifikasjonsrammeverk/id3197195/",
+   "ingress": "Direktoratet for høgare utdanning og kompetanse har utarbeidd forslag til nye og reviderte overordna skildringar for nivåa 5 til 8 i Nasjonalt kvalifikasjonsrammeverk (NKR). Departementet ber no om å få innspel på dette forslaget.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-15T07:00:22Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "0be51171a86b3737",
+   "tittel": "Næringstilhørighet påvirker deltakelse i videreutdanning",
+   "lenke": "https://www.ssb.no/utdanning/voksenopplaering/statistikk/formell-videreutdanning/artikler/naeringstilhorighet-pavirker-deltakelse-i-videreutdanning",
+   "ingress": "I studieåret 2023/2024 tok 153 000 sysselsatte formell videreutdanning ved siden av jobb. Hvilken næring du jobber i, påvirker sannsynligheten for å ta videreutdanning. Over 50 prosent av de som tok videreutdanning jobbet innenfor undervisning eller helse- og sosialtjenester. I alle næringer var …",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-15T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "tall"
+  },
+  {
+   "id": "609d41120648b4f3",
+   "tittel": "Nok et høyt handelsoverskudd",
+   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer/artikler/nok-et-hoyt-handelsoverskudd",
+   "ingress": "Norges handelsoverskudd endte på nærmere 121 milliarder kroner i november 2026, mer enn tre ganger så høyt som i samme måned året før. Økt eksportverdi av naturgass var den viktigste driveren bak oppgangen, men varer som råolje og strøm bidro også til overskuddet.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-15T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [
+    "Energi og strøm"
+   ],
+   "spor": "tall"
+  },
+  {
+   "id": "97519f2913729d91",
+   "tittel": "Døde",
+   "lenke": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+   "ingress": "Statistikken viser hvor mange som dør per uke, måned og kalenderår.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-15T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "tall"
+  },
+  {
+   "id": "e836a2f1cb9a4708",
+   "tittel": "Elektrisitet",
+   "lenke": "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet",
+   "ingress": "Elektrisitetsstatistikken omfatter produksjon, kraftutveksling og strømforbruk.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-15T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [
+    "Energi og strøm"
+   ],
+   "spor": "tall"
+  },
+  {
+   "id": "5e619b4d16b5fca6",
+   "tittel": "Byggekostnadsindeks for røyrleggjararbeid i kontor- og forretningsbygg",
+   "lenke": "https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-royrleggjararbeid-i-kontor-og-forretningsbygg",
+   "ingress": "Indeksen syner den månadlege kostnadsutviklinga for røyrleggjararbeid",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-15T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "tall"
+  },
+  {
+   "id": "54b3eaf8474b6991",
+   "tittel": "Kollektivtransport",
+   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/kollektivtransport",
+   "ingress": "Statistikken omfatter all rutegående transport med buss, båt og bane",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-15T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "tall"
+  },
+  {
+   "id": "fa1c24d898446d90",
+   "tittel": "Jernbanetransport",
+   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/jernbanetransport",
+   "ingress": "Statistikk over gods- og passasjertransport med jernbane i Norge",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-15T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "tall"
+  },
+  {
+   "id": "e3d19efedc845690",
+   "tittel": "Utenrikshandel med varer",
+   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer",
+   "ingress": "Statistikken viser utviklingen i Norges handel med utlandet, målt i verdi og mengdetall.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-15T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "tall"
+  },
+  {
+   "id": "54976c682286bba0",
+   "tittel": "Vi må forsterke IT-sikkerhetssystemene våre – lanserer veikart for overgang til kvantesikker kryptografi",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/vi-ma-forsterke-it-sikkerhetssystemene-vare-lanserer-veikart-for-overgang-til-kvantesikker-kryptografi/id3197178/",
+   "ingress": "Den siste utviklingen innen kunstig intelligens (KI) understreker behovet for at norske virksomheter og myndigheter raskt øker IT-sikkerheten og bytter til kvantesikker kryptografi. Nasjonal sikkerhetsmyndighet (NSM) har i samråd med Justis- og beredskapsdepartementet utarbeidet et nasjonalt …",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-15T05:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "8064c4f4e7397cd8",
+   "tittel": "Representantforslag om å reversere teoretiseringa av norsk skole og kutte timetall",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-079s/",
+   "ingress": "Representantforslag fra stortingsrepresentantene Hege Bae Nyholt, Marie Sneve Martinussen og Remi Sølvberg om å reversere teoretiseringa av norsk skole og kutte timetall",
+   "kilde": "Stortinget – representantforslag",
+   "kategori": "Storting",
+   "type": "Dokument 8:79 S",
+   "dato": "2026-12-15T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "dokument": "Dokument 8:79 S (2026-2027)",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "42bebfe2cf1f9400",
+   "tittel": "Representantforslag om å stanse den varslede økningen i nettleien fra 1. januar 2027",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-080s/",
+   "ingress": "Representantforslag fra stortingsrepresentantene Ole Herman Sveian, Trygve Slagsvold Vedum og Geir Pollestad om å stanse den varslede økningen i nettleien fra 1. januar 2027",
+   "kilde": "Stortinget – representantforslag",
+   "kategori": "Storting",
+   "type": "Dokument 8:80 S",
+   "dato": "2026-12-15T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "dokument": "Dokument 8:80 S (2026-2027)",
+   "temaer": [
+    "Energi og strøm"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "451877b723ff59b8",
+   "tittel": "Innst. 123 S (2026-2027) (Midlertidig)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-123s/",
+   "ingress": "Innstilling fra kontroll- og konstitusjonskomiteen om Grunnlovsforslag fra Frode Jacobsen, Bjørnar Skjæran, Nils T. Bjørke og Geir Adelsten Iversen om ny § 112 a (om viltlevende marine ressurser) og Grunnlovsforslag fra Torgeir Knag Fylkesnes og Mona Fagerås om ny § 112 a (om at de viltlevende …",
+   "kilde": "Stortinget – innstillinger",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-15T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "4d2c01fe5dffa1d4",
+   "tittel": "Innst. 118 S (2026-2027) (Midlertidig)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-118s/",
+   "ingress": "Innstilling fra samferdselskomiteen om Representantforslag fra stortingsrepresentantene Remi Sølvberg, Geir Jørgensen og Bjørnar Moxnes om å gjenreise norsk jernbane",
+   "kilde": "Stortinget – innstillinger",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-15T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "3d9619f738ebd9e2",
+   "tittel": "Innst. 120 S (2026-2027) (Midlertidig)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-120s/",
+   "ingress": "Innstilling fra energi- og miljøkomiteen om Representantforslag fra stortingsrepresentantene Frøya Skjold Sjursæther, Ingrid Liland, Siren Julianne Jensen og Oda Indgaard om å forby reklame for fossil energi",
+   "kilde": "Stortinget – innstillinger",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-15T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [
+    "Energi og strøm"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "992649f22acec357",
+   "tittel": "Innst. 119 S (2026-2027) (Midlertidig)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-119s/",
+   "ingress": "Innstilling frå næringskomiteen om Representantforslag fra stortingsrepresentantene Maren Grøthe, Geir Inge Lien, Geir Pollestad og Trygve Slagsvold Vedum om å omklassifisere Statkraft fra kategori 1 til kategori 2 i statens eierskapsforvaltning",
+   "kilde": "Stortinget – innstillinger",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-15T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "bd49a53ce92eeadb",
+   "tittel": "Innst. 121 S (2026-2027) (Midlertidig)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-121s/",
+   "ingress": "Innstilling fra energi- og miljøkomiteen Representantforslag fra stortingsrepresentantene Frøya Skjold Sjursæther, Une Bastholm, Ingrid Liland og Lars Lønberg Henriksen om å forby jakt på ekorn",
+   "kilde": "Stortinget – innstillinger",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-15T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [
+    "Energi og strøm"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "eafe4eb2eb2f7ad6",
+   "tittel": "Innst. 122 S (2026-2027) (Midlertidig)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-122s/",
+   "ingress": "Innstilling fra kontroll- og konstitusjonskomiteen om Grunnlovsforslag fra Masud Gharahkhani, Svein Harberg, Nils T. Bjørke, Morten Wold, Kari Henriksen og Ingrid Fiskaa om endring i Grunnlovens tittel og i §§ 2, 3, 6, 9, 13, 16, 17, 21, 26, 28, 30, 45, 67, 74, 80, 86, 88, 90, 114, 115 og 121 (om …",
+   "kilde": "Stortinget – innstillinger",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-15T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "64f165f81b9319fc",
+   "tittel": "Innst. 113 L (2026-2027) (Midlertidig)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-113l/",
+   "ingress": "Innstilling fra arbeids- og sosialkomiteen om Endringer i folketrygdloven (refusjon av forskutterte sykepenger mv.)",
+   "kilde": "Stortinget – innstillinger",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-15T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [
+    "Markedsmakt og konkurranse",
+    "Arbeid og trygd"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "a78781636d21b8c7",
+   "tittel": "Innst. 114 L (2026-2027) (Midlertidig)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-114l/",
+   "ingress": "Innstilling fra arbeids- og sosialkomiteen om Endringer i arbeidsmiljøloven (forskriftshjemmel om maskiner og annet arbeidsutstyr)",
+   "kilde": "Stortinget – innstillinger",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-15T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "7d1b348607c6a3d1",
+   "tittel": "Innst. 115 S (2026-2027) (Midlertidig)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-115s/",
+   "ingress": "Innstilling fra arbeids- og sosialkomiteen om Samtykke til godkjenning av EØS-komiteens beslutning nr. 171/2025 om innlemmelse i EØS-avtalen av forordning (EU) 2023/1230 om maskiner",
+   "kilde": "Stortinget – innstillinger",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-15T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [
+    "EU og EØS"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "b68e81e2abf505e4",
+   "tittel": "Innst. 112 S (2026-2027) (Midlertidig)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-112s/",
+   "ingress": "Innstilling fra finanskomiteen om endringer i statsbudsjettet 2026 og ny saldering av statsbudsjettet 2026",
+   "kilde": "Stortinget – innstillinger",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-15T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [
+    "Offentlige finanser"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "67bd91c7d7f13cca",
+   "tittel": "Innst. 5 S (2026-2027) (Midlertidig)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-005s/",
+   "ingress": "Innstilling fra finanskomiteen om bevilgninger på statsbudsjettet for 2027 vedrørende rammeområde 19 Tilfeldige utgifter og inntekter, rammeområde 20 Stortinget, finansadministrasjon mv., rammeområde 22 Utbytte mv., samt garantier under Finansdepartementet, statsbudsjettets 90-poster og kapitlene …",
+   "kilde": "Stortinget – innstillinger",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-15T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "temaer": [
+    "Skatt",
+    "Offentlige finanser"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "fdc2b44c658d2405",
+   "tittel": "Lovvedtak om endringer i rettsgebyrloven (nedjustering av gebyret for behandling av begjæringer om tvangssalg etter tvangsfullbyrdelsesloven)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-031/",
+   "ingress": "Vedtak til lov om endringer i rettsgebyrloven (nedjustering av gebyret for behandling av begjæringer om tvangssalg etter tvangsfullbyrdelsesloven)",
+   "kilde": "Stortinget – lovvedtak",
+   "kategori": "Storting",
+   "type": "Lovvedtak 31",
+   "dato": "2026-12-15T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "dokument": "Lovvedtak 31 (2026-2027)",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "d314da77b0e542a6",
+   "tittel": "Lovvedtak om endringar i folketrygdloven og enkelte andre lover (oppfølging av tiltak i forslaget til statsbudsjett for 2027 m.m.)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-030/",
+   "ingress": "Vedtak til lov om endringar i folketrygdloven og enkelte andre lover (oppfølging av tiltak i forslaget til statsbudsjett for 2027 m.m.)",
+   "kilde": "Stortinget – lovvedtak",
+   "kategori": "Storting",
+   "type": "Lovvedtak 30",
+   "dato": "2026-12-15T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "dokument": "Lovvedtak 30 (2026-2027)",
+   "temaer": [
+    "Offentlige finanser",
+    "Arbeid og trygd"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "e467c997774f378a",
+   "tittel": "Lovvedtak om endringer i særavgiftsloven",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-029/",
+   "ingress": "Vedtak til lov om endringer i særavgiftsloven",
+   "kilde": "Stortinget – lovvedtak",
+   "kategori": "Storting",
+   "type": "Lovvedtak 29",
+   "dato": "2026-12-15T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "dokument": "Lovvedtak 29 (2026-2027)",
+   "temaer": [
+    "Skatt"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "2b1151fb8e586455",
+   "tittel": "Lovvedtak om endringer i innkrevingsloven",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-028/",
+   "ingress": "Vedtak til lov om endringer i innkrevingsloven",
+   "kilde": "Stortinget – lovvedtak",
+   "kategori": "Storting",
+   "type": "Lovvedtak 28",
+   "dato": "2026-12-15T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "dokument": "Lovvedtak 28 (2026-2027)",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "6dc091c18ab18c96",
+   "tittel": "Lovvedtak om endringer i suppleringsskatteloven",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-027/",
+   "ingress": "Vedtak til lov om endringer i suppleringsskatteloven",
+   "kilde": "Stortinget – lovvedtak",
+   "kategori": "Storting",
+   "type": "Lovvedtak 27",
+   "dato": "2026-12-15T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "dokument": "Lovvedtak 27 (2026-2027)",
+   "temaer": [
+    "Skatt"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "fe0328e716dc6f2c",
+   "tittel": "Lovvedtak om endringer i lov om oppheving av lov om avgift på utslipp av CO2 i petroleumsvirksomhet på kontinentalsokkelen",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-026/",
+   "ingress": "Vedtak til lov om endringer i lov om oppheving av lov om avgift på utslipp av CO2 i petroleumsvirksomhet på kontinentalsokkelen",
+   "kilde": "Stortinget – lovvedtak",
+   "kategori": "Storting",
+   "type": "Lovvedtak 26",
+   "dato": "2026-12-15T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "dokument": "Lovvedtak 26 (2026-2027)",
+   "temaer": [
+    "Skatt"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "0a0f210e312068d8",
+   "tittel": "Lovvedtak om endringer i skatteforvaltningsloven",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-025/",
+   "ingress": "Vedtak til lov om endringer i skatteforvaltningsloven",
+   "kilde": "Stortinget – lovvedtak",
+   "kategori": "Storting",
+   "type": "Lovvedtak 25",
+   "dato": "2026-12-15T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "dokument": "Lovvedtak 25 (2026-2027)",
+   "temaer": [
+    "Skatt"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "c9c9701b7c2500a3",
+   "tittel": "Lovvedtak om endringer i merverdiavgiftsloven",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-024/",
+   "ingress": "Vedtak til lov om endringer i merverdiavgiftsloven",
+   "kilde": "Stortinget – lovvedtak",
+   "kategori": "Storting",
+   "type": "Lovvedtak 24",
+   "dato": "2026-12-15T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "dokument": "Lovvedtak 24 (2026-2027)",
+   "temaer": [
+    "Skatt"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "cc1358ffddda969f",
+   "tittel": "Lovvedtak om endringer i skattebetalingsloven",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-023/",
+   "ingress": "Vedtak til lov om endringer i skattebetalingsloven",
+   "kilde": "Stortinget – lovvedtak",
+   "kategori": "Storting",
+   "type": "Lovvedtak 23",
+   "dato": "2026-12-15T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "dokument": "Lovvedtak 23 (2026-2027)",
+   "temaer": [
+    "Skatt"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "a6ee1bc999a4607f",
+   "tittel": "Lovvedtak om endringer i barnehageloven",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-022/",
+   "ingress": "Vedtak til lov om endringer i barnehageloven",
+   "kilde": "Stortinget – lovvedtak",
+   "kategori": "Storting",
+   "type": "Lovvedtak 22",
+   "dato": "2026-12-15T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "dokument": "Lovvedtak 22 (2026-2027)",
+   "temaer": [
+    "Velferd og privatisering"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "660275f9b75c372c",
+   "tittel": "Lovvedtak om endringer i merverdiavgiftskompensasjonsloven",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-021/",
+   "ingress": "Vedtak til lov om endringer i merverdiavgiftskompensasjonsloven",
+   "kilde": "Stortinget – lovvedtak",
+   "kategori": "Storting",
+   "type": "Lovvedtak 21",
+   "dato": "2026-12-15T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "dokument": "Lovvedtak 21 (2026-2027)",
+   "temaer": [
+    "Skatt"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "c609bfbddc993d12",
+   "tittel": "Lovvedtak om endringer i skatteloven",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-020/",
+   "ingress": "Vedtak til lov om endringer i skatteloven",
+   "kilde": "Stortinget – lovvedtak",
+   "kategori": "Storting",
+   "type": "Lovvedtak 20",
+   "dato": "2026-12-15T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-15T16:46:00Z",
+   "dokument": "Lovvedtak 20 (2026-2027)",
+   "temaer": [
+    "Skatt"
+   ],
+   "spor": "lopende"
+  },
   {
    "id": "3668e1b8cb2cd9e0",
    "tittel": "Representantforslag om trygge barneboliger",
@@ -15626,154 +16565,9 @@
    "temaer": [],
    "dokument": "Dokument 8:311 S (2025-2026)",
    "spor": "lopende"
-  },
-  {
-   "id": "b7a09410e3b14860",
-   "tittel": "Pengepolitisk rapport 2/2026",
-   "lenke": "https://www.norges-bank.no/aktuelt/publikasjoner/Pengepolitisk-rapport/2026/ppr-22026/",
-   "ingress": "",
-   "kilde": "Norges Bank – Pengepolitisk rapport",
-   "kategori": "Norges Bank",
-   "type": "",
-   "dato": "2026-06-18T08:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [],
-   "spor": "rapporter"
-  },
-  {
-   "id": "d021521a0db97067",
-   "tittel": "Nettrapport PPR 2/2026",
-   "lenke": "https://www.norges-bank.no/aktuelt/publikasjoner/Pengepolitisk-rapport/2026/ppr-22026/nettrapport-ppr-22026/",
-   "ingress": "",
-   "kilde": "Norges Bank – Pengepolitisk rapport",
-   "kategori": "Norges Bank",
-   "type": "",
-   "dato": "2026-06-18T08:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [],
-   "spor": "rapporter"
-  },
-  {
-   "id": "830da512062a5b74",
-   "tittel": "Representantforslag om styrket bruk av varig lønnstilskudd for å forebygge utstøting fra arbeidslivet",
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2025-2026/dok8-202526-310s/",
-   "ingress": "Representantforslag fra stortingsrepresentantene Marian Hussein, Mirell Høyer-Berntsen, Anne Lise Gjerstad Fredlund og Sunniva Holmås Eidsvoll om styrket bruk av varig lønnstilskudd for å forebygge utstøting fra arbeidslivet",
-   "kilde": "Stortinget – representantforslag",
-   "kategori": "Storting",
-   "type": "Dokument 8:310 S",
-   "dato": "2026-06-18T00:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [
-    "Arbeid og trygd"
-   ],
-   "dokument": "Dokument 8:310 S (2025-2026)",
-   "spor": "lopende"
-  },
-  {
-   "id": "f24852da545a2e4a",
-   "tittel": "Representantforslag om å styrke kvinners tilgang på medikamentell abort utenfor sykehus",
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2025-2026/dok8-202526-309s/",
-   "ingress": "Representantforslag fra stortingsrepresentantene Guri Melby, Grunde Almeland og Ane Breivik om å styrke kvinners tilgang på medikamentell abort utenfor sykehus",
-   "kilde": "Stortinget – representantforslag",
-   "kategori": "Storting",
-   "type": "Dokument 8:309 S",
-   "dato": "2026-06-18T00:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [],
-   "dokument": "Dokument 8:309 S (2025-2026)",
-   "spor": "lopende"
-  },
-  {
-   "id": "1d142b4901985068",
-   "tittel": "Representantforslag om tiltak mot ungdomsledighet og ledighet blant nyutdannede",
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2025-2026/dok8-202526-308s/",
-   "ingress": "Representantforslag fra stortingsrepresentantene Grunde Almeland, Ane Breivik og Guri Melby om tiltak mot ungdomsledighet og ledighet blant nyutdannede",
-   "kilde": "Stortinget – representantforslag",
-   "kategori": "Storting",
-   "type": "Dokument 8:308 S",
-   "dato": "2026-06-18T00:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [],
-   "dokument": "Dokument 8:308 S (2025-2026)",
-   "spor": "lopende"
-  },
-  {
-   "id": "96d619761c9d96d6",
-   "tittel": "Representantforslag om likhet i folketrygden for rusbehandling, psykiatri og somatikk under innleggelse i behandlingsinstitusjoner",
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2025-2026/dok8-202526-307s/",
-   "ingress": "Representantforslag fra stortingsrepresentantene Sebastian Saltrø Ytrevik, Alf Erik Andersen, Julia Brännström Nordtug og Bjørnar Laabak om likhet i folketrygden for rusbehandling, psykiatri og somatikk under innleggelse i behandlingsinstitusjoner",
-   "kilde": "Stortinget – representantforslag",
-   "kategori": "Storting",
-   "type": "Dokument 8:307 S",
-   "dato": "2026-06-18T00:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [
-    "Arbeid og trygd"
-   ],
-   "dokument": "Dokument 8:307 S (2025-2026)",
-   "spor": "lopende"
-  },
-  {
-   "id": "dd94388a46a0217f",
-   "tittel": "Representantforslag om fleksibel skolestart",
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2025-2026/dok8-202526-306s/",
-   "ingress": "Representantforslag fra stortingsrepresentantene Simen Velle, Lill Harriet Sandaune, Line Marlene Haugen og Joakim Myklebost Tangen om fleksibel skolestart",
-   "kilde": "Stortinget – representantforslag",
-   "kategori": "Storting",
-   "type": "Dokument 8:306 S",
-   "dato": "2026-06-18T00:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [],
-   "dokument": "Dokument 8:306 S (2025-2026)",
-   "spor": "lopende"
   }
  ],
  "kalender": [
-  {
-   "dato": "2026-12-15",
-   "tittel": "Elektrisitet, Tall for november 2026",
-   "lenke": "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet",
-   "temaer": [
-    "Energi og strøm"
-   ]
-  },
-  {
-   "dato": "2026-12-15",
-   "tittel": "Døde, Tall for november 2026",
-   "lenke": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
-   "temaer": []
-  },
-  {
-   "dato": "2026-12-15",
-   "tittel": "Utenrikshandel med varer, Tall for november 2026",
-   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer",
-   "temaer": []
-  },
-  {
-   "dato": "2026-12-15",
-   "tittel": "Byggekostnadsindeks for røyrleggjararbeid i kontor- og forretningsbygg, Tall for november 2026",
-   "lenke": "https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-royrleggjararbeid-i-kontor-og-forretningsbygg",
-   "temaer": []
-  },
-  {
-   "dato": "2026-12-15",
-   "tittel": "Jernbanetransport, Tall for 3. kvartal 2026",
-   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/jernbanetransport",
-   "temaer": []
-  },
-  {
-   "dato": "2026-12-15",
-   "tittel": "Kollektivtransport , Tall for 3. kvartal 2026",
-   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/kollektivtransport",
-   "temaer": []
-  },
   {
    "dato": "2026-12-16",
    "tittel": "Eksport av laks, Tall for uke 50 2026",
@@ -15838,14 +16632,14 @@
   },
   {
    "dato": "2026-12-21",
-   "tittel": "Trafikkulykker med personskade, Tall for november 2026",
-   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
+   "tittel": "Internasjonale reservar og valutalikviditet, Tall for november 2026",
+   "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
    "temaer": []
   },
   {
    "dato": "2026-12-21",
-   "tittel": "Internasjonale reservar og valutalikviditet, Tall for november 2026",
-   "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
+   "tittel": "Trafikkulykker med personskade, Tall for november 2026",
+   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
    "temaer": []
   },
   {
@@ -15960,6 +16754,12 @@
   },
   {
    "dato": "2027-01-08",
+   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
+   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-08",
    "tittel": "Omsetningsindeks for tjenester, Tall for november 2026",
    "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/omsetningsindeks-for-tjenester",
    "temaer": []
@@ -15968,12 +16768,6 @@
    "dato": "2027-01-08",
    "tittel": "Produksjonsindeks for tjenester, Tall for november 2026",
    "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/produksjonsindeks-for-tjenester",
-   "temaer": []
-  },
-  {
-   "dato": "2027-01-08",
-   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
-   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
    "temaer": []
   },
   {
@@ -16034,14 +16828,14 @@
   },
   {
    "dato": "2027-01-13",
-   "tittel": "Eksport av laks, Tall for uke 1 2027",
-   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
+   "tittel": "Byggekostnadsindeks for røyrleggjararbeid i kontor- og forretningsbygg, Tall for desember 2026",
+   "lenke": "https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-royrleggjararbeid-i-kontor-og-forretningsbygg",
    "temaer": []
   },
   {
    "dato": "2027-01-13",
-   "tittel": "Byggekostnadsindeks for røyrleggjararbeid i kontor- og forretningsbygg, Tall for desember 2026",
-   "lenke": "https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-royrleggjararbeid-i-kontor-og-forretningsbygg",
+   "tittel": "Eksport av laks, Tall for uke 1 2027",
+   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
    "temaer": []
   },
   {
@@ -16206,7 +17000,7 @@
   {
    "navn": "NBER working papers",
    "ok": false,
-   "feil": "HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x70f636ea14c0>, 'Co"
+   "feil": "HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x76770a762600>, 'Co"
   },
   {
    "navn": "EU Tax Observatory",

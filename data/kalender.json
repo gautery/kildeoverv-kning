@@ -1,43 +1,5 @@
 [
  {
-  "dato": "2026-12-15",
-  "tittel": "Elektrisitet, Tall for november 2026",
-  "lenke": "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet",
-  "temaer": [
-   "Energi og strøm"
-  ]
- },
- {
-  "dato": "2026-12-15",
-  "tittel": "Døde, Tall for november 2026",
-  "lenke": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
-  "temaer": []
- },
- {
-  "dato": "2026-12-15",
-  "tittel": "Utenrikshandel med varer, Tall for november 2026",
-  "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer",
-  "temaer": []
- },
- {
-  "dato": "2026-12-15",
-  "tittel": "Byggekostnadsindeks for røyrleggjararbeid i kontor- og forretningsbygg, Tall for november 2026",
-  "lenke": "https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-royrleggjararbeid-i-kontor-og-forretningsbygg",
-  "temaer": []
- },
- {
-  "dato": "2026-12-15",
-  "tittel": "Jernbanetransport, Tall for 3. kvartal 2026",
-  "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/jernbanetransport",
-  "temaer": []
- },
- {
-  "dato": "2026-12-15",
-  "tittel": "Kollektivtransport , Tall for 3. kvartal 2026",
-  "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/kollektivtransport",
-  "temaer": []
- },
- {
   "dato": "2026-12-16",
   "tittel": "Eksport av laks, Tall for uke 50 2026",
   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
@@ -101,14 +63,14 @@
  },
  {
   "dato": "2026-12-21",
-  "tittel": "Trafikkulykker med personskade, Tall for november 2026",
-  "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
+  "tittel": "Internasjonale reservar og valutalikviditet, Tall for november 2026",
+  "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
   "temaer": []
  },
  {
   "dato": "2026-12-21",
-  "tittel": "Internasjonale reservar og valutalikviditet, Tall for november 2026",
-  "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
+  "tittel": "Trafikkulykker med personskade, Tall for november 2026",
+  "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
   "temaer": []
  },
  {
@@ -223,6 +185,12 @@
  },
  {
   "dato": "2027-01-08",
+  "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
+  "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
+  "temaer": []
+ },
+ {
+  "dato": "2027-01-08",
   "tittel": "Omsetningsindeks for tjenester, Tall for november 2026",
   "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/omsetningsindeks-for-tjenester",
   "temaer": []
@@ -231,12 +199,6 @@
   "dato": "2027-01-08",
   "tittel": "Produksjonsindeks for tjenester, Tall for november 2026",
   "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/produksjonsindeks-for-tjenester",
-  "temaer": []
- },
- {
-  "dato": "2027-01-08",
-  "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
-  "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
   "temaer": []
  },
  {
@@ -297,14 +259,14 @@
  },
  {
   "dato": "2027-01-13",
-  "tittel": "Eksport av laks, Tall for uke 1 2027",
-  "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
+  "tittel": "Byggekostnadsindeks for røyrleggjararbeid i kontor- og forretningsbygg, Tall for desember 2026",
+  "lenke": "https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-royrleggjararbeid-i-kontor-og-forretningsbygg",
   "temaer": []
  },
  {
   "dato": "2027-01-13",
-  "tittel": "Byggekostnadsindeks for røyrleggjararbeid i kontor- og forretningsbygg, Tall for desember 2026",
-  "lenke": "https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-royrleggjararbeid-i-kontor-og-forretningsbygg",
+  "tittel": "Eksport av laks, Tall for uke 1 2027",
+  "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
   "temaer": []
  },
  {

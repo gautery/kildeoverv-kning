@@ -1,9 +1,10 @@
 # Kildeovervåkning
 
-_Sist oppdatert 14.12.2026 kl. 23:33. Viser de siste 14 dagene (403 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 15.12.2026 kl. 17:48. Viser de siste 14 dagene (419 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
+- **[25 milliarder til CO₂-fangst og -lagring: Arbeidet med å sikre gevinster bør styrkes](https://kommunikasjon.ntb.no/pressemelding/19177030/25-milliarder-til-co-fangst-og-lagring-arbeidet-med-a-sikre-gevinster-bor-styrkes?lang=no)** – Riksrevisjonen, 15.12
 - **[Prop. 39 L (2026–2027) - Endringer i jordlova og skogbrukslova (omdisponering fra skog til innmarksbeite, overtredelsesgebyr mv.)](https://www.regjeringen.no/no/dokumenter/prop.-39-l-20262027/id3196539/)** – Proposisjon, 11.12
 - **[Prop. 35 L (2026–2027) - Endringer i plan- og bygningsloven (tidsfrister i byggesaker)](https://www.regjeringen.no/no/dokumenter/prop.-35-l-20262027/id3196494/)** – Proposisjon, 11.12
 - **[Prop. 38 L (2026–2027) - Lov om lønnsnemndbehandling av arbeidstvisten mellom Fagforbundet/LO og NHO Geneo/NHO i forbindelse med tariffrevisjonen 2026 av BPA-overenskomsten](https://www.regjeringen.no/no/dokumenter/prop.-38-l-20262027/id3196601/)** – Proposisjon, 11.12
@@ -17,7 +18,6 @@ _Sist oppdatert 14.12.2026 kl. 23:33. Viser de siste 14 dagene (403 saker). ★ 
 
 ## Kommer fra SSB (relevant for temaene dine)
 
-- **15.12** – [Elektrisitet, Tall for november 2026](https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet) · _Energi og strøm_
 - **17.12** – [Skatterekneskap, Tall for november 2026](https://www.ssb.no/offentlig-sektor/skatteregnskap/statistikk/skatterekneskap) · _Skatt_
 - **21.12** – [Grunnlag for arbeidsgiveravgift, Tall for november 2026](https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/grunnlag-for-arbeidsgiveravgift) · _Skatt_
 - **22.12** – [Antall arbeidsforhold og lønn, Tall for november 2026](https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/antall-arbeidsforhold-og-lonn) · _Arbeid og trygd_
@@ -27,6 +27,71 @@ _Sist oppdatert 14.12.2026 kl. 23:33. Viser de siste 14 dagene (403 saker). ★ 
 
 ## Alt nytt, dag for dag
 
+
+### Tirsdag 15. desember
+
+- [Representantforslag om ei styrking av praktisk-estetiske fag for at fleire elevar skal kunna oppleva meistring](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200578) — Stortinget – høringer i komiteene
+- [Representantforslag om lovfestet rett til barnehageplass for barn født i desember](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200575) — Stortinget – høringer i komiteene · _Velferd og privatisering_
+- [Representantforslag om tid og omsorg til barselkvinnene](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200581) — Stortinget – høringer i komiteene
+- [Representantforslag om et nasjonalt tilsyn av eldreomsorgen](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200567) — Stortinget – høringer i komiteene · _Velferd og privatisering_
+- [Representantforslag om å oppheve aldersgrense for kjøreseddel](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200577) — Stortinget – høringer i komiteene
+- [Programkomiteens endelige forslag til valgprogram 2027-2031](https://news.google.com/rss/articles/CBMifkFVX3lxTE5HSTd4Z3FTR0w4N1gydGM4UFBjZWJhWHdQRl9NOEJjM2ZOYnR3ekhvLVNTYS1kdkZjTGhsUlh6OHVYTEozX0ZVUFdUeHMyVnZxbFhMRnJQcW1TYk5Wc2w0TzFEcUgzMXFyUU1xSEZjTDRoX091U1ZBZ3Q5c3BaQQ?oc=5) — FrP
+- [Merarbeid og overtidsbetaling for deltidsansatte](https://www.regjeringen.no/no/dokumenter/merarbeid-og-overtidsbetaling-for-deltidsansatte/id3197457/) — Regjeringen · Dokument
+- [Tildelingsbrev, årsrapporter og instrukser - Finansdepartementet](https://www.regjeringen.no/no/dokument/dep/fin/tildelingsbrev/id499309/) — Regjeringen
+- [Strengare krav for offentleg sektor ved bruk av tolk frå nyttår](https://www.regjeringen.no/no/aktuelt/strengare-krav-for-offentleg-sektor-ved-bruk-av-tolk-fra-nyttar/id3197449/) — Regjeringen
+- [Mulige beredskapsløsninger for kvalifisering av flyktninger ved fremtidige høye ankomster](https://www.regjeringen.no/no/dokumenter/mulige-beredskapslosninger-for-kvalifisering-av-flyktninger-ved-fremtidige-hoye-ankomster/id3197049/) — Regjeringen · Dokument
+- [Endringar i lovar og reglar frå 1. januar 2027 frå Kultur- og likestillingsdepartementet](https://www.regjeringen.no/no/aktuelt/endringar-i-lovar-og-reglar-fra-1.-januar-2027-fra-kultur-og-likestillingsdepartementet/id3196243/) — Regjeringen
+- [Høyeste jordbruksinntekt på ti år i 2025](https://www.regjeringen.no/no/aktuelt/hoyeste-jordbruksinntekt-pa-ti-ar-i-2025/id3197416/) — Regjeringen
+- [Norge og Storbritannia har inngått kyststatsavtale om norsk vårgytende sild](https://www.regjeringen.no/no/aktuelt/kyststatsavtale/id3197415/) — Regjeringen
+- [Begrenser energileddet i nettleien](https://www.regjeringen.no/no/aktuelt/begrenser-energileddet-i-nettleien/id3197320/) — Regjeringen · _Energi og strøm_
+- [Enighet mellom Norge og Storbritannia om bilateral fiskeriavtale for 2027](https://www.regjeringen.no/no/aktuelt/bilateral-avtale-mellom-norge-og-uk/id3197314/) — Regjeringen
+- ★ [25 milliarder til CO₂-fangst og -lagring: Arbeidet med å sikre gevinster bør styrkes](https://kommunikasjon.ntb.no/pressemelding/19177030/25-milliarder-til-co-fangst-og-lagring-arbeidet-med-a-sikre-gevinster-bor-styrkes?lang=no) — Riksrevisjonen · Riksrevisjonen
+- [Rammevilkår for meierisektoren framover](https://www.regjeringen.no/no/aktuelt/rammevilkar-for-meierisektoren-framover/id3197317/) — Regjeringen · _Markedsmakt og konkurranse_
+- [§ 12- 8 – Varsel om oppstart av planarbeid ved endringer underveis i planarbeidet](https://www.regjeringen.no/no/dokumenter/-12-8-varsel-om-oppstart-av-planarbeid-ved-endringer-underveis-i-planarbeidet/id3197319/) — Regjeringen · Dokument
+- [Sp vil stanse økning av nettleie på strøm](https://www.senterpartiet.no/aktuelt/sp-vil-fryse-okning-av-nettleie-pa-strom) — Senterpartiet · _Energi og strøm_
+- [Statement from Minister Eide on conversation with Foreign Minister Yair Lapid](https://www.regjeringen.no/no/aktuelt/statement-from-minister-eide-on-conversation-with-foreign-minister-yair-lapid/id3197316/) — Regjeringen
+- [Norge gir 800 millioner kroner til høyere utdanning og forskning i Afrika](https://www.regjeringen.no/no/aktuelt/norge-gir-800-millioner-kroner-til-hoyere-utdanning-og-forskning-i-afrika/id3197274/) — Regjeringen
+- [Eksperter leverer sin utredning om kompensasjon for merarbeid](https://www.regjeringen.no/no/aktuelt/eksperter-leverer-sin-utredning-om-kompensasjon-for-merarbeid/id3197263/) — Regjeringen · _Arbeid og trygd_
+- [Høring - Forslag om endringer i havenergilova - kraftforsyningssikkerhet- og beredskap](https://www.regjeringen.no/no/dokumenter/horing-forslag-om-endringer-i-havenergilova-kraftforsyningssikkerhet-og-beredskap/id3197111/) — Regjeringen · Høring · _Energi og strøm_
+- [Redningsmann Adrian Willyson Brask hedres for sin tapperhet til sjøs](https://www.regjeringen.no/no/aktuelt/redningsmann-adrian-willyson-brask-hedres-for-sin-tapperhet-til-sjos/id3197223/) — Regjeringen
+- [Norge gir 200 millioner kroner for å styrke atomsikkerheten i Ukraina](https://www.regjeringen.no/no/aktuelt/norge-gir-200-millioner-kroner-for-a-styrke-atomsikkerheten-i-ukraina/id3197212/) — Regjeringen · _Energi og strøm_
+- [Høring av rapporten Med andre ord Videreutvikling av Nasjonalt kvalifikasjonsrammeverk for livslang læring](https://www.regjeringen.no/no/dokumenter/med-andre-ord-videreutvikling-av-nasjonalt-kvalifikasjonsrammeverk-for-livslang-laring/id3196018/) — Regjeringen · Høring
+- [Regjeringen utvider påmeldingsfristen for Norgespris](https://www.regjeringen.no/no/aktuelt/regjeringen-utvider-pameldingsfristen-for-norgespris/id3197219/) — Regjeringen
+- [Høyring: Forslag til endringar for fagskular, høgskular og universitet i Nasjonalt kvalifikasjonsrammeverk](https://www.regjeringen.no/no/aktuelt/hoyring-forslag-til-endringar-for-fagskular-hogskular-og-universitet-i-nasjonalt-kvalifikasjonsrammeverk/id3197195/) — Regjeringen
+- [Næringstilhørighet påvirker deltakelse i videreutdanning](https://www.ssb.no/utdanning/voksenopplaering/statistikk/formell-videreutdanning/artikler/naeringstilhorighet-pavirker-deltakelse-i-videreutdanning) — SSB
+- [Nok et høyt handelsoverskudd](https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer/artikler/nok-et-hoyt-handelsoverskudd) — SSB · _Energi og strøm_
+- [Døde](https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode) — SSB
+- [Elektrisitet](https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet) — SSB · _Energi og strøm_
+- [Byggekostnadsindeks for røyrleggjararbeid i kontor- og forretningsbygg](https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-royrleggjararbeid-i-kontor-og-forretningsbygg) — SSB
+- [Kollektivtransport](https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/kollektivtransport) — SSB
+- [Jernbanetransport](https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/jernbanetransport) — SSB
+- [Utenrikshandel med varer](https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer) — SSB
+- [Vi må forsterke IT-sikkerhetssystemene våre – lanserer veikart for overgang til kvantesikker kryptografi](https://www.regjeringen.no/no/aktuelt/vi-ma-forsterke-it-sikkerhetssystemene-vare-lanserer-veikart-for-overgang-til-kvantesikker-kryptografi/id3197178/) — Regjeringen
+- [Representantforslag om å reversere teoretiseringa av norsk skole og kutte timetall](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-079s/) — Stortinget – representantforslag · Dokument 8:79 S
+- [Representantforslag om å stanse den varslede økningen i nettleien fra 1. januar 2027](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-080s/) — Stortinget – representantforslag · Dokument 8:80 S · _Energi og strøm_
+- [Innst. 123 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-123s/) — Stortinget – innstillinger
+- [Innst. 118 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-118s/) — Stortinget – innstillinger
+- [Innst. 120 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-120s/) — Stortinget – innstillinger · _Energi og strøm_
+- [Innst. 119 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-119s/) — Stortinget – innstillinger
+- [Innst. 121 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-121s/) — Stortinget – innstillinger · _Energi og strøm_
+- [Innst. 122 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-122s/) — Stortinget – innstillinger
+- [Innst. 113 L (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-113l/) — Stortinget – innstillinger · _Markedsmakt og konkurranse, Arbeid og trygd_
+- [Innst. 114 L (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-114l/) — Stortinget – innstillinger
+- [Innst. 115 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-115s/) — Stortinget – innstillinger · _EU og EØS_
+- [Innst. 112 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-112s/) — Stortinget – innstillinger · _Offentlige finanser_
+- [Innst. 5 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-005s/) — Stortinget – innstillinger · _Skatt, Offentlige finanser_
+- [Lovvedtak om endringer i rettsgebyrloven (nedjustering av gebyret for behandling av begjæringer om tvangssalg etter tvangsfullbyrdelsesloven)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-031/) — Stortinget – lovvedtak · Lovvedtak 31
+- [Lovvedtak om endringar i folketrygdloven og enkelte andre lover (oppfølging av tiltak i forslaget til statsbudsjett for 2027 m.m.)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-030/) — Stortinget – lovvedtak · Lovvedtak 30 · _Offentlige finanser, Arbeid og trygd_
+- [Lovvedtak om endringer i særavgiftsloven](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-029/) — Stortinget – lovvedtak · Lovvedtak 29 · _Skatt_
+- [Lovvedtak om endringer i innkrevingsloven](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-028/) — Stortinget – lovvedtak · Lovvedtak 28
+- [Lovvedtak om endringer i suppleringsskatteloven](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-027/) — Stortinget – lovvedtak · Lovvedtak 27 · _Skatt_
+- [Lovvedtak om endringer i lov om oppheving av lov om avgift på utslipp av CO2 i petroleumsvirksomhet på kontinentalsokkelen](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-026/) — Stortinget – lovvedtak · Lovvedtak 26 · _Skatt_
+- [Lovvedtak om endringer i skatteforvaltningsloven](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-025/) — Stortinget – lovvedtak · Lovvedtak 25 · _Skatt_
+- [Lovvedtak om endringer i merverdiavgiftsloven](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-024/) — Stortinget – lovvedtak · Lovvedtak 24 · _Skatt_
+- [Lovvedtak om endringer i skattebetalingsloven](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-023/) — Stortinget – lovvedtak · Lovvedtak 23 · _Skatt_
+- [Lovvedtak om endringer i barnehageloven](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-022/) — Stortinget – lovvedtak · Lovvedtak 22 · _Velferd og privatisering_
+- [Lovvedtak om endringer i merverdiavgiftskompensasjonsloven](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-021/) — Stortinget – lovvedtak · Lovvedtak 21 · _Skatt_
+- [Lovvedtak om endringer i skatteloven](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-020/) — Stortinget – lovvedtak · Lovvedtak 20 · _Skatt_
 
 ### Mandag 14. desember
 
@@ -420,55 +485,9 @@ _Sist oppdatert 14.12.2026 kl. 23:33. Viser de siste 14 dagene (403 saker). ★ 
 
 - [Statsministerens tale i forbindelse med grunnsteinnedleggelse for nye omsorgsboliger på Nyli](https://www.regjeringen.no/no/aktuelt/statsministerens-tale-i-forbindelse-med-grunnsteinnedleggelse-for-nye-omsorgsboliger-pa-nyli-i-arendal/id3195476/) — Regjeringen · _Bolig_
 - [FrP får gjennomslag for halverte bompenger på E39](https://news.google.com/rss/articles/CBMiggFBVV95cUxPcDJjUlVkNHBFVlljaHRCSXMwczFOY2xKZnJWb1ZtYW9aa2ppOFIxVXp3ZV82eUdrYWpKb2ZFSURfTTNGbTNuVjJMMUFkcmVkREpZRjNDNmdhQ2t1UjhxZUtraEJPNjdMQTNmMXlMeXR3YWtHWXBZcnNmeEtvVFhaY2dR?oc=5) — FrP
-- [Endringer i Omstillingskommisjonens sammensetning](https://www.regjeringen.no/no/aktuelt/endringer-i-omstillingskommisjonens-sammensetning/id3195367/) — Regjeringen
-- [Tvungen lønnsnemnd i arbeidskonflikten mellom Fagforbundet og NHO Geneo](https://www.regjeringen.no/no/aktuelt/tvungen-lonnsnemd-i-arbeidskonflikten-mellom-fagforbundet-og-nho-geneo/id3195433/) — Regjeringen · _Arbeid og trygd_
-- [Regjeringen vil doble drivstofflagrene](https://www.regjeringen.no/no/aktuelt/regjeringen-vil-doble-drivstofflagrene/id3195432/) — Regjeringen
-- [Forskrift om endring i forskrift til lov om regnskapsførere (regnskapsførerforskriften)](https://www.regjeringen.no/no/dokumenter/forskrift-om-endring-i-forskrift-til-lov-om-regnskapsforere-regnskapsforerforskriften/id3195435/) — Regjeringen · Dokument
-- [Nye praksiskrav for regnskapsførere fra 1. april 2027](https://www.regjeringen.no/no/aktuelt/nye-praksiskrav-for-regnskapsforere-fra-1.-april-2027/id3195434/) — Regjeringen
-- [Høring av forslag til ny forskrift om beredskapslagring av petroleumsprodukter](https://www.regjeringen.no/no/dokumenter/horing-av-forslag-til-ny-forskrift-om-beredskapslagring-av-petroleumsprodukter/id3194982/) — Regjeringen · Høring
-- [Derfor er Høyres politikk best for norsk næringsliv](https://hoyre.no/2026/12/01/derfor-er-hoyres-politikk-best-for-norsk-naeringsliv/) — Høyre · _Skatt_
-- [Hvor nøytralt er egentlig uttak av alderspensjon etter skatt?](https://www.fafo.no/publikasjoner/fafo-rapporter/hvor-noytralt-er-egentlig-uttak-av-alderspensjon-etter-skatt) — Fafo · _Skatt, Arbeid og trygd_
-- [MDG kan ikke støtte et budsjett som svekker klimapolitikken](https://mdg.no/politikk/aktuelt/nyhet/budsjett-klima) — MDG · _Offentlige finanser_
-- [Konkurransetilsynet med bevissikring hos SAS og Norwegian](https://konkurransetilsynet.no/bevissikring-hos-sas-og-norwegian/) — Konkurransetilsynet · _Markedsmakt og konkurranse_
-- [Sp reagerer kraftig: FrP vil gi en regning på 25 000 kr hvert år til 50 000 nordmenn](https://www.senterpartiet.no/aktuelt/sp-reagerer-kraftig-frp-vil-gi-en-regning-pa-25-000-kr-hvert-ar-til-50-000-nordmenn) — Senterpartiet
-- [Høring - forslag til nasjonalt statistikkprogram 2028-2031](https://www.regjeringen.no/no/dokumenter/horing-forslag-til-nasjonalt-statistikkprogram-2028-2031/id3195128/) — Regjeringen · Høring
-- [Høring: Forslag til nasjonalt statistikkprogram 2028-2031](https://www.regjeringen.no/no/aktuelt/forslag-til-nasjonalt-statistikkprogram-2028-2031/id3195278/) — Regjeringen · Høring
-- [Mandat for mediestøtteutvalg (NOU)](https://www.regjeringen.no/no/dep/kud/org/styrer-rad-og-utvalg/mediestotteutvalget/mandat-for-mediestotteutvalg-nou/id3195366/) — Regjeringen
-- [Fiskeri- og havministeren samlet havnene om sikkerhet og beredskap i Tromsø](https://www.regjeringen.no/no/aktuelt/fiskeri-og-havministeren-samlet-havnene-om-sikkerhet-og-beredskap-i-tromso/id3195357/) — Regjeringen
-- [Tahir Raja](https://www.regjeringen.no/no/dep/hod/jobb-i-hod/ansatteintervju/tahir-raja/id3081655/) — Regjeringen
-- [Presseinvitasjon: Feiring av FN-dagen for personar med funksjonsnedsetting](https://www.regjeringen.no/no/aktuelt/presseinvitasjon-feiring-av-fn-dagen-for-personar-med-funksjonsnedsetting/id3195333/) — Regjeringen
-- [Nær en kvart million norskfødte med innvandrerforeldre](https://www.ssb.no/befolkning/innvandrere/artikler/naer-en-kvart-million-norskfodte-med-innvandrerforeldre) — SSB
-- [Høyt utdanningsnivå blant norskfødte med innvandrerforeldre](https://www.ssb.no/befolkning/innvandrere/artikler/hoyt-utdanningsniva-blant-norskfodte-med-innvandrerforeldre) — SSB
-- [Mengd plast innsamla frå jordbruket aukar](https://www.ssb.no/jord-skog-jakt-og-fiskeri/jordbruk/artikler/mengd-plast-innsamla-fra-jordbruket-aukar) — SSB
-- [Olje- og gassutvinning og utvinningstjenester](https://www.ssb.no/energi-og-industri/olje-og-gass/statistikk/olje-og-gassutvinning-og-utvinningstjenester) — SSB
-- [Noreg trappar opp kampen mot korrupsjon og økonomisk kriminalitet](https://www.regjeringen.no/no/aktuelt/noreg-trappar-opp-kampen-mot-korrupsjon-og-okonomisk-kriminalitet/id3195342/) — Regjeringen
-- [Dokument 8:64 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-064s/) — Stortinget – representantforslag
-- [Innst. 85 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-085s/) — Stortinget – innstillinger
-- [Dokument 8:65 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-065s/) — Stortinget – representantforslag
-- [Innst. 96 L (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-096l/) — Stortinget – innstillinger
-- [Innst. 86 L (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-086l/) — Stortinget – innstillinger · _Skatt_
-- [Innst. 88 L (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-088l/) — Stortinget – innstillinger
-- [Innst. 79 L (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-079l/) — Stortinget – innstillinger
-- [Innst. 98 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-098s/) — Stortinget – innstillinger
-- [Innst. 89 L (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-089l/) — Stortinget – innstillinger · _Markedsmakt og konkurranse_
-- [Innst. 80 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-080s/) — Stortinget – innstillinger · _EU og EØS_
-- [Innst. 94 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-094s/) — Stortinget – innstillinger
-- [Innst. 107 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-107s/) — Stortinget – innstillinger
-- [Innst. 92 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-092s/) — Stortinget – innstillinger
-- [Innst. 97 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-097s/) — Stortinget – innstillinger
-- [Innst. 87 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-087s/) — Stortinget – innstillinger
-- [Innst. 93 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-093s/) — Stortinget – innstillinger
-- [Innst. 62 L (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-062l/) — Stortinget – innstillinger
-- [Innst. 81 L (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-081l/) — Stortinget – innstillinger · _EU og EØS_
-- [Innst. 90 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-090s/) — Stortinget – innstillinger
-- [Innst. 84 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-084s/) — Stortinget – innstillinger · _EU og EØS_
-- [Innstilling fra utenriks- og forsvarskomiteen om Lov om rettidig tilgjengelighet og forsyning av forsvarsprodukter (forsvarsforsyningsloven)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-083l/) — Stortinget – innstillinger · Innst. 83 L
-- [Innst. 101 L (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-101l/) — Stortinget – innstillinger · _Arbeid og trygd_
-- [Innstilling fra familie- og kulturkomiteen om representantforslag om å gi stortingsrepresentanter og regjeringsmedlemmer vigselsrett](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-095s/) — Stortinget – innstillinger · Innst. 95 S
-- [Innstilling fra finanskomiteen om samtykke til godkjenning av EØS-komiteens beslutninger nr. 303/2025, 304/2025 og 305/2025](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-082s/) — Stortinget – innstillinger · Innst. 82 S · _EU og EØS_
 
 ## Status for kildene
 
 Disse kildene feilet ved siste kjøring:
 - ⚠️ **Venstre**: klarte ikke å lese strømmen (<unknown>:8:490: not well-formed (invalid token))
-- ⚠️ **NBER working papers**: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x70f636ea14c0>, 'Co
+- ⚠️ **NBER working papers**: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x76770a762600>, 'Co
