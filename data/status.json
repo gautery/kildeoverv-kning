@@ -146,8 +146,8 @@
  },
  {
   "navn": "NBER working papers",
-  "ok": false,
-  "feil": "HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x7acfe3a5ff20>, 'Co"
+  "ok": true,
+  "feil": null
  },
  {
   "navn": "EU Tax Observatory",

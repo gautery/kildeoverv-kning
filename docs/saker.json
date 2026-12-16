@@ -1,7 +1,377 @@
 {
- "oppdatert": "2026-12-16T08:01:53Z",
+ "oppdatert": "2026-12-16T18:54:58Z",
  "utvalgt": [],
  "saker": [
+  {
+   "id": "244def5c4f2c07b1",
+   "tittel": "Endringer i lov om helligdager og helligdagsfred (unntak for kinoforestillinger)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200585",
+   "ingress": "",
+   "kilde": "Stortinget – høringer i komiteene",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-16T18:54:58Z",
+   "viktig": false,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "56897f39f0bd07af",
+   "tittel": "Representantforslag om å redde Amandaprisen",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200573",
+   "ingress": "",
+   "kilde": "Stortinget – høringer i komiteene",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-16T18:54:58Z",
+   "viktig": false,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "dd39dc10fa2fa8b0",
+   "tittel": "Public Paid Leave and Private Benefits: Evidence on Crowd-Out and Welfare -- by Johanna Catherine Maclean, Stefan Pichler, Nicolas R. Ziebarth",
+   "lenke": "https://www.nber.org/papers/w36115",
+   "ingress": "The United States is one of the few high-income countries without a national paid leave program. Since 2017, ten U.S. states and the District of Columbia have enacted paid family and medical leave (PFML) programs, financed through payroll taxes. Do firms adjust their fringe benefits when such …",
+   "kilde": "NBER working papers",
+   "kategori": "Forskning",
+   "type": "",
+   "dato": "2026-12-16T18:54:58Z",
+   "viktig": false,
+   "tema_fra_tittel": true,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [],
+   "spor": "rapporter"
+  },
+  {
+   "id": "ad95b4398cf2a389",
+   "tittel": "In Heels and Backwards: The Economic Cost of Women Doing More for Less -- by David Autor, Simen Markussen, Martin Nybom, Pascual Restrepo, Knut Røed, Anna M. Salomons",
+   "lenke": "https://www.nber.org/papers/w36123",
+   "ingress": "Canonical models of gender misallocation predict women will be positively selected in occupations where barriers are high but negatively selected where barriers are low. Instead, Norwegian and Swedish data on cognitive ability, measured from male relatives' military conscription tests, show that …",
+   "kilde": "NBER working papers",
+   "kategori": "Forskning",
+   "type": "",
+   "dato": "2026-12-16T18:54:58Z",
+   "viktig": false,
+   "tema_fra_tittel": true,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [],
+   "spor": "rapporter"
+  },
+  {
+   "id": "706598ddf89cec5b",
+   "tittel": "Geographic Funding Risk and Market Power in Deposit Markets -- by Juan Martin Morelli, Matias Moretti, Venky Venkateswaran",
+   "lenke": "https://www.nber.org/papers/w36126",
+   "ingress": "We develop a spatial model to study how banks’ geographic footprints shape deposit pricing. In the model, deposit spreads reflect both markups and risk premia from undiversified geographic funding risk. We discipline the model with rich micro data and find sizable risk premia, especially in small …",
+   "kilde": "NBER working papers",
+   "kategori": "Forskning",
+   "type": "",
+   "dato": "2026-12-16T18:54:58Z",
+   "viktig": false,
+   "tema_fra_tittel": true,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [
+    "Markedsmakt og konkurranse"
+   ],
+   "spor": "rapporter"
+  },
+  {
+   "id": "cf5cb07ad7396272",
+   "tittel": "Oppfølging av Sparebankutvalget: Regjeringen vil bevare sparebanktradisjonen",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/regjeringen-vil-bevare-sparebanktradisjonen/id3197588/",
+   "ingress": "Finansminister Jens Stoltenberg vil be om å få møte i Stortingets europautvalg for å redegjøre for måter en kan bevare den tradisjonelle organiseringen av sparebankene innenfor rammene av EØS-regelverket.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-16T16:09:15Z",
+   "viktig": false,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [
+    "EU og EØS"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "57e8e8a07b680d8f",
+   "tittel": "Pressetilgjengelighet: Finansministeren vil redegjøre for det videre arbeidet med oppfølgingen av Sparebankutvalgets utredning",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/finansministeren-vil-redegjore-for-det-videre-arbeidet-med-oppfolgingen-av-sparebankutvalgets-utredning/id3197569/",
+   "ingress": "Finansminister Jens Stoltenberg inviterer til pressetreff i dag kl. 16.45. Han vil da redegjøre for det videre arbeidet med oppfølgingen av Sparebankutvalgets utredning.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-16T14:54:00Z",
+   "viktig": false,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "9f050e27014dd85a",
+   "tittel": "Rekordstor auke i fangvekstar",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/rekordstor-auke-i-fangvekstar/id3196634/",
+   "ingress": "Interessa for å dyrke fangvekstar i jordbruket held fram med å auke kraftig. Bøndene søkjer om nær 400 000 dekar i 2026 der kornprodusentane rundt Oslofjorden står for den største delen.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-16T13:00:48Z",
+   "viktig": false,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "198b467d80a2e1b4",
+   "tittel": "Finanstilsynet advarer mot tjenester fra Christiania Bank og Kreditkasse ASA",
+   "lenke": "https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/finanstilsynet-advarer-mot-tjenester-fra-christiania-bank-og-kreditkasse-asa/",
+   "ingress": "Finanstilsynet advarer mot nettstedet kreditkasse.no. Etter Finanstilsynets kunnskap tilbyr de ukjente aktørene bak nettstedet finansielle tjenester uten tillatelse. Virksomheten er ikke registrert i Finanstilsynets virksomhetsregister og ikke underlagt tilsyn fra Finanstilsynet.",
+   "kilde": "Finanstilsynet",
+   "kategori": "Tilsyn",
+   "type": "",
+   "dato": "2026-12-16T12:54:56Z",
+   "viktig": false,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "07df38c4ba38dcfd",
+   "tittel": "Vil sette tak på stønader for å få flere i jobb",
+   "lenke": "https://hoyre.no/2026/12/16/vil-sette-tak-pa-stonader-for-a-fa-flere-i-jobb/",
+   "ingress": "Høyre legger nå fram tolv forslag i Stortinget for å få flere i arbeid og sikre en mer bærekraftig bruk av velferdsordningene. Bakgrunnen er bekymringsmeldinger fra flere av Høyres ordførere, blant annet i Fredrikstad og Sarpsborg. De slår alarm om kraftig vekst i sosialhjelpsutbetalingene og …",
+   "kilde": "Høyre",
+   "kategori": "Parti",
+   "type": "",
+   "dato": "2026-12-16T12:43:41Z",
+   "viktig": false,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [
+    "Velferd og privatisering"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "30c3cd8ff4e9ea51",
+   "tittel": "ESMA advarer mot å bruke kryptotilbydere uten tillatelse",
+   "lenke": "https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/esma-advarer-mot-a-bruke-kryptotilbydere-uten-tillatelse/",
+   "ingress": "Den europeiske verdipapir- og markedstilsynsmyndigheten (ESMA) advarer forbrukere mot risikoen ved å benytte kryptotilbydere som ikke har nødvendig tillatelse etter EUs regelverk for kryptoeiendeler (MiCA). Du kan bruke Finanstilsynets virksomhetsregister for å sjekke din kryptotilbyder.",
+   "kilde": "Finanstilsynet",
+   "kategori": "Tilsyn",
+   "type": "",
+   "dato": "2026-12-16T11:45:18Z",
+   "viktig": false,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [
+    "EU og EØS"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "f5d2078b06fca13c",
+   "tittel": "Forslag til endring av forskrift om sikring av havner og forskrift om sikring av havneanlegg – høring",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/forslag-til-endring-av-forskrift-om-sikring-av-havner-og-forskrift-om-sikring-av-havneanlegg-horing/id3196565/",
+   "ingress": "Nærings- og fiskeridepartementet sender med dette forslag til endring av forskrift om sikring av havner og forskrift om sikring av havneanlegg på høring. Forslaget gjelder regler om å stille krav om uttømmende og utvidet politiattest for personer som utfører oppgaver av betydning for sikringen av …",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Dokument",
+   "dato": "2026-12-16T11:08:23Z",
+   "viktig": false,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "489eeeb0e1b7a3a2",
+   "tittel": "Regjeringen foreslår ny lov om investeringskontroll",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/regjeringen-foreslar-ny-lov-om-investeringskontroll/id3197559/",
+   "ingress": "Regjeringen sender i dag forslag til en ny lov om investeringskontroll på høring. Loven skal gi myndighetene mulighet til å kontrollere og eventuelt gripe inn mot utenlandske investeringer som kan true Norges sikkerhet.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-16T11:02:55Z",
+   "viktig": false,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "852dfbe3513c9977",
+   "tittel": "Høring av lov om kontroll med utenlandske investeringer",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/horing-av-lov-om-kontroll-med-utenlandske-investeringer/id3197313/",
+   "ingress": "Nærings- og fiskeridepartementet sender med dette forslag til ny lov om kontroll med utenlandske investeringer på høring. Det foreslåtte regelverket skal gi norske myndigheter mulighet til å kontrollere utenlandske investeringer i norske foretak og å gripe inn når det er nødvendig av hensyn til …",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Høring",
+   "dato": "2026-12-16T11:02:50Z",
+   "viktig": false,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "06fbd0055b1085a2",
+   "tittel": "Høring – NOU 2026: 16 En mer treffsikker bostøtte",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/horing-nou-bostotte/id3197264/",
+   "ingress": "Kommunal- og distriktsdepartementet sender med dette bostøtteutvalgets NOU 2026: 16 En mer treffsikker bostøtte på høring. Bostøtteutvalget har utredet bostøttens rolle og formål som ledd i bolig- og sosialpolitikken i dag og om det er behov for tiltak og endringer i bostøtteordningen eller andre …",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Høring",
+   "dato": "2026-12-16T11:00:28Z",
+   "viktig": false,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [
+    "Bolig"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "43612d624efa57f7",
+   "tittel": "Fiskeri- og havministeren deler ut Ingrid Espelid Hovigs Matkulturpris 2026",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/fiskeri-og-havminister-marianne-sivertsen-nass-deler-ut-ingrid-espelid-hovigs-matkulturpris-2026/id3197490/",
+   "ingress": "Fiskeri- og havminister Marianne Sivertsen Næss deler ut Ingrid Espelid Hovigs Matkulturpris 2026.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-16T10:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "a610dc2c1cf95001",
+   "tittel": "Kontaktinformasjon til herværende utenlandske ambassader",
+   "lenke": "https://www.regjeringen.no/no/dep/ud/dep/diplomatiske-forbindelser-og-protokoll/kontaktinformasjon-til-hervarende-utenlandske-ambassader/id2992382/",
+   "ingress": "Kontaktinformasjon til utenlandske ambassader som er tilstede i Oslo.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-16T09:39:30Z",
+   "viktig": false,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "ff0c801725bc5d05",
+   "tittel": "Kontaktinformasjon til alle utenlandske ambassader",
+   "lenke": "https://www.regjeringen.no/no/dep/ud/dep/diplomatiske-forbindelser-og-protokoll/kontaktinformasjon-til-alle-utenlandske-ambassader/id2992381/",
+   "ingress": "Kontaktinformasjon til alle utenlandske ambassader / diplomatiske representasjoner akkreditert til Norge.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-16T09:38:17Z",
+   "viktig": false,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "b89ff2c2d6afd7d5",
+   "tittel": "NOU 2026: 16 - En mer treffsikker bostøtte",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/nou-2026-16/id3197323/",
+   "ingress": "Bostøtteutvalget ble oppnevnt 19. desember 2025. Utvalget har utredet bostøttens rolle og formål som ledd i bolig- og sosialpolitikken i dag og om det er behov for tiltak og endringer i bostøtteordningen eller andre virkemidler rettet mot lavinntektshusholdninger der boutgiftene er belastende for …",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "NOU",
+   "dato": "2026-12-16T09:30:00Z",
+   "viktig": true,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [
+    "Ulikhet og fordeling",
+    "Bolig"
+   ],
+   "spor": "rapporter"
+  },
+  {
+   "id": "d017e8f64a533177",
+   "tittel": "Utval foreslår ei meir treffsikker bustøtte",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/utval-foreslar-ei-meir-treffsikker-bustotte/id3197443/",
+   "ingress": "Bustøtteutvalet leverte i dag sin rapport til kommunal- og distriktsminister Bjørnar Skjæran. Det foreslår mellom anna ei meir omfattande bustøtteordning, samstundes som det skal lønne seg meir å arbeide.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-16T09:30:00Z",
+   "viktig": false,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [
+    "Arbeid og trygd"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "293724beb713c613",
+   "tittel": "Ny barneomsorgsattest skal gi bedre beskyttelse av barn og unge",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/ny-barneomsorgsattest-skal-gi-bedre-beskyttelse-av-barn-og-unge/id3197497/",
+   "ingress": "Regjeringen sender i dag på høring forslag om å utvide barneomsorgsattesten og enkelte andre politiattester. Den nye barneomsorgsattesten skal gi et mer helhetlig og relevant grunnlag for å vurdere om personer er egnet til å ha omsorg for eller oppgaver knyttet til barn og unge.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-16T09:03:29Z",
+   "viktig": false,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "82257fac4dcbe675",
+   "tittel": "Forenkler og moderniserer byggereglene",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/forenkler-og-moderniserer-byggereglene/id3197425/",
+   "ingress": "Nå sender Direktoratet for byggkvalitet (DiBK) forslag til forenklinger og lempelser for flere krav i byggteknisk forskrift (TEK 17) på høring. Dette er et av grepene til regjeringen for å få fart på boligbyggingen.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-16T09:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [
+    "Bolig"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "e55faa1766d91245",
+   "tittel": "Høring – Utvidelse av innholdet i barneomsorgsattesten etter politiregisterloven § 39 og politiattester etter helse- og omsorgstjenesteloven § 5-4 m.m.",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/horing-utvidelse-av-innholdet-i-barneomsorgsattesten-etter-politiregisterloven-39-og-politiattester-etter-helse-og-omsorgstjenesteloven-5-4-m.m/id3197485/",
+   "ingress": "Justis- og beredskapsdepartementet sender med dette på høring forslag til utvidelse av hvilke lovbrudd som skal anmerkes på barneomsorgsattester og på politiattester som kreves av personer som utfører kommunale helse- og omsorgstjenester.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Høring",
+   "dato": "2026-12-16T08:59:20Z",
+   "viktig": false,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "60b58e2243fe19c8",
+   "tittel": "Regjeringen mottok BPA-innstilling fra ekspertutvalg",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/regjeringen-mottok-bpa-innstilling-fra-ekspertutvalg/id3197488/",
+   "ingress": "Utvalget fikk i 2025 i oppdrag å vurdere hvordan brukerstyrt personlig assistanse (BPA) kan innrettes for å bidra til likestilling, likeverd og samfunnsdeltakelse.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-16T08:30:00Z",
+   "viktig": false,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "eb2b527a5c1996c6",
+   "tittel": "BPA – et likestillingsverktøy",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/bpa/id3197224/",
+   "ingress": "Regjeringen satte 13. oktober 2025 ned et ekspertutvalg om brukerstyrt personlig assistanse (BPA). Utvalget skulle foreslå hvordan BPA kan reguleres, utformes og organiseres for å fremme likestilling, likeverd og samfunnsdeltakelse, samtidig som ordningen ivaretar brukere og assistenter og er …",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Dokument",
+   "dato": "2026-12-16T08:30:00Z",
+   "viktig": false,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
   {
    "id": "e2df216703331128",
    "tittel": "Nå innføres kjønnsnøytrale kvoter i høyere utdanning",
@@ -129,6 +499,90 @@
    "dato": "2026-12-16T05:00:00Z",
    "viktig": false,
    "funnet": "2026-12-16T08:01:53Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "8f56f3c2b52c9734",
+   "tittel": "Regjeringen gir 103 millioner kroner til sju forskningsprosjekter om kvinnehelse",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/regjeringen-gir-103-millioner-kroner-til-sju-forskningsprosjekter-om-kvinnehelse/id3196592/",
+   "ingress": "Prosjektene skal bidra med ny kunnskap om kvinners helse gjennom hele livsløpet, med særlig vekt på plager i overgangsalder.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-16T05:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "80b8aa6fb69cd17e",
+   "tittel": "Dokument 8:82 S (2026-2027) (Midlertidig)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-082s/",
+   "ingress": "Representantforslag fra stortingsrepresentantene Geir Inge Lien, Bengt Fasteraune og Trygve Slagsvold Vedum om hastetiltak for togkapasiteten",
+   "kilde": "Stortinget – representantforslag",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-16T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "794e4007dd2000d3",
+   "tittel": "Dokument 8:81 S (2026-2027) (Midlertidig)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-081s/",
+   "ingress": "Representantforslag fra stortingsrepresentantene Bård Hoksrud, Liv Gustavsen, May Helen Hetland Ervik, Ingunn Skogmo-Nordvang, Frank Edvard Sve, Erlend Wiborg, Morgan Langfeldt, Jon Engen-Helgheim, Tom Staahle og Julia Brännström Nordtug om å sikre togpendlerne tog fremfor buss for tog",
+   "kilde": "Stortinget – representantforslag",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-16T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "f54d4bb543fee4a9",
+   "tittel": "Dokument 8:85 S (2026-2027) (Midlertidig)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-085s/",
+   "ingress": "Representantforslag fra stortingsrepresentantene Julie E. Stuestøl, Ingrid Liland, Marius Langballe Dalin, Grunde Almeland og Guri Melby om en mer uavhengig prosess for valg av medlemmer til Den Norske Nobelkomite",
+   "kilde": "Stortinget – representantforslag",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-16T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "ec1616c900f196a2",
+   "tittel": "Dokument 8:84 S (2026-2027) (Midlertidig)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-084s/",
+   "ingress": "Representantforslag fra stortingsrepresentantene Bård Hoksrud, Frank Edvard Sve, May Helen Hetland Ervik, Liv Gustavsen og Ingunn Skogmo-Nordvang om trygge veier for alle trafikanter",
+   "kilde": "Stortinget – representantforslag",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-16T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-16T18:54:58Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "51b6b4f6e8ca99a7",
+   "tittel": "Dokument 8:83 S (2026-2027) (Midlertidig)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-083s/",
+   "ingress": "Representantforslag fra stortingsrepresentantene Anna Molberg, Amalie Gunnufsen, Tage Pettersen, Erlend Svardal Bøe og Haagen Poppe om å sikre at integrering fører til arbeid, ikke stønadsavhengighet",
+   "kilde": "Stortinget – representantforslag",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-16T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-16T18:54:58Z",
    "temaer": [],
    "spor": "lopende"
   },
@@ -16585,20 +17039,6 @@
    "temaer": [],
    "dokument": "Dokument 8:313 S (2025-2026)",
    "spor": "lopende"
-  },
-  {
-   "id": "d55eb90b8ffccd29",
-   "tittel": "Arild Hermstad behandles for alvorlig sykdom",
-   "lenke": "https://mdg.no/politikk/aktuelt/nyhet/arild-syk",
-   "ingress": "MDGs partileder har fått en alvorlig kreftdiagnose, men får behandling i verdensklasse.",
-   "kilde": "MDG",
-   "kategori": "Parti",
-   "type": "",
-   "dato": "2026-06-19T10:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-22T02:12:09Z",
-   "temaer": [],
-   "spor": "lopende"
   }
  ],
  "kalender": [
@@ -16654,14 +17094,14 @@
   },
   {
    "dato": "2026-12-21",
-   "tittel": "Trafikkulykker med personskade, Tall for november 2026",
-   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
+   "tittel": "Internasjonale reservar og valutalikviditet, Tall for november 2026",
+   "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
    "temaer": []
   },
   {
    "dato": "2026-12-21",
-   "tittel": "Internasjonale reservar og valutalikviditet, Tall for november 2026",
-   "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
+   "tittel": "Trafikkulykker med personskade, Tall for november 2026",
+   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
    "temaer": []
   },
   {
@@ -16708,6 +17148,12 @@
   },
   {
    "dato": "2026-12-23",
+   "tittel": "Eksport av laks, Tall for uke 51 2026",
+   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
+   "temaer": []
+  },
+  {
+   "dato": "2026-12-23",
    "tittel": "Kredittindikator, Tall for november 2026",
    "lenke": "https://www.ssb.no/bank-og-finansmarked/finansielle-indikatorer/statistikk/kredittindikator",
    "temaer": []
@@ -16722,6 +17168,18 @@
    "dato": "2026-12-29",
    "tittel": "Varehandelsindeksen, Tall for november 2026",
    "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/varehandel/statistikk/varehandelsindeksen",
+   "temaer": []
+  },
+  {
+   "dato": "2026-12-30",
+   "tittel": "Eksport av laks, Tall for uke 52 2026",
+   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-06",
+   "tittel": "Eksport av laks, Tall for uke 53 2026",
+   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
    "temaer": []
   },
   {
@@ -16758,6 +17216,12 @@
   },
   {
    "dato": "2027-01-08",
+   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
+   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-08",
    "tittel": "Omsetningsindeks for tjenester, Tall for november 2026",
    "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/omsetningsindeks-for-tjenester",
    "temaer": []
@@ -16766,12 +17230,6 @@
    "dato": "2027-01-08",
    "tittel": "Produksjonsindeks for tjenester, Tall for november 2026",
    "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/produksjonsindeks-for-tjenester",
-   "temaer": []
-  },
-  {
-   "dato": "2027-01-08",
-   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
-   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
    "temaer": []
   },
   {
@@ -16828,6 +17286,12 @@
    "dato": "2027-01-12",
    "tittel": "Bedrifter, Tall for 2027",
    "lenke": "https://www.ssb.no/virksomheter-foretak-og-regnskap/virksomheter-og-foretak/statistikk/virksomheter",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-13",
+   "tittel": "Eksport av laks, Tall for uke 1 2027",
+   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
    "temaer": []
   },
   {
@@ -17031,8 +17495,8 @@
   },
   {
    "navn": "NBER working papers",
-   "ok": false,
-   "feil": "HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x7acfe3a5ff20>, 'Co"
+   "ok": true,
+   "feil": null
   },
   {
    "navn": "EU Tax Observatory",

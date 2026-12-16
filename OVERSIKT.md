@@ -1,9 +1,10 @@
 # Kildeovervåkning
 
-_Sist oppdatert 16.12.2026 kl. 09:06. Viser de siste 14 dagene (418 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 16.12.2026 kl. 19:55. Viser de siste 14 dagene (422 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
+- **[NOU 2026: 16 - En mer treffsikker bostøtte](https://www.regjeringen.no/no/dokumenter/nou-2026-16/id3197323/)** – NOU, 16.12
 - **[25 milliarder til CO₂-fangst og -lagring: Arbeidet med å sikre gevinster bør styrkes](https://kommunikasjon.ntb.no/pressemelding/19177030/25-milliarder-til-co-fangst-og-lagring-arbeidet-med-a-sikre-gevinster-bor-styrkes?lang=no)** – Riksrevisjonen, 15.12
 - **[Prop. 39 L (2026–2027) - Endringer i jordlova og skogbrukslova (omdisponering fra skog til innmarksbeite, overtredelsesgebyr mv.)](https://www.regjeringen.no/no/dokumenter/prop.-39-l-20262027/id3196539/)** – Proposisjon, 11.12
 - **[Prop. 35 L (2026–2027) - Endringer i plan- og bygningsloven (tidsfrister i byggesaker)](https://www.regjeringen.no/no/dokumenter/prop.-35-l-20262027/id3196494/)** – Proposisjon, 11.12
@@ -32,6 +33,31 @@ _Sist oppdatert 16.12.2026 kl. 09:06. Viser de siste 14 dagene (418 saker). ★ 
 
 ### Onsdag 16. desember
 
+- [Endringer i lov om helligdager og helligdagsfred (unntak for kinoforestillinger)](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200585) — Stortinget – høringer i komiteene
+- [Representantforslag om å redde Amandaprisen](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200573) — Stortinget – høringer i komiteene
+- [Public Paid Leave and Private Benefits: Evidence on Crowd-Out and Welfare -- by Johanna Catherine Maclean, Stefan Pichler, Nicolas R. Ziebarth](https://www.nber.org/papers/w36115) — NBER working papers
+- [In Heels and Backwards: The Economic Cost of Women Doing More for Less -- by David Autor, Simen Markussen, Martin Nybom, Pascual Restrepo, Knut Røed, Anna M. Salomons](https://www.nber.org/papers/w36123) — NBER working papers
+- [Geographic Funding Risk and Market Power in Deposit Markets -- by Juan Martin Morelli, Matias Moretti, Venky Venkateswaran](https://www.nber.org/papers/w36126) — NBER working papers · _Markedsmakt og konkurranse_
+- [Oppfølging av Sparebankutvalget: Regjeringen vil bevare sparebanktradisjonen](https://www.regjeringen.no/no/aktuelt/regjeringen-vil-bevare-sparebanktradisjonen/id3197588/) — Regjeringen · _EU og EØS_
+- [Pressetilgjengelighet: Finansministeren vil redegjøre for det videre arbeidet med oppfølgingen av Sparebankutvalgets utredning](https://www.regjeringen.no/no/aktuelt/finansministeren-vil-redegjore-for-det-videre-arbeidet-med-oppfolgingen-av-sparebankutvalgets-utredning/id3197569/) — Regjeringen
+- [Rekordstor auke i fangvekstar](https://www.regjeringen.no/no/aktuelt/rekordstor-auke-i-fangvekstar/id3196634/) — Regjeringen
+- [Finanstilsynet advarer mot tjenester fra Christiania Bank og Kreditkasse ASA](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/finanstilsynet-advarer-mot-tjenester-fra-christiania-bank-og-kreditkasse-asa/) — Finanstilsynet
+- [Vil sette tak på stønader for å få flere i jobb](https://hoyre.no/2026/12/16/vil-sette-tak-pa-stonader-for-a-fa-flere-i-jobb/) — Høyre · _Velferd og privatisering_
+- [ESMA advarer mot å bruke kryptotilbydere uten tillatelse](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/esma-advarer-mot-a-bruke-kryptotilbydere-uten-tillatelse/) — Finanstilsynet · _EU og EØS_
+- [Forslag til endring av forskrift om sikring av havner og forskrift om sikring av havneanlegg – høring](https://www.regjeringen.no/no/dokumenter/forslag-til-endring-av-forskrift-om-sikring-av-havner-og-forskrift-om-sikring-av-havneanlegg-horing/id3196565/) — Regjeringen · Dokument
+- [Regjeringen foreslår ny lov om investeringskontroll](https://www.regjeringen.no/no/aktuelt/regjeringen-foreslar-ny-lov-om-investeringskontroll/id3197559/) — Regjeringen
+- [Høring av lov om kontroll med utenlandske investeringer](https://www.regjeringen.no/no/dokumenter/horing-av-lov-om-kontroll-med-utenlandske-investeringer/id3197313/) — Regjeringen · Høring
+- [Høring – NOU 2026: 16 En mer treffsikker bostøtte](https://www.regjeringen.no/no/dokumenter/horing-nou-bostotte/id3197264/) — Regjeringen · Høring · _Bolig_
+- [Fiskeri- og havministeren deler ut Ingrid Espelid Hovigs Matkulturpris 2026](https://www.regjeringen.no/no/aktuelt/fiskeri-og-havminister-marianne-sivertsen-nass-deler-ut-ingrid-espelid-hovigs-matkulturpris-2026/id3197490/) — Regjeringen
+- [Kontaktinformasjon til herværende utenlandske ambassader](https://www.regjeringen.no/no/dep/ud/dep/diplomatiske-forbindelser-og-protokoll/kontaktinformasjon-til-hervarende-utenlandske-ambassader/id2992382/) — Regjeringen
+- [Kontaktinformasjon til alle utenlandske ambassader](https://www.regjeringen.no/no/dep/ud/dep/diplomatiske-forbindelser-og-protokoll/kontaktinformasjon-til-alle-utenlandske-ambassader/id2992381/) — Regjeringen
+- ★ [NOU 2026: 16 - En mer treffsikker bostøtte](https://www.regjeringen.no/no/dokumenter/nou-2026-16/id3197323/) — Regjeringen · NOU · _Ulikhet og fordeling, Bolig_
+- [Utval foreslår ei meir treffsikker bustøtte](https://www.regjeringen.no/no/aktuelt/utval-foreslar-ei-meir-treffsikker-bustotte/id3197443/) — Regjeringen · _Arbeid og trygd_
+- [Ny barneomsorgsattest skal gi bedre beskyttelse av barn og unge](https://www.regjeringen.no/no/aktuelt/ny-barneomsorgsattest-skal-gi-bedre-beskyttelse-av-barn-og-unge/id3197497/) — Regjeringen
+- [Forenkler og moderniserer byggereglene](https://www.regjeringen.no/no/aktuelt/forenkler-og-moderniserer-byggereglene/id3197425/) — Regjeringen · _Bolig_
+- [Høring – Utvidelse av innholdet i barneomsorgsattesten etter politiregisterloven § 39 og politiattester etter helse- og omsorgstjenesteloven § 5-4 m.m.](https://www.regjeringen.no/no/dokumenter/horing-utvidelse-av-innholdet-i-barneomsorgsattesten-etter-politiregisterloven-39-og-politiattester-etter-helse-og-omsorgstjenesteloven-5-4-m.m/id3197485/) — Regjeringen · Høring
+- [Regjeringen mottok BPA-innstilling fra ekspertutvalg](https://www.regjeringen.no/no/aktuelt/regjeringen-mottok-bpa-innstilling-fra-ekspertutvalg/id3197488/) — Regjeringen
+- [BPA – et likestillingsverktøy](https://www.regjeringen.no/no/dokumenter/bpa/id3197224/) — Regjeringen · Dokument
 - [Nå innføres kjønnsnøytrale kvoter i høyere utdanning](https://www.regjeringen.no/no/aktuelt/na-innfores-kjonnsnoytrale-kvoter-i-hoyere-utdanning/id3197437/) — Regjeringen
 - [Ukrainske flyktninger i jobb etter endt introduksjonsprogram: Halvparten jobber fulltid](https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/arbeidsmarkedsstatus-for-ukrainske-flyktninger-etter-endt-introduksjonsprogram) — SSB · _Arbeid og trygd_
 - [Stadig økende bruk av ulike kulturtilbud i 2025](https://www.ssb.no/kultur-og-fritid/kultur/artikler/stadig-okende-bruk-av-ulike-kulturtilbud-i-2025) — SSB
@@ -41,6 +67,12 @@ _Sist oppdatert 16.12.2026 kl. 09:06. Viser de siste 14 dagene (418 saker). ★ 
 - [Aktivitet i sentrumssoner](https://www.ssb.no/natur-og-miljo/areal/statistikk/aktivitet-i-sentrumssoner) — SSB
 - [Vil undersøke korrupsjonsrisikoen i offentlege anskaffingar](https://www.regjeringen.no/no/aktuelt/vil-undersoke-korrupsjonsrisikoen-i-offentlege-anskaffingar/id3197484/) — Regjeringen
 - [Regjeringen gir 103 millioner kroner til syv forskningsprosjekter om kvinnehelse](https://www.regjeringen.no/no/aktuelt/regjeringen-gir-103-millioner-kroner-til-syv-forskningsprosjekter-om-kvinnehelse/id3196592/) — Regjeringen
+- [Regjeringen gir 103 millioner kroner til sju forskningsprosjekter om kvinnehelse](https://www.regjeringen.no/no/aktuelt/regjeringen-gir-103-millioner-kroner-til-sju-forskningsprosjekter-om-kvinnehelse/id3196592/) — Regjeringen
+- [Dokument 8:82 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-082s/) — Stortinget – representantforslag
+- [Dokument 8:81 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-081s/) — Stortinget – representantforslag
+- [Dokument 8:85 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-085s/) — Stortinget – representantforslag
+- [Dokument 8:84 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-084s/) — Stortinget – representantforslag
+- [Dokument 8:83 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-083s/) — Stortinget – representantforslag
 
 ### Tirsdag 15. desember
 
@@ -457,38 +489,7 @@ _Sist oppdatert 16.12.2026 kl. 09:06. Viser de siste 14 dagene (418 saker). ★ 
 - [Lovvedtak om endringer i verdipapirfondloven (adgang til å inngå inntektsdelingsavtaler)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-004/) — Stortinget – lovvedtak · Lovvedtak 4
 - [Lovvedtak om endringer i utlendingsloven (familiegjenforening med barn m.m.)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-003/) — Stortinget – lovvedtak · Lovvedtak 3
 
-### Onsdag 2. desember
-
-- [Sarpsborg kommune - innsigelse til detaljregulering for Kvartal 54 og 55A (Sefa)](https://www.regjeringen.no/no/dokumenter/sarpsborg-kommune-innsigelse-til-detaljregulering-for-kvartal-54-og-55a-sefa/id3195532/) — Regjeringen · Dokument · _Bolig_
-- [Godkjenner boliger i Sarpsborg](https://www.regjeringen.no/no/aktuelt/godkjenner-boliger-i-sarpsborg/id3195395/) — Regjeringen · _Bolig_
-- [Mer penger til sykehusene](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqOVNuaHpZOENFalNqZy1ENFRPMnFSdzdqUlU3UXQySkM4ZGg1dW82UllZVm5vdy15bVNmcjBpcXFTX0VQUFFoREF4bFFWYUVDVXZKODJJVGhPZlBTSXotSnhR?oc=5) — FrP
-- [Presseinvitasjon: Lansering av handlingsplan for digital omstilling i offentleg sektor](https://www.regjeringen.no/no/aktuelt/lansering-av-handlingsplan-for-digital-omstilling-i-offentleg-sektor/id3195588/) — Regjeringen
-- [Høyres ti grep for å få jernbanen på rett spor](https://hoyre.no/2026/12/02/hoyres-ti-grep-for-a-fa-jernbanen-pa-rett-spor/) — Høyre
-- [Norge gir 1,4 milliarder kroner i humanitær støtte til Ukraina](https://www.regjeringen.no/no/aktuelt/norge-gir-14-milliarder-kroner-i-humanitar-stotte-til-ukraina/id3195580/) — Regjeringen · _Energi og strøm_
-- [Statsråden møtte studenter fra hele landet](https://www.regjeringen.no/no/aktuelt/statsraden-motte-studenter-fra-hele-landet/id3195535/) — Regjeringen
-- [Unemployment by sex and age - monthly data (UNE_RT_M)](https://ec.europa.eu/eurostat/databrowser/product/page/UNE_RT_M) — Eurostat · Oppdaterte data · _Arbeid og trygd_
-- [Andrine Skodvin](https://www.regjeringen.no/no/dep/hod/jobb-i-hod/ansatteintervju/andrine-skodvin/id3081656/) — Regjeringen
-- [Nye handelsmoglegheiter i Brasil](https://www.regjeringen.no/no/aktuelt/nye-handelsmoglegheiter-i-brasil/id3195506/) — Regjeringen
-- [Høring - endringer i jernbaneloven m.fl. (sikkerhetsbestemmelser)](https://www.regjeringen.no/no/dokumenter/horing-endringer-i-jernbaneloven-m.fl.-sikkerhetsbestemmelser/id3195315/) — Regjeringen · Høring
-- [Vil styrke jernbanesikkerheten](https://www.regjeringen.no/no/aktuelt/vil-styrke-jernbanesikkerheten/id3195457/) — Regjeringen
-- [79 millioner kroner til forskning for et mer datadrevet forsvar](https://www.regjeringen.no/no/aktuelt/79-millioner-kroner-til-forskning-for-et-mer-datadrevet-forsvar/id3195485/) — Regjeringen
-- [Ein likestillingspolitikk i takt med tida. Likestilling for gutar og menn](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200538) — Stortinget – høringer i komiteene
-- [Representantforslag om å la kommunene selv regulere konsum av alkohol på offentlig sted](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200531) — Stortinget – høringer i komiteene
-- [Representantforslag om strengere regulering av kosmetiske inngrep og injeksjoner](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200532) — Stortinget – høringer i komiteene
-- [Representantforslag om styrket vern, tydeligere ansvar og én vei inn for pårørende](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200556) — Stortinget – høringer i komiteene
-- [Representantforslag om bedre kontroll og regulering av kosmetiske klinikker](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200554) — Stortinget – høringer i komiteene
-- [Representantforslag om at Norge skal bli det sjette landet i Europas nye retursamarbeid](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200526) — Stortinget – høringer i komiteene
-- [Representantforslag om å bygge 30 000 boliger for førstegangsetablerere](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200527) — Stortinget – høringer i komiteene · _Bolig_
-- [Representantforslag om en slankere og mer effektiv stat](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200512) — Stortinget – høringer i komiteene
-- [Endringer i arbeids- og velferdsforvaltningsloven (behandlingsansvar i arbeids- og velferdsforvaltningen)](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200558) — Stortinget – høringer i komiteene · _Velferd og privatisering_
-- [Representantforslag om å styrke nasjonal kapasitet til å oppdage og stanse uautorisert droneaktivitet](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200521) — Stortinget – høringer i komiteene
-- [Høyring i Europakommisjonen om revidert melding om offentleg støtte i form av garantiar](https://www.regjeringen.no/no/aktuelt/hoyring-i-europakommisjonen-om-ny-melding-om-offentleg-stotte-i-form-av-garantiar/id3195489/) — Regjeringen
-- [Noreg og Grønland einige om fiskerisamarbeid og kvotebytte for 2027](https://www.regjeringen.no/no/aktuelt/noreg-og-gronland-einige-om-fiskerisamarbeid-og-kvotebytte-for-2027/id3195486/) — Regjeringen
-- [Nye krav til måling og avregning av naturgass](https://www.regjeringen.no/no/aktuelt/nye-krav-til-maling-og-avregning-av-naturgass/id3195391/) — Regjeringen · _Energi og strøm_
-- [FrP foreslår Kenneth Svendsen til Nobelkomiteen](https://news.google.com/rss/articles/CBMif0FVX3lxTFBUbzlydzBCYjF5UHh0OGFXVW12a2E3QTFIcks2V2d2RGxhaFVKajdqWmtFZ0lBaExFX01pWWJRSGtKbk9sMzhvTUhXaTRyWUZRYmRrb1V6ZWduRXlEX2tMU296MkE3OEQ2WUxNMlN1OGdhWDQ4SzhQeGdBWDNtMUk?oc=5) — FrP
-
 ## Status for kildene
 
 Disse kildene feilet ved siste kjøring:
 - ⚠️ **Venstre**: klarte ikke å lese strømmen (<unknown>:8:490: not well-formed (invalid token))
-- ⚠️ **NBER working papers**: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x7acfe3a5ff20>, 'Co
