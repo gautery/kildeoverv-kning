@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 15.12.2026 kl. 17:48. Viser de siste 14 dagene (419 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 16.12.2026 kl. 09:06. Viser de siste 14 dagene (418 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -24,12 +24,28 @@ _Sist oppdatert 15.12.2026 kl. 17:48. Viser de siste 14 dagene (419 saker). ★ 
 - **22.12** – [Skatt for personer, Tall for 2025](https://www.ssb.no/inntekt-og-forbruk/skatt-for-personer/statistikk/skatt-for-personer) · _Skatt_
 - **06.01** – [Digitalisering og IKT i offentlig sektor, Tall for 2026](https://www.ssb.no/teknologi-og-innovasjon/informasjons-og-kommunikasjonsteknologi-ikt/statistikk/digitalisering-og-ikt-i-offentlig-sektor) · _Offentlige finanser_
 - **11.01** – [Prisindeks for brukte boliger, Tall for 4. kvartal 2026](https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger) · _Bolig_
+- **15.01** – [Skatterekneskap, Tall for desember 2026](https://www.ssb.no/offentlig-sektor/skatteregnskap/statistikk/skatterekneskap) · _Skatt_
+- **15.01** – [Inntekt og formue for husholdninger, Tall for 2025](https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger) · _Ulikhet og fordeling_
 
 ## Alt nytt, dag for dag
 
 
+### Onsdag 16. desember
+
+- [Nå innføres kjønnsnøytrale kvoter i høyere utdanning](https://www.regjeringen.no/no/aktuelt/na-innfores-kjonnsnoytrale-kvoter-i-hoyere-utdanning/id3197437/) — Regjeringen
+- [Ukrainske flyktninger i jobb etter endt introduksjonsprogram: Halvparten jobber fulltid](https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/arbeidsmarkedsstatus-for-ukrainske-flyktninger-etter-endt-introduksjonsprogram) — SSB · _Arbeid og trygd_
+- [Stadig økende bruk av ulike kulturtilbud i 2025](https://www.ssb.no/kultur-og-fritid/kultur/artikler/stadig-okende-bruk-av-ulike-kulturtilbud-i-2025) — SSB
+- [MALT. Teknisk dokumentasjon](https://www.ssb.no/offentlig-sektor/offentlig-forvaltning/artikler/malt.teknisk-dokumentasjon) — SSB
+- [Et nytt rammeverk for strukturell analyse av kointegrerte systemer med en anvendelse på inflasjonsdynamikk](https://www.ssb.no/priser-og-prisindekser/konsumpriser/artikler/et-nytt-rammeverk-for-strukturell-analyse-av-kointegrerte-systemer-med-en-anvendelse-pa-inflasjonsdynamikk) — SSB
+- [Energibruk i transport: målsetninger, utvikling og ladebehov](https://www.ssb.no/transport-og-reiseliv/landtransport/artikler/energibruk-i-transport-malsetninger-utvikling-og-ladebehov) — SSB · _Energi og strøm_
+- [Aktivitet i sentrumssoner](https://www.ssb.no/natur-og-miljo/areal/statistikk/aktivitet-i-sentrumssoner) — SSB
+- [Vil undersøke korrupsjonsrisikoen i offentlege anskaffingar](https://www.regjeringen.no/no/aktuelt/vil-undersoke-korrupsjonsrisikoen-i-offentlege-anskaffingar/id3197484/) — Regjeringen
+- [Regjeringen gir 103 millioner kroner til syv forskningsprosjekter om kvinnehelse](https://www.regjeringen.no/no/aktuelt/regjeringen-gir-103-millioner-kroner-til-syv-forskningsprosjekter-om-kvinnehelse/id3196592/) — Regjeringen
+
 ### Tirsdag 15. desember
 
+- [G20-toppmøtet: Viktig for å fremme norske interesser](https://www.regjeringen.no/no/aktuelt/g20-toppmotet-viktig-for-a-fremme-norske-interesser/id3197471/) — Regjeringen · _Energi og strøm_
+- [Oppdatert veiledning om vurdering av risiko og kapitalbehov (SREP)](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/oppdatert-veiledning-om-vurdering-av-risiko-og-kapitalbehov-srep/) — Finanstilsynet
 - [Representantforslag om ei styrking av praktisk-estetiske fag for at fleire elevar skal kunna oppleva meistring](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200578) — Stortinget – høringer i komiteene
 - [Representantforslag om lovfestet rett til barnehageplass for barn født i desember](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200575) — Stortinget – høringer i komiteene · _Velferd og privatisering_
 - [Representantforslag om tid og omsorg til barselkvinnene](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200581) — Stortinget – høringer i komiteene
@@ -92,6 +108,8 @@ _Sist oppdatert 15.12.2026 kl. 17:48. Viser de siste 14 dagene (419 saker). ★ 
 - [Lovvedtak om endringer i barnehageloven](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-022/) — Stortinget – lovvedtak · Lovvedtak 22 · _Velferd og privatisering_
 - [Lovvedtak om endringer i merverdiavgiftskompensasjonsloven](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-021/) — Stortinget – lovvedtak · Lovvedtak 21 · _Skatt_
 - [Lovvedtak om endringer i skatteloven](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-020/) — Stortinget – lovvedtak · Lovvedtak 20 · _Skatt_
+- [Innst. 117 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-117s/) — Stortinget – innstillinger · _Velferd og privatisering_
+- [Innst. 116 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-116s/) — Stortinget – innstillinger
 
 ### Mandag 14. desember
 
@@ -468,26 +486,9 @@ _Sist oppdatert 15.12.2026 kl. 17:48. Viser de siste 14 dagene (419 saker). ★ 
 - [Noreg og Grønland einige om fiskerisamarbeid og kvotebytte for 2027](https://www.regjeringen.no/no/aktuelt/noreg-og-gronland-einige-om-fiskerisamarbeid-og-kvotebytte-for-2027/id3195486/) — Regjeringen
 - [Nye krav til måling og avregning av naturgass](https://www.regjeringen.no/no/aktuelt/nye-krav-til-maling-og-avregning-av-naturgass/id3195391/) — Regjeringen · _Energi og strøm_
 - [FrP foreslår Kenneth Svendsen til Nobelkomiteen](https://news.google.com/rss/articles/CBMif0FVX3lxTFBUbzlydzBCYjF5UHh0OGFXVW12a2E3QTFIcks2V2d2RGxhaFVKajdqWmtFZ0lBaExFX01pWWJRSGtKbk9sMzhvTUhXaTRyWUZRYmRrb1V6ZWduRXlEX2tMU296MkE3OEQ2WUxNMlN1OGdhWDQ4SzhQeGdBWDNtMUk?oc=5) — FrP
-- [Tematilsyn om etterlevelse av hvitvaskingsregelverket](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/tematilsyn-om-etterlevelse-av-hvitvaskingsregelverket/) — Finanstilsynet
-- [Høgaste overskot sidan 2022](https://www.ssb.no/utenriksokonomi/utenriksregnskap/statistikk/utenriksregnskap/artikler/hogaste-overskot-sidan-2022) — SSB
-- [Lavere overskudd på tjenestebalansen](https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utanrikshandel-med-tenester/artikler/lavere-overskudd-pa-tjenestebalansen) — SSB
-- [Utslipp fra norsk økonomisk aktivitet](https://www.ssb.no/natur-og-miljo/miljoregnskap/statistikk/utslipp-fra-norsk-okonomisk-aktivitet) — SSB
-- [Utenriksregnskap](https://www.ssb.no/utenriksokonomi/utenriksregnskap/statistikk/utenriksregnskap) — SSB
-- [Utanrikshandel med tenester](https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utanrikshandel-med-tenester) — SSB
-- [Alkoholomsetning](https://www.ssb.no/varehandel-og-tjenesteyting/varehandel/statistikk/alkoholomsetning) — SSB
-- [Noreg styrkjer innsatsen for fred i Colombia med 10 millionar kroner](https://www.regjeringen.no/no/aktuelt/noreg-styrkjer-innsatsen-for-fred-i-colombia-med-10-millionar-kroner/id3195468/) — Regjeringen · _Offentlige finanser_
-- [Dokument 8:66 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-066s/) — Stortinget – representantforslag
-- [Innstilling fra Stortingets presidentskap om Representantforslag fra stortingsrepresentantene Hege Bae Nyholt, Marie Sneve Martinussen, Seher Aydar og Mímir Kristjánsson om å avskaffe urimelige representantytelser](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-106s/) — Stortinget – innstillinger · Innst. 106 S
-- [Innstilling fra Stortingets presidentskap om oppnevning av riksvalgstyre for perioden 1. januar 2027 til 31. desember 2030](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-105s/) — Stortinget – innstillinger · Innst. 105 S
-- [Innstilling fra Stortingets presidentskap om oppnevning av vikar for sivilombudet](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-104s/) — Stortinget – innstillinger · Innst. 104 S
-
-### Tirsdag 1. desember
-
-- [Statsministerens tale i forbindelse med grunnsteinnedleggelse for nye omsorgsboliger på Nyli](https://www.regjeringen.no/no/aktuelt/statsministerens-tale-i-forbindelse-med-grunnsteinnedleggelse-for-nye-omsorgsboliger-pa-nyli-i-arendal/id3195476/) — Regjeringen · _Bolig_
-- [FrP får gjennomslag for halverte bompenger på E39](https://news.google.com/rss/articles/CBMiggFBVV95cUxPcDJjUlVkNHBFVlljaHRCSXMwczFOY2xKZnJWb1ZtYW9aa2ppOFIxVXp3ZV82eUdrYWpKb2ZFSURfTTNGbTNuVjJMMUFkcmVkREpZRjNDNmdhQ2t1UjhxZUtraEJPNjdMQTNmMXlMeXR3YWtHWXBZcnNmeEtvVFhaY2dR?oc=5) — FrP
 
 ## Status for kildene
 
 Disse kildene feilet ved siste kjøring:
 - ⚠️ **Venstre**: klarte ikke å lese strømmen (<unknown>:8:490: not well-formed (invalid token))
-- ⚠️ **NBER working papers**: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x76770a762600>, 'Co
+- ⚠️ **NBER working papers**: HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x7acfe3a5ff20>, 'Co

@@ -1,7 +1,167 @@
 {
- "oppdatert": "2026-12-15T16:46:00Z",
+ "oppdatert": "2026-12-16T08:01:53Z",
  "utvalgt": [],
  "saker": [
+  {
+   "id": "e2df216703331128",
+   "tittel": "Nå innføres kjønnsnøytrale kvoter i høyere utdanning",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/na-innfores-kjonnsnoytrale-kvoter-i-hoyere-utdanning/id3197437/",
+   "ingress": "Fra opptaket 2027-2028 vil kjønnsnøytrale kvoter erstatte kjønnspoeng i høyere utdanning. Ordningen skal sikre en bedre kjønnsbalanse på utdanninger som er viktige for samfunnet. Alle søknadene for neste studieår er for å øke andelen menn på kvinnedominerte studier.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-16T08:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-16T08:01:53Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "544acb056e24440a",
+   "tittel": "Ukrainske flyktninger i jobb etter endt introduksjonsprogram: Halvparten jobber fulltid",
+   "lenke": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/arbeidsmarkedsstatus-for-ukrainske-flyktninger-etter-endt-introduksjonsprogram",
+   "ingress": "Om lag 65 prosent av flyktningene fra Ukraina var i jobb etter endt introduksjonsprogram, og litt over halvparten av disse jobbet heltid. Tromsø er fremdeles den kommunen med høyest andel lønnstakere blant kommunene med flest bosatte ukrainere.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-16T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-16T08:01:53Z",
+   "temaer": [
+    "Arbeid og trygd"
+   ],
+   "spor": "rapporter"
+  },
+  {
+   "id": "b25fac25028c7dec",
+   "tittel": "Stadig økende bruk av ulike kulturtilbud i 2025",
+   "lenke": "https://www.ssb.no/kultur-og-fritid/kultur/artikler/stadig-okende-bruk-av-ulike-kulturtilbud-i-2025",
+   "ingress": "I 2025 var det en fortsatt vekst i offentlige utgifter til kultur. Det var 92 400 sysselsatte i kulturelle og kreative næringer, som er tilnærmet det samme nivået som året før. Av de ulike kulturtilbudene skiller folkebibliotekene seg ut med en markant økning i besøkstallet sammenlignet med 2024 …",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-16T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-16T08:01:53Z",
+   "temaer": [],
+   "spor": "rapporter"
+  },
+  {
+   "id": "6b3f1218878cb67a",
+   "tittel": "MALT. Teknisk dokumentasjon",
+   "lenke": "https://www.ssb.no/offentlig-sektor/offentlig-forvaltning/artikler/malt.teknisk-dokumentasjon",
+   "ingress": "MALT (MOSART Aggregated Long Term) er et integrert modelløkosystem for langsiktige analyser av offentlige finanser. Modelløkosystemet omfatter Befolkningsframskrivingene, Generasjonsregnskapet, MAKKO, MOSART og Nasjonalregnskapet.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-16T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-16T08:01:53Z",
+   "temaer": [],
+   "spor": "rapporter"
+  },
+  {
+   "id": "83536ba2b82108b4",
+   "tittel": "Et nytt rammeverk for strukturell analyse av kointegrerte systemer med en anvendelse på inflasjonsdynamikk",
+   "lenke": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/artikler/et-nytt-rammeverk-for-strukturell-analyse-av-kointegrerte-systemer-med-en-anvendelse-pa-inflasjonsdynamikk",
+   "ingress": "Hvor mye endringer i valutakursen og i utenlandske priser slår ut i norske konsumpriser, er viktig for utøvelsen av pengepolitikken.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-16T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-16T08:01:53Z",
+   "temaer": [],
+   "spor": "rapporter"
+  },
+  {
+   "id": "60d152e3511b71f9",
+   "tittel": "Energibruk i transport: målsetninger, utvikling og ladebehov",
+   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/artikler/energibruk-i-transport-malsetninger-utvikling-og-ladebehov",
+   "ingress": "Overgangen til strøm og mer bruk av biodrivstoff har bidratt til at forbruk av fossile brensler i veitransport har gått ned med 33 prosent fra 2015 til 2025. I 2025 hadde rundt en av tre personbiler elmotor. For lastebiler går elektrifiseringen noe tregere.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-16T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-16T08:01:53Z",
+   "temaer": [
+    "Energi og strøm"
+   ],
+   "spor": "rapporter"
+  },
+  {
+   "id": "90983b6061e62478",
+   "tittel": "Aktivitet i sentrumssoner",
+   "lenke": "https://www.ssb.no/natur-og-miljo/areal/statistikk/aktivitet-i-sentrumssoner",
+   "ingress": "Statistikken gir tal for tettleik av busette, tilsette og verksemder i områder definert som sentrumssoner.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-16T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-16T08:01:53Z",
+   "temaer": [],
+   "spor": "tall"
+  },
+  {
+   "id": "dd282c100966564e",
+   "tittel": "Vil undersøke korrupsjonsrisikoen i offentlege anskaffingar",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/vil-undersoke-korrupsjonsrisikoen-i-offentlege-anskaffingar/id3197484/",
+   "ingress": "Regjeringa vil få betre kunnskap om kor utsette offentlege anskaffingar er for korrupsjon og kameraderi, og kva tiltak som kan redusere risikoen. No blir det lyst ut eit oppdrag for å vurdere omfanget og foreslå tiltak.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-16T06:43:41Z",
+   "viktig": false,
+   "funnet": "2026-12-16T08:01:53Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "0c51e17091820f2f",
+   "tittel": "Regjeringen gir 103 millioner kroner til syv forskningsprosjekter om kvinnehelse",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/regjeringen-gir-103-millioner-kroner-til-syv-forskningsprosjekter-om-kvinnehelse/id3196592/",
+   "ingress": "Prosjektene skal bidra med ny kunnskap om kvinners helse gjennom hele livsløpet, med særlig vekt på plager i overgangsalder.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-16T05:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-16T08:01:53Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "5055d309f58a87cf",
+   "tittel": "G20-toppmøtet: Viktig for å fremme norske interesser",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/g20-toppmotet-viktig-for-a-fremme-norske-interesser/id3197471/",
+   "ingress": "Statsminister Jonas Gahr Støre har denne uka deltatt på G20-toppmøtet i Miami. Han har blant annet diskutert krigen i Ukraina, tilgang på energi og kontroll med kunstig intelligens med lederne fra de viktigste økonomiene i verden.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-15T20:22:16Z",
+   "viktig": false,
+   "funnet": "2026-12-16T08:01:53Z",
+   "temaer": [
+    "Energi og strøm"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "35e1d8b5299908f6",
+   "tittel": "Oppdatert veiledning om vurdering av risiko og kapitalbehov (SREP)",
+   "lenke": "https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/oppdatert-veiledning-om-vurdering-av-risiko-og-kapitalbehov-srep/",
+   "ingress": "Finanstilsynets veiledning gjelder for banker, holdingforetak i finanskonsern, kredittforetak og finansieringsforetak.",
+   "kilde": "Finanstilsynet",
+   "kategori": "Tilsyn",
+   "type": "",
+   "dato": "2026-12-15T17:28:29Z",
+   "viktig": false,
+   "funnet": "2026-12-16T08:01:53Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
   {
    "id": "24ef2a83fe53016d",
    "tittel": "Representantforslag om ei styrking av praktisk-estetiske fag for at fleire elevar skal kunna oppleva meistring",
@@ -939,6 +1099,36 @@
    "temaer": [
     "Skatt"
    ],
+   "spor": "lopende"
+  },
+  {
+   "id": "1e22f4361def0a73",
+   "tittel": "Innst. 117 S (2026-2027) (Midlertidig)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-117s/",
+   "ingress": "Innstilling fra næringskomiteen om Representantforslag fra stortingsrepresentantene Bengt Rune Strifeldt, Dagfinn Henrik Olsen, Bjørn Larsen og Helge André Njåstad om innføring av rullerende maksimal tillatt biomasse (MTB) for å sikre helårsarbeidsplasser, bidra til bedre miljø og dyrevelferd og …",
+   "kilde": "Stortinget – innstillinger",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-15T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-16T08:01:53Z",
+   "temaer": [
+    "Velferd og privatisering"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "80c7c45fac640aff",
+   "tittel": "Innst. 116 S (2026-2027) (Midlertidig)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-116s/",
+   "ingress": "Innstilling fra samferdselskomiteen om Representantforslag fra stortingsrepresentantene Margit Bye, Oda Indgaard, Marius Langballe Dalin, Frøya Skjold Sjursæther, Lars Lønberg Henriksen og Une Bastholm om en tryggere hverdag for syklister",
+   "kilde": "Stortinget – innstillinger",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-15T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-16T08:01:53Z",
+   "temaer": [],
    "spor": "lopende"
   },
   {
@@ -16409,177 +16599,9 @@
    "funnet": "2026-11-22T02:12:09Z",
    "temaer": [],
    "spor": "lopende"
-  },
-  {
-   "id": "14b96cc2b6b8f80d",
-   "tittel": "Representantforslag om likere strømpriser og et sterkere forbrukervern",
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2025-2026/dok8-202526-324s/",
-   "ingress": "Representantforslag fra stortingsrepresentantene Kari Sofie Bjørnsen, Amalie Gunnufsen, Haagen Poppe, Mahmoud Farahmand og Aleksander Stokkebø om likere strømpriser og et sterkere forbrukervern",
-   "kilde": "Stortinget – representantforslag",
-   "kategori": "Storting",
-   "type": "Dokument 8:324 S",
-   "dato": "2026-06-19T00:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [
-    "Energi og strøm"
-   ],
-   "dokument": "Dokument 8:324 S (2025-2026)",
-   "spor": "lopende"
-  },
-  {
-   "id": "4c26f83136a4ea04",
-   "tittel": "Representantforslag om bedre oppfølging av overlevende og etterlatte etter katastrofer",
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2025-2026/dok8-202526-323s/",
-   "ingress": "Representantforslag fra stortingsrepresentantene Margit Bye, Julie E. Stuestøl og Marius Langballe Dalin om bedre oppfølging av overlevende og etterlatte etter katastrofer",
-   "kilde": "Stortinget – representantforslag",
-   "kategori": "Storting",
-   "type": "Dokument 8:323 S",
-   "dato": "2026-06-19T00:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [],
-   "dokument": "Dokument 8:323 S (2025-2026)",
-   "spor": "lopende"
-  },
-  {
-   "id": "47cfb45388aba179",
-   "tittel": "Representantforslag om et nasjonalt trafikklyssystem for trygge skoleveier",
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2025-2026/dok8-202526-322s/",
-   "ingress": "Representantforslag fra stortingsrepresentantene Oda Indgaard, Siren Julianne Jensen, Marius Langballe Dalin og Frøya Skjold Sjursæther om et nasjonalt trafikklyssystem for trygge skoleveier",
-   "kilde": "Stortinget – representantforslag",
-   "kategori": "Storting",
-   "type": "Dokument 8:322 S",
-   "dato": "2026-06-19T00:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [],
-   "dokument": "Dokument 8:322 S (2025-2026)",
-   "spor": "lopende"
-  },
-  {
-   "id": "12f7d82ddfa9f982",
-   "tittel": "Representantforslag om en nasjonal strategi for datasenterindustrien",
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2025-2026/dok8-202526-321s/",
-   "ingress": "Representantforslag fra stortingsrepresentantene Kari Sofie Bjørnsen, Mahmoud Farahmand, Bård Ludvig Thorheim, Mudassar Kapur, Tage Pettersen og Aleksander Stokkebø om en nasjonal strategi for datasenterindustrien",
-   "kilde": "Stortinget – representantforslag",
-   "kategori": "Storting",
-   "type": "Dokument 8:321 S",
-   "dato": "2026-06-19T00:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [],
-   "dokument": "Dokument 8:321 S (2025-2026)",
-   "spor": "lopende"
-  },
-  {
-   "id": "bff0ab6a816c0d30",
-   "tittel": "Representantforslag om raskere og skånsom utbygging av solenergi",
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2025-2026/dok8-202526-319s/",
-   "ingress": "Representantforslag fra stortingsrepresentantene Kari Sofie Bjørnsen, Erlend Larsen, Mahmoud Farahmand, Margret Hagerup, Erna Solberg og Aleksander Stokkebø om raskere og skånsom utbygging av solenergi",
-   "kilde": "Stortinget – representantforslag",
-   "kategori": "Storting",
-   "type": "Dokument 8:319 S",
-   "dato": "2026-06-19T00:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [
-    "Energi og strøm"
-   ],
-   "dokument": "Dokument 8:319 S (2025-2026)",
-   "spor": "lopende"
-  },
-  {
-   "id": "73bf48bf26c24c44",
-   "tittel": "Representantforslag om digital suverenitet og nasjonal kontroll over digital helseinfrastruktur",
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2025-2026/dok8-202526-317s/",
-   "ingress": "Representantforslag fra stortingsrepresentantene Marthe Hammer, Ingrid Fiskaa, Kathy Lie og Anne Lise Gjerstad Fredlund om digital suverenitet og nasjonal kontroll over digital helseinfrastruktur",
-   "kilde": "Stortinget – representantforslag",
-   "kategori": "Storting",
-   "type": "Dokument 8:317 S",
-   "dato": "2026-06-19T00:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [],
-   "dokument": "Dokument 8:317 S (2025-2026)",
-   "spor": "lopende"
-  },
-  {
-   "id": "62972f598b83a57e",
-   "tittel": "Representantforslag om å tillate digitale lotterier for frivillige organisasjoner og idrettslag",
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2025-2026/dok8-202526-316s/",
-   "ingress": "Representantforslag fra stortingsrepresentantene Silje Hjemdal, Liv Gustavsen og Morgan Langfeldt om å tillate digitale lotterier for frivillige organisasjoner og idrettslag",
-   "kilde": "Stortinget – representantforslag",
-   "kategori": "Storting",
-   "type": "Dokument 8:316 S",
-   "dato": "2026-06-19T00:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [],
-   "dokument": "Dokument 8:316 S (2025-2026)",
-   "spor": "lopende"
-  },
-  {
-   "id": "3ceeffcf97d5961c",
-   "tittel": "Representantforslag om om å styrke ytringsfriheten for lærere",
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2025-2026/dok8-202526-315s/",
-   "ingress": "Representantforslag fra stortingsrepresentantene Joel Ystebø, Jorunn Gleditsch Lossius, Jørgen H. Kristiansen og Hans Edvard Askjer om om å styrke ytringsfriheten for lærere",
-   "kilde": "Stortinget – representantforslag",
-   "kategori": "Storting",
-   "type": "Dokument 8:315 S",
-   "dato": "2026-06-19T00:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [],
-   "dokument": "Dokument 8:315 S (2025-2026)",
-   "spor": "lopende"
-  },
-  {
-   "id": "3032cf513c68f9a6",
-   "tittel": "Representantforslag om endringer i engangsavgiften for kjøretøy",
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2025-2026/dok8-202526-312s/",
-   "ingress": "Representantforslag fra stortingsrepresentantene Morten Stordalen, Hans Andreas Limi, Bård Hoksrud, Bengt Rune Strifeldt, Dagfinn Henrik Olsen, Frank Edvard Sve, May Helen Hetland Ervik, Mats Henriksen og Tom Staahle om endringer i engangsavgiften for kjøretøy",
-   "kilde": "Stortinget – representantforslag",
-   "kategori": "Storting",
-   "type": "Dokument 8:312 S",
-   "dato": "2026-06-19T00:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [
-    "Skatt"
-   ],
-   "dokument": "Dokument 8:312 S (2025-2026)",
-   "spor": "lopende"
-  },
-  {
-   "id": "5494ba7145d945fd",
-   "tittel": "Representantforslag om å gi stortingsrepresentanter og regjeringsmedlemmer vigselsrett",
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2025-2026/dok8-202526-311s/",
-   "ingress": "Representantforslag fra stortingsrepresentantene Abid Raja, Guri Melby og Grunde Almeland om å gi stortingsrepresentanter og regjeringsmedlemmer vigselsrett",
-   "kilde": "Stortinget – representantforslag",
-   "kategori": "Storting",
-   "type": "Dokument 8:311 S",
-   "dato": "2026-06-19T00:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [],
-   "dokument": "Dokument 8:311 S (2025-2026)",
-   "spor": "lopende"
   }
  ],
  "kalender": [
-  {
-   "dato": "2026-12-16",
-   "tittel": "Eksport av laks, Tall for uke 50 2026",
-   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
-   "temaer": []
-  },
-  {
-   "dato": "2026-12-16",
-   "tittel": "Aktivitet i sentrumssoner, Tall for 2026",
-   "lenke": "https://www.ssb.no/natur-og-miljo/areal/statistikk/aktivitet-i-sentrumssoner",
-   "temaer": []
-  },
   {
    "dato": "2026-12-17",
    "tittel": "Lufttransport, Tall for november 2026",
@@ -16632,14 +16654,14 @@
   },
   {
    "dato": "2026-12-21",
-   "tittel": "Internasjonale reservar og valutalikviditet, Tall for november 2026",
-   "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
+   "tittel": "Trafikkulykker med personskade, Tall for november 2026",
+   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
    "temaer": []
   },
   {
    "dato": "2026-12-21",
-   "tittel": "Trafikkulykker med personskade, Tall for november 2026",
-   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
+   "tittel": "Internasjonale reservar og valutalikviditet, Tall for november 2026",
+   "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
    "temaer": []
   },
   {
@@ -16686,12 +16708,6 @@
   },
   {
    "dato": "2026-12-23",
-   "tittel": "Eksport av laks, Tall for uke 51 2026",
-   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
-   "temaer": []
-  },
-  {
-   "dato": "2026-12-23",
    "tittel": "Kredittindikator, Tall for november 2026",
    "lenke": "https://www.ssb.no/bank-og-finansmarked/finansielle-indikatorer/statistikk/kredittindikator",
    "temaer": []
@@ -16706,18 +16722,6 @@
    "dato": "2026-12-29",
    "tittel": "Varehandelsindeksen, Tall for november 2026",
    "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/varehandel/statistikk/varehandelsindeksen",
-   "temaer": []
-  },
-  {
-   "dato": "2026-12-30",
-   "tittel": "Eksport av laks, Tall for uke 52 2026",
-   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
-   "temaer": []
-  },
-  {
-   "dato": "2027-01-06",
-   "tittel": "Eksport av laks, Tall for uke 53 2026",
-   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
    "temaer": []
   },
   {
@@ -16754,12 +16758,6 @@
   },
   {
    "dato": "2027-01-08",
-   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
-   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
-   "temaer": []
-  },
-  {
-   "dato": "2027-01-08",
    "tittel": "Omsetningsindeks for tjenester, Tall for november 2026",
    "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/omsetningsindeks-for-tjenester",
    "temaer": []
@@ -16768,6 +16766,12 @@
    "dato": "2027-01-08",
    "tittel": "Produksjonsindeks for tjenester, Tall for november 2026",
    "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/produksjonsindeks-for-tjenester",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-08",
+   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
+   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
    "temaer": []
   },
   {
@@ -16834,12 +16838,6 @@
   },
   {
    "dato": "2027-01-13",
-   "tittel": "Eksport av laks, Tall for uke 1 2027",
-   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
-   "temaer": []
-  },
-  {
-   "dato": "2027-01-13",
    "tittel": "Formell videreutdanning, Tall for 2024-2025",
    "lenke": "https://www.ssb.no/utdanning/voksenopplaering/statistikk/formell-videreutdanning",
    "temaer": []
@@ -16849,6 +16847,40 @@
    "tittel": "Korn og oljevekster, areal og avlinger, Tall for 2025-2026",
    "lenke": "https://www.ssb.no/jord-skog-jakt-og-fiskeri/jordbruk/statistikk/korn-og-oljevekster-areal-og-avlinger",
    "temaer": []
+  },
+  {
+   "dato": "2027-01-15",
+   "tittel": "Utenrikshandel med varer, Tall for desember 2026",
+   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-15",
+   "tittel": "Skatterekneskap, Tall for desember 2026",
+   "lenke": "https://www.ssb.no/offentlig-sektor/skatteregnskap/statistikk/skatterekneskap",
+   "temaer": [
+    "Skatt"
+   ]
+  },
+  {
+   "dato": "2027-01-15",
+   "tittel": "Kostnadsindeks for vare- og lastebiltransport, Tall for 4. kvartal 2026",
+   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/kostnadsindeks-for-lastebiltransport",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-15",
+   "tittel": "Volum- og prisindekser for utenrikshandel med varer, Tall for 4. kvartal 2026",
+   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/volum-og-prisindekser-for-utenrikshandel-med-varer",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-15",
+   "tittel": "Inntekt og formue for husholdninger, Tall for 2025",
+   "lenke": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+   "temaer": [
+    "Ulikhet og fordeling"
+   ]
   }
  ],
  "status": [
@@ -17000,7 +17032,7 @@
   {
    "navn": "NBER working papers",
    "ok": false,
-   "feil": "HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x76770a762600>, 'Co"
+   "feil": "HTTPSConnectionPool(host='back.nber.org', port=443): Max retries exceeded with url: /rss/new.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='back.nber.org', port=443) at 0x7acfe3a5ff20>, 'Co"
   },
   {
    "navn": "EU Tax Observatory",

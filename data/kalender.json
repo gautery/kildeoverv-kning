@@ -1,17 +1,5 @@
 [
  {
-  "dato": "2026-12-16",
-  "tittel": "Eksport av laks, Tall for uke 50 2026",
-  "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
-  "temaer": []
- },
- {
-  "dato": "2026-12-16",
-  "tittel": "Aktivitet i sentrumssoner, Tall for 2026",
-  "lenke": "https://www.ssb.no/natur-og-miljo/areal/statistikk/aktivitet-i-sentrumssoner",
-  "temaer": []
- },
- {
   "dato": "2026-12-17",
   "tittel": "Lufttransport, Tall for november 2026",
   "lenke": "https://www.ssb.no/transport-og-reiseliv/luftfart/statistikk/lufttransport",
@@ -63,14 +51,14 @@
  },
  {
   "dato": "2026-12-21",
-  "tittel": "Internasjonale reservar og valutalikviditet, Tall for november 2026",
-  "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
+  "tittel": "Trafikkulykker med personskade, Tall for november 2026",
+  "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
   "temaer": []
  },
  {
   "dato": "2026-12-21",
-  "tittel": "Trafikkulykker med personskade, Tall for november 2026",
-  "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
+  "tittel": "Internasjonale reservar og valutalikviditet, Tall for november 2026",
+  "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
   "temaer": []
  },
  {
@@ -117,12 +105,6 @@
  },
  {
   "dato": "2026-12-23",
-  "tittel": "Eksport av laks, Tall for uke 51 2026",
-  "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
-  "temaer": []
- },
- {
-  "dato": "2026-12-23",
   "tittel": "Kredittindikator, Tall for november 2026",
   "lenke": "https://www.ssb.no/bank-og-finansmarked/finansielle-indikatorer/statistikk/kredittindikator",
   "temaer": []
@@ -137,18 +119,6 @@
   "dato": "2026-12-29",
   "tittel": "Varehandelsindeksen, Tall for november 2026",
   "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/varehandel/statistikk/varehandelsindeksen",
-  "temaer": []
- },
- {
-  "dato": "2026-12-30",
-  "tittel": "Eksport av laks, Tall for uke 52 2026",
-  "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
-  "temaer": []
- },
- {
-  "dato": "2027-01-06",
-  "tittel": "Eksport av laks, Tall for uke 53 2026",
-  "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
   "temaer": []
  },
  {
@@ -185,12 +155,6 @@
  },
  {
   "dato": "2027-01-08",
-  "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
-  "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
-  "temaer": []
- },
- {
-  "dato": "2027-01-08",
   "tittel": "Omsetningsindeks for tjenester, Tall for november 2026",
   "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/omsetningsindeks-for-tjenester",
   "temaer": []
@@ -199,6 +163,12 @@
   "dato": "2027-01-08",
   "tittel": "Produksjonsindeks for tjenester, Tall for november 2026",
   "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/produksjonsindeks-for-tjenester",
+  "temaer": []
+ },
+ {
+  "dato": "2027-01-08",
+  "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
+  "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
   "temaer": []
  },
  {
@@ -265,12 +235,6 @@
  },
  {
   "dato": "2027-01-13",
-  "tittel": "Eksport av laks, Tall for uke 1 2027",
-  "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
-  "temaer": []
- },
- {
-  "dato": "2027-01-13",
   "tittel": "Formell videreutdanning, Tall for 2024-2025",
   "lenke": "https://www.ssb.no/utdanning/voksenopplaering/statistikk/formell-videreutdanning",
   "temaer": []
@@ -280,5 +244,39 @@
   "tittel": "Korn og oljevekster, areal og avlinger, Tall for 2025-2026",
   "lenke": "https://www.ssb.no/jord-skog-jakt-og-fiskeri/jordbruk/statistikk/korn-og-oljevekster-areal-og-avlinger",
   "temaer": []
+ },
+ {
+  "dato": "2027-01-15",
+  "tittel": "Utenrikshandel med varer, Tall for desember 2026",
+  "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer",
+  "temaer": []
+ },
+ {
+  "dato": "2027-01-15",
+  "tittel": "Skatterekneskap, Tall for desember 2026",
+  "lenke": "https://www.ssb.no/offentlig-sektor/skatteregnskap/statistikk/skatterekneskap",
+  "temaer": [
+   "Skatt"
+  ]
+ },
+ {
+  "dato": "2027-01-15",
+  "tittel": "Kostnadsindeks for vare- og lastebiltransport, Tall for 4. kvartal 2026",
+  "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/kostnadsindeks-for-lastebiltransport",
+  "temaer": []
+ },
+ {
+  "dato": "2027-01-15",
+  "tittel": "Volum- og prisindekser for utenrikshandel med varer, Tall for 4. kvartal 2026",
+  "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/volum-og-prisindekser-for-utenrikshandel-med-varer",
+  "temaer": []
+ },
+ {
+  "dato": "2027-01-15",
+  "tittel": "Inntekt og formue for husholdninger, Tall for 2025",
+  "lenke": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+  "temaer": [
+   "Ulikhet og fordeling"
+  ]
  }
 ]
