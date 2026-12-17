@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 17.12.2026 kl. 08:15. Viser de siste 14 dagene (419 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 17.12.2026 kl. 15:22. Viser de siste 14 dagene (429 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -24,6 +24,7 @@ _Sist oppdatert 17.12.2026 kl. 08:15. Viser de siste 14 dagene (419 saker). ★ 
 - **22.12** – [Skatt for personer, Tall for 2025](https://www.ssb.no/inntekt-og-forbruk/skatt-for-personer/statistikk/skatt-for-personer) · _Skatt_
 - **06.01** – [Digitalisering og IKT i offentlig sektor, Tall for 2026](https://www.ssb.no/teknologi-og-innovasjon/informasjons-og-kommunikasjonsteknologi-ikt/statistikk/digitalisering-og-ikt-i-offentlig-sektor) · _Offentlige finanser_
 - **11.01** – [Prisindeks for brukte boliger, Tall for 4. kvartal 2026](https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger) · _Bolig_
+- **15.01** – [Skatterekneskap, Tall for desember 2026](https://www.ssb.no/offentlig-sektor/skatteregnskap/statistikk/skatterekneskap) · _Skatt_
 - **15.01** – [Inntekt og formue for husholdninger, Tall for 2025](https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger) · _Ulikhet og fordeling_
 
 ## Alt nytt, dag for dag
@@ -31,6 +32,36 @@ _Sist oppdatert 17.12.2026 kl. 08:15. Viser de siste 14 dagene (419 saker). ★ 
 
 ### Torsdag 17. desember
 
+- [Representantforslag om å sikre at integrering fører til arbeid, ikke stønadsavhengighet](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200595) — Stortinget – høringer i komiteene
+- [Representantforslag om å sikre togpendlerne tog fremfor buss for tog](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200593) — Stortinget – høringer i komiteene
+- [Representantforslag om hastetiltak for togkapasiteten](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200594) — Stortinget – høringer i komiteene
+- [Departementet anker dommen om Norsk vegansamfunn til Høyesterett](https://www.regjeringen.no/no/aktuelt/departementet-anker-dommen-om-norsk-vegansamfunn-til-hoyesterett/id3197867/) — Regjeringen
+- [Utredning om operapensjonsordningen sendes på høring](https://www.regjeringen.no/no/aktuelt/utredning-om-operapensjonsordningen-sendes-pa-horing/id3197799/) — Regjeringen · _Arbeid og trygd_
+- [Høring av utredningen av operapensjonsordningen](https://www.regjeringen.no/no/dokumenter/horing-av-utredningen-av-operapensjonsordningen/id3197711/) — Regjeringen · Høring · _Ulikhet og fordeling, Arbeid og trygd_
+- [Utredning av operapensjonsordningen](https://www.regjeringen.no/no/dokumenter/utredning-av-operapensjonsordningen/id3197764/) — Regjeringen · Dokument · _Arbeid og trygd_
+- [Nye regler om oppgjørsdisiplin i verdipapirmarkedet](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/nye-regler-om-oppgjorsdisiplin-i-verdipapirmarkedet/) — Finanstilsynet · _EU og EØS_
+- [Nytt styre i Fond for lyd og bilde 2027–2029](https://www.regjeringen.no/no/aktuelt/nytt-styre-i-fond-for-lyd-og-bilde-20272029/id3197808/) — Regjeringen
+- [Evaluering av Utenriksdepartement (UD) sin konsulære krisehåndtering](https://www.regjeringen.no/no/dokumenter/evaluering-av-utenriksdepartement-ud-sin-konsulare-krisehandtering-midtosten-krisen-februar-og-mars-2026/id3197846/) — Regjeringen · Dokument
+- [Beskyttet: Budsjettenighet i de største byene](https://hoyre.no/2026/12/17/budsjettenighet-i-de-storste-byene/) — Høyre · _Offentlige finanser_
+- [Sp vil skjerpe reglene for narkotikaforsendelser](https://www.senterpartiet.no/aktuelt/sp-vil-skjerpe-reglene-for-narkotikaforsendelser) — Senterpartiet
+- [Masterprisar til forsking på prisalgoritmar og konkurransereglar](https://konkurransetilsynet.no/masterprisar-til-forsking-pa-prisalgoritmar-og-konkurransereglar/) — Konkurransetilsynet · _Markedsmakt og konkurranse_
+- [Tale ved juleandakt i regjeringskvartalet](https://www.regjeringen.no/no/aktuelt/tale-ved-juleandakt-i-regjeringskvartalet/id3197806/) — Regjeringen
+- [Statsministerens innledning på halvårlig oppsummerende pressekonferanse](https://www.regjeringen.no/no/aktuelt/statsministerens-innledning-pa-halvarlig-pressekonferanse/id3197800/) — Regjeringen
+- [Følgeforskning av Heltidspotten](https://www.regjeringen.no/no/dokumenter/folgeforskning-av-heltidspotten/id3197787/) — Regjeringen · Dokument
+- [Klimaendringer som arbeidslivsspørsmål](https://www.fafo.no/publikasjoner/fafo-rapporter/klimaendringer-som-arbeidslivssporsmal) — Fafo · _Arbeid og trygd_
+- [Førebels kvote på makrell på 83 858 tonn i 2027](https://www.regjeringen.no/no/aktuelt/forebels-kvote-pa-makrell-pa-83858-tonn-i-2027/id3197786/) — Regjeringen
+- [Demensplan 2035](https://www.regjeringen.no/no/dokumenter/demensplan-2035/id3197726/) — Regjeringen · Dokument
+- [Regjeringen legger frem Demensplan 2035](https://www.regjeringen.no/no/aktuelt/regjeringen-legger-frem-demensplan-2035/id3197686/) — Regjeringen
+- [Europakommisjonen har vedteke ei ny gruppeunntaksforordning om offentleg støtte (GBER)](https://www.regjeringen.no/no/aktuelt/europakommisjonen-har-vedteke-ei-ny-gruppeunntaksforordning-om-offentleg-stotte-gber/id3197719/) — Regjeringen · _EU og EØS_
+- [Endringer i lover og regler fra 1. januar 2027 fra Forsvarsdepartementet](https://www.regjeringen.no/no/aktuelt/endringer-i-lover-og-regler-fra-forsvarsdepartementet-1.-januar-2027-fra/id3197715/) — Regjeringen
+- [For noen er jula den mest utrygge tiden hjemme](https://hoyre.no/2026/12/17/for-noen-er-jula-den-mest-utrygge-tiden-hjemme/) — Høyre
+- [Møt våre medarbeidarar](https://www.regjeringen.no/no/dep/hod/jobb-i-hod/mot-vare-medarbeidarar/id2411878/) — Regjeringen
+- [Ola Krogh Halvorsen](https://www.regjeringen.no/no/dep/hod/jobb-i-hod/ansatteintervju/ola-krogh-halvorsen/id3082452/) — Regjeringen
+- [Høring - Forslag til endringer i karanteneloven](https://www.regjeringen.no/no/dokumenter/forslag-til-endringer-i-karanteneloven/id3195313/) — Regjeringen · Høring
+- [Fiskeri- og havministeren har konsultasjoner med Sametinget](https://www.regjeringen.no/no/aktuelt/konsultasjoner-sametinget/id3197652/) — Regjeringen
+- [Styringsrenten holdes uendret på 4,5 prosent](https://www.norges-bank.no/aktuelt/nyheter/Pressemeldinger/2026/2026-12-17-rente/) — Norges Bank – pressemeldinger
+- [Pengepolitisk rapport 4/2026](https://www.norges-bank.no/aktuelt/publikasjoner/Pengepolitisk-rapport/2026/ppr-42026/) — Norges Bank – Pengepolitisk rapport
+- [Nettrapport PPR 4/2026](https://www.norges-bank.no/aktuelt/publikasjoner/Pengepolitisk-rapport/2026/ppr-42026/nettrapport-ppr-42026/) — Norges Bank – Pengepolitisk rapport
 - [Stadig færre førsteklassingar får si eiga digitale eining](https://www.regjeringen.no/no/aktuelt/stadig-farre-forsteklassingar-far-si-eiga-digitale-eining/id3197499/) — Regjeringen
 - [Lønnsgapet mellom kvinner og menn](https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/lonnsgapet-mellom-kvinner-og-menn) — SSB · _Arbeid og trygd_
 - [Mellomframskriving av tilbud av og etterspørsel etter utdanning mot 2050](https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/mellomframskriving-av-tilbud-av-og-ettersporsel-etter-utdanning-mot-2050) — SSB
@@ -44,6 +75,8 @@ _Sist oppdatert 17.12.2026 kl. 08:15. Viser de siste 14 dagene (419 saker). ★ 
 - [Ny tilskuddsordning for økt produksjonskapasitet i norsk forsvarsindustri](https://www.regjeringen.no/no/aktuelt/ny-tilskuddsordning-for-okt-produksjonskapasitet-i-norsk-forsvarsindustri/id3197643/) — Regjeringen
 - [150 millionar kroner til forsking på inkludering av barn og unge](https://www.regjeringen.no/no/aktuelt/150-millionar-kroner-til-forsking-pa-inkludering-av-barn-og-unge/id3197607/) — Regjeringen
 - [Regjeringen styrker arbeidet med sensitive teknologier og forskningssikkerhet](https://www.regjeringen.no/no/aktuelt/regjeringen-styrker-arbeidet-med-sensitive-teknologier-og-forskningssikkerhet/id3197618/) — Regjeringen
+- [Representantforslag om å gi alle husholdninger i områder med dyr strøm Norgespris automatisk uten å måtte søke](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-087s/) — Stortinget – representantforslag · Dokument 8:87 S · _Energi og strøm_
+- [Representantforslag om å frita husholdningene fra nettleie](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-086s/) — Stortinget – representantforslag · Dokument 8:86 S · _Energi og strøm_
 
 ### Onsdag 16. desember
 
@@ -53,6 +86,7 @@ _Sist oppdatert 17.12.2026 kl. 08:15. Viser de siste 14 dagene (419 saker). ★ 
 - [In Heels and Backwards: The Economic Cost of Women Doing More for Less -- by David Autor, Simen Markussen, Martin Nybom, Pascual Restrepo, Knut Røed, Anna M. Salomons](https://www.nber.org/papers/w36123) — NBER working papers
 - [Geographic Funding Risk and Market Power in Deposit Markets -- by Juan Martin Morelli, Matias Moretti, Venky Venkateswaran](https://www.nber.org/papers/w36126) — NBER working papers · _Markedsmakt og konkurranse_
 - [Oppfølging av Sparebankutvalget: Regjeringen vil bevare sparebanktradisjonen](https://www.regjeringen.no/no/aktuelt/regjeringen-vil-bevare-sparebanktradisjonen/id3197588/) — Regjeringen · _EU og EØS_
+- [Digitaliseringen av politiet er på overtid](https://www.regjeringen.no/no/aktuelt/digitaliseringen-av-politiet-er-pa-overtid/id3197698/) — Regjeringen
 - [Pressetilgjengelighet: Finansministeren vil redegjøre for det videre arbeidet med oppfølgingen av Sparebankutvalgets utredning](https://www.regjeringen.no/no/aktuelt/finansministeren-vil-redegjore-for-det-videre-arbeidet-med-oppfolgingen-av-sparebankutvalgets-utredning/id3197569/) — Regjeringen
 - [Rekordstor auke i fangvekstar](https://www.regjeringen.no/no/aktuelt/rekordstor-auke-i-fangvekstar/id3196634/) — Regjeringen
 - [Finanstilsynet advarer mot tjenester fra Christiania Bank og Kreditkasse ASA](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/finanstilsynet-advarer-mot-tjenester-fra-christiania-bank-og-kreditkasse-asa/) — Finanstilsynet
@@ -72,6 +106,7 @@ _Sist oppdatert 17.12.2026 kl. 08:15. Viser de siste 14 dagene (419 saker). ★ 
 - [Høring – Utvidelse av innholdet i barneomsorgsattesten etter politiregisterloven § 39 og politiattester etter helse- og omsorgstjenesteloven § 5-4 m.m.](https://www.regjeringen.no/no/dokumenter/horing-utvidelse-av-innholdet-i-barneomsorgsattesten-etter-politiregisterloven-39-og-politiattester-etter-helse-og-omsorgstjenesteloven-5-4-m.m/id3197485/) — Regjeringen · Høring
 - [Regjeringen mottok BPA-innstilling fra ekspertutvalg](https://www.regjeringen.no/no/aktuelt/regjeringen-mottok-bpa-innstilling-fra-ekspertutvalg/id3197488/) — Regjeringen
 - [BPA – et likestillingsverktøy](https://www.regjeringen.no/no/dokumenter/bpa/id3197224/) — Regjeringen · Dokument
+- [BPA-ekspertutvalet overleverte sin rapport](https://www.regjeringen.no/no/aktuelt/bpa-ekspertutvalet-overleverte-sin-rapport/id3196021/) — Regjeringen
 - [Nå innføres kjønnsnøytrale kvoter i høyere utdanning](https://www.regjeringen.no/no/aktuelt/na-innfores-kjonnsnoytrale-kvoter-i-hoyere-utdanning/id3197437/) — Regjeringen
 - [Ukrainske flyktninger i jobb etter endt introduksjonsprogram: Halvparten jobber fulltid](https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/arbeidsmarkedsstatus-for-ukrainske-flyktninger-etter-endt-introduksjonsprogram) — SSB · _Arbeid og trygd_
 - [Stadig økende bruk av ulike kulturtilbud i 2025](https://www.ssb.no/kultur-og-fritid/kultur/artikler/stadig-okende-bruk-av-ulike-kulturtilbud-i-2025) — SSB
@@ -462,30 +497,6 @@ _Sist oppdatert 17.12.2026 kl. 08:15. Viser de siste 14 dagene (419 saker). ★ 
 - [Enighet om ny regulering av datasentre](https://hoyre.no/2026/12/03/enighet-om-ny-regulering-av-datasentre/) — Høyre
 - [Regler for fosforbalansegjødsling på høring](https://www.regjeringen.no/no/aktuelt/regler-for-fosforbalansegjodsling-pa-horing/id3195732/) — Regjeringen
 - [Senterpartiet sikrer kontroll med datasenterutbygging](https://www.senterpartiet.no/aktuelt/senterpartiet-sikrer-kontroll-med-datasenterutbygging) — Senterpartiet
-- [FrP med på enighet om datasentre: - Vil stille strengere krav](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUjI5ZW9TSk9hRGl5Q3ltYi1qS256NGZnRWZxRmtJTHFjNGpLVVhhc3RlNWRZVUhUTzI2U1dxMVRvSkJZcXFSWHRlZFB4SVl5TE5sUUI1Y2NUWFJudEtZa1pWcmR2YUF0VjMtNGRRczRyNlE4OExuRVJselFTTlpfazVYMjBnMllBUkE4X3BR?oc=5) — FrP
-- [Ekspertpanel foreslår ei samla styrking av behandling, omsorg og vern av barn og unge med rusmiddelproblem](https://www.regjeringen.no/no/aktuelt/ekspertpanel-foreslar-ei-samla-styrking-av-behandling-omsorg-og-vern-av-barn-og-unge-med-rusmiddelproblem/id3195725/) — Regjeringen
-- [Nye ambassadørar frå Ecuador, Bhutan, Namibia og Mauritius](https://www.regjeringen.no/no/aktuelt/nye-ambassadorar-fra-ecuador-bhutan-namibia-og-mauritius/id3195722/) — Regjeringen
-- [Norge vil ha strengere visumregler for russiske borgere](https://www.regjeringen.no/no/aktuelt/norge-vil-ha-strengere-visumregler-for-russiske-borgere/id3195694/) — Regjeringen
-- [Høring: Togskinnene skal brukes bedre](https://www.regjeringen.no/no/aktuelt/horing-togskinnene-skal-brukes-bedre/id3195685/) — Regjeringen · Høring
-- [Høring - forslag om endringer i jernbaneloven](https://www.regjeringen.no/no/dokumenter/horing-forslag-om-endringer-i-jernbaneloven/id3195622/) — Regjeringen · Høring · _Ulikhet og fordeling, EU og EØS_
-- [Norsk garanti skal utløse investeringer i fornybar energi](https://www.regjeringen.no/no/aktuelt/norsk-garanti-skal-utlose-investeringer-i-fornybar-energi/id3195690/) — Regjeringen · _Energi og strøm_
-- [Finanstilsynet skal utrede nye regler om betalingstjenester](https://www.regjeringen.no/no/aktuelt/finanstilsynet-skal-utrede-nye-regler-om-betalingstjenester/id3195675/) — Regjeringen · _EU og EØS_
-- [Frp vil gjeninnføre eldreombudet](https://news.google.com/rss/articles/CBMia0FVX3lxTE9QNVpHeDgtUzZITG5MTG1faE9rQ3lOZGtiQ2JTYTcxT3RadDhrLTZINUZVWmdvcEdleDJrcFBWQUJWYzdYWFFWb2hSVGUzTGZaRVN6SUU3QmRqZDYyXzdOb1VBaEhHX2hOVS1F?oc=5) — FrP
-- [Ny rapport om Norges implementering av Istanbulkonvensjonen](https://www.regjeringen.no/no/aktuelt/ny-rapport-om-norges-implementering-av-istanbulkonvensjonen/id3195670/) — Regjeringen
-- [Vinterstøtte til vanskeligstilte i Moldova](https://www.regjeringen.no/no/aktuelt/vinterstotte-til-vanskeligstilte-i-moldova/id3195672/) — Regjeringen · _Energi og strøm_
-- [Utdanningsdirektoratet skal vurdere tilsynssaker ved skoler knyttet til Menigheten Samfundet og Det Almindelige Samfund på nytt](https://www.regjeringen.no/no/aktuelt/utdanningsdirektoratet-skal-vurdere-tilsynssaker-ved-skoler-knyttet-til-menigheten-samfundet-og-det-almindelige-samfund-pa-nytt/id3195628/) — Regjeringen
-- [Ein strategi som er lettare å lese](https://www.regjeringen.no/no/aktuelt/ein-strategi-som-er-lettare-a-lese/id3195669/) — Regjeringen
-- [Tildelingsbrev til universiteter og høyskoler 2027](https://www.regjeringen.no/no/dokumenter/tildelingsbrev-til-universiteter-og-hoyskoler-2027/id3195637/) — Regjeringen · Dokument · _Offentlige finanser_
-- [Lettlest strategi for likestilling av personer med funksjonsnedsettelser (2026-2032)](https://www.regjeringen.no/no/dokumenter/lettlest-strategi-for-likestilling-av-personer-med-funksjonsnedsettelser/id3195408/) — Regjeringen · Dokument
-- [Invitasjon til debatt: Ytringsberedskap – Hvordan sikre unges plass i ytringsrommet?](https://www.regjeringen.no/no/aktuelt/ytringsberedskap-hvordan-sikre-unges-plass-i-ytringsrommet/id3195388/) — Regjeringen
-- [Slår fast at norsk økonomi har et godt utgangspunkt](https://www.regjeringen.no/no/aktuelt/slar-fast-at-norsk-okonomi-har-et-godt-utgangspunkt/id3195665/) — Regjeringen
-- [Høring – forslag til endringer i gjødselregelverket – fosforbalansegjødsling](https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-gjodselregelverket-fosforbalansegjodsling/id3195590/) — Regjeringen · Høring
-- [Høring – Forslag til endringer i gjødselbrukforskriften – fosforbalansegjødsling](https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-gjodselbrukforskriften-fosforbalansegjodsling/id3195590/) — Regjeringen · Høring
-- [Emilie Rød Markali](https://www.regjeringen.no/no/dep/hod/jobb-i-hod/ansatteintervju/emilie-rod-markali/id3081657/) — Regjeringen
-- [Høyring - om forskriftsreglar om visitasjon og undersøkingar i asylregistreringa](https://www.regjeringen.no/no/dokumenter/hoyring-om-forskriftsreglar-om-visitasjon-og-undersokingar-i-asylregistreringa/id3195638/) — Regjeringen · Dokument
-- [Markering av FNs internasjonale dag for personer med funksjonsnedsettelser](https://www.regjeringen.no/no/aktuelt/markering-av-fns-internasjonale-dag-for-personer-med-funksjonsnedsettelser/id3195678/) — Regjeringen
-- [Finanstilsynets strategi mot 2030](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/finanstilsynets-strategi-mot-2030/) — Finanstilsynet
-- [Finansielt utsyn – desember 2026](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/finansielt-utsyn--desember-2026/) — Finanstilsynet · _Arbeid og trygd, Bolig_
 
 ## Status for kildene
 

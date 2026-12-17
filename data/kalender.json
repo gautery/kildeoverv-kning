@@ -123,14 +123,14 @@
  },
  {
   "dato": "2027-01-07",
-  "tittel": "Banker og kredittforetak, Tall for november 2026",
-  "lenke": "https://www.ssb.no/bank-og-finansmarked/finansinstitusjoner-og-andre-finansielle-foretak/statistikk/banker-og-kredittforetak",
+  "tittel": "Produksjonsindeks for bygge- og anleggsvirksomhet , Tall for november 2026",
+  "lenke": "https://www.ssb.no/bygg-bolig-og-eiendom/bygg-og-anlegg/statistikk/produksjonsindeks-for-bygge-og-anleggsvirksomhet",
   "temaer": []
  },
  {
   "dato": "2027-01-07",
-  "tittel": "Produksjonsindeks for bygge- og anleggsvirksomhet , Tall for november 2026",
-  "lenke": "https://www.ssb.no/bygg-bolig-og-eiendom/bygg-og-anlegg/statistikk/produksjonsindeks-for-bygge-og-anleggsvirksomhet",
+  "tittel": "Banker og kredittforetak, Tall for november 2026",
+  "lenke": "https://www.ssb.no/bank-og-finansmarked/finansinstitusjoner-og-andre-finansielle-foretak/statistikk/banker-og-kredittforetak",
   "temaer": []
  },
  {
@@ -236,6 +236,14 @@
   "tittel": "Korn og oljevekster, areal og avlinger, Tall for 2025-2026",
   "lenke": "https://www.ssb.no/jord-skog-jakt-og-fiskeri/jordbruk/statistikk/korn-og-oljevekster-areal-og-avlinger",
   "temaer": []
+ },
+ {
+  "dato": "2027-01-15",
+  "tittel": "Skatterekneskap, Tall for desember 2026",
+  "lenke": "https://www.ssb.no/offentlig-sektor/skatteregnskap/statistikk/skatterekneskap",
+  "temaer": [
+   "Skatt"
+  ]
  },
  {
   "dato": "2027-01-15",
