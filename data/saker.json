@@ -1,5 +1,35 @@
 [
  {
+  "id": "50774dfaafd0e9cf",
+  "tittel": "Unemployment by sex and age - monthly data (UNE_RT_M)",
+  "lenke": "https://ec.europa.eu/eurostat/databrowser/product/page/UNE_RT_M",
+  "ingress": "Eurostat-datasett UNE_RT_M har fått nye tall.",
+  "kilde": "Eurostat",
+  "kategori": "Statistikk",
+  "type": "Oppdaterte data",
+  "dato": "2026-12-17T23:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-17T23:36:39Z",
+  "temaer": [
+   "Arbeid og trygd"
+  ],
+  "spor": "tall"
+ },
+ {
+  "id": "58087aeaf7a535c6",
+  "tittel": "Null nye bosettinger i 2027",
+  "lenke": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DM1Jyelg5aWZRbG96Ym5kcXg1SFNmU28zaHVlM2tYOUlNOFh4VXdIRW85VUhtczNzQUVuTU1ZTlp5MnZkbzhLdjJJSkxTZ0FJUFNMa3RfOXZwOV9XbFQ0UEJPY1JIeUc4cW1LUEJB?oc=5",
+  "ingress": "",
+  "kilde": "FrP",
+  "kategori": "Parti",
+  "type": "",
+  "dato": "2026-12-17T21:25:00Z",
+  "viktig": false,
+  "funnet": "2026-12-17T23:36:39Z",
+  "temaer": [],
+  "spor": "lopende"
+ },
+ {
   "id": "47259dbcd4ba90c1",
   "tittel": "Norden styrker samarbeidet for å bistå borgere i kriser i utlandet",
   "lenke": "https://www.regjeringen.no/no/aktuelt/norden-styrker-samarbeidet-for-a-bista-borgere-i-kriser-i-utlandet/id3197893/",

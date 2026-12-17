@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 17.12.2026 kl. 20:43. Viser de siste 14 dagene (427 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 18.12.2026 kl. 00:37. Viser de siste 14 dagene (429 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -30,8 +30,13 @@ _Sist oppdatert 17.12.2026 kl. 20:43. Viser de siste 14 dagene (427 saker). ★ 
 ## Alt nytt, dag for dag
 
 
+### Fredag 18. desember
+
+- [Unemployment by sex and age - monthly data (UNE_RT_M)](https://ec.europa.eu/eurostat/databrowser/product/page/UNE_RT_M) — Eurostat · Oppdaterte data · _Arbeid og trygd_
+
 ### Torsdag 17. desember
 
+- [Null nye bosettinger i 2027](https://news.google.com/rss/articles/CBMibkFVX3lxTE5DM1Jyelg5aWZRbG96Ym5kcXg1SFNmU28zaHVlM2tYOUlNOFh4VXdIRW85VUhtczNzQUVuTU1ZTlp5MnZkbzhLdjJJSkxTZ0FJUFNMa3RfOXZwOV9XbFQ0UEJPY1JIeUc4cW1LUEJB?oc=5) — FrP
 - [Norden styrker samarbeidet for å bistå borgere i kriser i utlandet](https://www.regjeringen.no/no/aktuelt/norden-styrker-samarbeidet-for-a-bista-borgere-i-kriser-i-utlandet/id3197893/) — Regjeringen
 - [Midlertidige lettelser i kapitalkravene for markedsrisiko gjennomført i norsk rett](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/midlertidige-lettelser-i-kapitalkravene-for-markedsrisiko-gjennomfort-i-norsk-rett/) — Finanstilsynet · _EU og EØS_
 - [Ines jul og de hellige sjakksendingene](https://hoyre.no/2026/12/17/ines-jul-og-de-hellige-sjakksendingene/) — Høyre
