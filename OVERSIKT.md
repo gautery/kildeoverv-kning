@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 17.12.2026 kl. 15:22. Viser de siste 14 dagene (429 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 17.12.2026 kl. 20:43. Viser de siste 14 dagene (427 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -32,6 +32,11 @@ _Sist oppdatert 17.12.2026 kl. 15:22. Viser de siste 14 dagene (429 saker). ★ 
 
 ### Torsdag 17. desember
 
+- [Norden styrker samarbeidet for å bistå borgere i kriser i utlandet](https://www.regjeringen.no/no/aktuelt/norden-styrker-samarbeidet-for-a-bista-borgere-i-kriser-i-utlandet/id3197893/) — Regjeringen
+- [Midlertidige lettelser i kapitalkravene for markedsrisiko gjennomført i norsk rett](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/midlertidige-lettelser-i-kapitalkravene-for-markedsrisiko-gjennomfort-i-norsk-rett/) — Finanstilsynet · _EU og EØS_
+- [Ines jul og de hellige sjakksendingene](https://hoyre.no/2026/12/17/ines-jul-og-de-hellige-sjakksendingene/) — Høyre
+- [Justeringer i stønadsforskriften](https://www.regjeringen.no/no/aktuelt/justeringer-i-stonadsforskriften/id3197864/) — Regjeringen
+- [Endringer i årsregnskapsforskrifter for finansforetak – tilpasning til IFRS 18 med videre](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/endringer-i-arsregnskapsforskrifter-for-finansforetak--tilpasning-til-ifrs-18-med-videre/) — Finanstilsynet
 - [Representantforslag om å sikre at integrering fører til arbeid, ikke stønadsavhengighet](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200595) — Stortinget – høringer i komiteene
 - [Representantforslag om å sikre togpendlerne tog fremfor buss for tog](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200593) — Stortinget – høringer i komiteene
 - [Representantforslag om hastetiltak for togkapasiteten](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200594) — Stortinget – høringer i komiteene
@@ -58,6 +63,7 @@ _Sist oppdatert 17.12.2026 kl. 15:22. Viser de siste 14 dagene (429 saker). ★ 
 - [Møt våre medarbeidarar](https://www.regjeringen.no/no/dep/hod/jobb-i-hod/mot-vare-medarbeidarar/id2411878/) — Regjeringen
 - [Ola Krogh Halvorsen](https://www.regjeringen.no/no/dep/hod/jobb-i-hod/ansatteintervju/ola-krogh-halvorsen/id3082452/) — Regjeringen
 - [Høring - Forslag til endringer i karanteneloven](https://www.regjeringen.no/no/dokumenter/forslag-til-endringer-i-karanteneloven/id3195313/) — Regjeringen · Høring
+- [Utviklingsavtaler for universiteter og høyskoler](https://www.regjeringen.no/no/dokumenter/utviklingsavtaler-fra-mars-2023/id2964165/) — Regjeringen · Dokument
 - [Fiskeri- og havministeren har konsultasjoner med Sametinget](https://www.regjeringen.no/no/aktuelt/konsultasjoner-sametinget/id3197652/) — Regjeringen
 - [Styringsrenten holdes uendret på 4,5 prosent](https://www.norges-bank.no/aktuelt/nyheter/Pressemeldinger/2026/2026-12-17-rente/) — Norges Bank – pressemeldinger
 - [Pengepolitisk rapport 4/2026](https://www.norges-bank.no/aktuelt/publikasjoner/Pengepolitisk-rapport/2026/ppr-42026/) — Norges Bank – Pengepolitisk rapport
@@ -486,17 +492,6 @@ _Sist oppdatert 17.12.2026 kl. 15:22. Viser de siste 14 dagene (429 saker). ★ 
 - [Avfallsregnskapet](https://www.ssb.no/natur-og-miljo/avfall/statistikk/avfallsregnskapet) — SSB
 - [Avfall fra byggeaktivitet](https://www.ssb.no/natur-og-miljo/avfall/statistikk/avfall-fra-byggeaktivitet) — SSB
 - [Farlig avfall](https://www.ssb.no/natur-og-miljo/avfall/statistikk/farlig-avfall) — SSB
-
-### Torsdag 3. desember
-
-- [Norge og Storbritannia utvider forsvarssamarbeidet](https://www.regjeringen.no/no/aktuelt/norge-og-storbritannia-utvider-forsvarssamarbeidet/id3195735/) — Regjeringen
-- [Alle parkeringsplassene utenfor rådhuset forsvinner](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZDJHZFNNMENvQzNSdzRxRmtxVThuTEtvaEt2M1B6MWVOQWJ3TjY4a3BLVV9oS2VmRGJHU2JmalhIZVppWll6QjV5ZGVjYVhpMzJZendqWlVZRWhmdy05T2NoQXdjV1pfWlF0M0VLQ2lhRkdfZE4xUVc0WmFSYzlkR3hyTVFXQmdTdjV4SzVn?oc=5) — FrP
-- [Gulv for risikovekting av bolig- og næringseiendomslån i IRB-bankene videreføres](https://www.regjeringen.no/no/aktuelt/gulv-for-risikovekting-av-bolig-og-naringseiendomslan-i-irb-bankene-viderefores/id3195693/) — Regjeringen · _Bolig_
-- [Forskrift om endring av forskrift 22. august 2014 nr. 1097 om kapitalkrav og gjennomføring av CRR/CRD-regelverket (IRB-gulv for risikovekting av eiendomslån)](https://www.regjeringen.no/no/dokumenter/forskrift-om-endring-av-forskrift-22.-august-2014-nr.-1097-om-kapitalkrav-og-gjennomforing-av-crrcrd-regelverket-irb-gulv-for-risikovekting-av-eiendomslan/id3195697/) — Regjeringen · Dokument
-- [Gjennomgang av det finansielle systemet i Norge](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/gjennomgang-av-det-finansielle-systemet-i-norge/) — Finanstilsynet
-- [Enighet om ny regulering av datasentre](https://hoyre.no/2026/12/03/enighet-om-ny-regulering-av-datasentre/) — Høyre
-- [Regler for fosforbalansegjødsling på høring](https://www.regjeringen.no/no/aktuelt/regler-for-fosforbalansegjodsling-pa-horing/id3195732/) — Regjeringen
-- [Senterpartiet sikrer kontroll med datasenterutbygging](https://www.senterpartiet.no/aktuelt/senterpartiet-sikrer-kontroll-med-datasenterutbygging) — Senterpartiet
 
 ## Status for kildene
 

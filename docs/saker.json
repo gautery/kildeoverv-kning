@@ -1,7 +1,79 @@
 {
- "oppdatert": "2026-12-17T14:22:22Z",
+ "oppdatert": "2026-12-17T19:43:15Z",
  "utvalgt": [],
  "saker": [
+  {
+   "id": "47259dbcd4ba90c1",
+   "tittel": "Norden styrker samarbeidet for å bistå borgere i kriser i utlandet",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/norden-styrker-samarbeidet-for-a-bista-borgere-i-kriser-i-utlandet/id3197893/",
+   "ingress": "De nordiske landene vil samarbeide enda tettere for å bistå egne borgere når alvorlige kriser oppstår i utlandet.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-17T16:01:34Z",
+   "viktig": false,
+   "funnet": "2026-12-17T19:43:15Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "2ef911750574f9a5",
+   "tittel": "Midlertidige lettelser i kapitalkravene for markedsrisiko gjennomført i norsk rett",
+   "lenke": "https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/midlertidige-lettelser-i-kapitalkravene-for-markedsrisiko-gjennomfort-i-norsk-rett/",
+   "ingress": "Finanstilsynet har fastsatt endringer i CRR/CRD-forskriften som gjennomfører nye EU-regler om midlertidige lettelser i kapitalkravene for markedsrisiko. Reglene får anvendelse fra 1. januar 2027.",
+   "kilde": "Finanstilsynet",
+   "kategori": "Tilsyn",
+   "type": "",
+   "dato": "2026-12-17T15:20:48Z",
+   "viktig": false,
+   "funnet": "2026-12-17T19:43:15Z",
+   "temaer": [
+    "EU og EØS"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "71ac7d2f44020c81",
+   "tittel": "Ines jul og de hellige sjakksendingene",
+   "lenke": "https://hoyre.no/2026/12/17/ines-jul-og-de-hellige-sjakksendingene/",
+   "ingress": "Innlegget Ines jul og de hellige sjakksendingene dukket først opp på Høyre .",
+   "kilde": "Høyre",
+   "kategori": "Parti",
+   "type": "",
+   "dato": "2026-12-17T15:06:00Z",
+   "viktig": false,
+   "funnet": "2026-12-17T19:43:15Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "07bbadb6607a6fd2",
+   "tittel": "Justeringer i stønadsforskriften",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/justeringer-i-stonadsforskriften/id3197864/",
+   "ingress": "Helse- og omsorgsdepartementet og Legeforeningen er enige om justeringer i stønadsforskriften og fastlegenes takster fra 1. januar 2027.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-17T15:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-17T19:43:15Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "71c37548a6b61cf0",
+   "tittel": "Endringer i årsregnskapsforskrifter for finansforetak – tilpasning til IFRS 18 med videre",
+   "lenke": "https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/endringer-i-arsregnskapsforskrifter-for-finansforetak--tilpasning-til-ifrs-18-med-videre/",
+   "ingress": "Finanstilsynet har fastsatt endringer i årsregnskapsforskriften for banker, kredittforetak og finansieringsforetak, årsregnskapsforskriften for skadeforsikringsforetak og årsregnskapsforskriften for livsforsikringsforetak som følge av ny internasjonal regnskapsstandard om presentasjon og …",
+   "kilde": "Finanstilsynet",
+   "kategori": "Tilsyn",
+   "type": "",
+   "dato": "2026-12-17T14:44:56Z",
+   "viktig": false,
+   "funnet": "2026-12-17T19:43:15Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
   {
    "id": "cbffbf985c7f4eb0",
    "tittel": "Representantforslag om å sikre at integrering fører til arbeid, ikke stønadsavhengighet",
@@ -380,6 +452,20 @@
    "dato": "2026-12-17T09:07:03Z",
    "viktig": false,
    "funnet": "2026-12-17T14:22:22Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "162dfd4cb7d4b795",
+   "tittel": "Utviklingsavtaler for universiteter og høyskoler",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/utviklingsavtaler-fra-mars-2023/id2964165/",
+   "ingress": "Utviklingsavtalene skal bidra til tydeligere strategisk dialog mellom Kunnskapsdepartementet og institusjonene om nasjonale prioriteringer, samfunnets kunnskaps- og kompetansebehov og institusjonens ambisjoner og behov. Avtalene skal bidra til styrket mangfold, samarbeid og arbeidsdeling i …",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Dokument",
+   "dato": "2026-12-17T09:03:00Z",
+   "viktig": false,
+   "funnet": "2026-12-17T19:43:15Z",
    "temaer": [],
    "spor": "lopende"
   },
