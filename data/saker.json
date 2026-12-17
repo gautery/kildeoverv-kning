@@ -1,5 +1,198 @@
 [
  {
+  "id": "3f2ebac7d082e378",
+  "tittel": "Stadig færre førsteklassingar får si eiga digitale eining",
+  "lenke": "https://www.regjeringen.no/no/aktuelt/stadig-farre-forsteklassingar-far-si-eiga-digitale-eining/id3197499/",
+  "ingress": "På to år har delen elevar med eiga digital eining gått ned 18 prosentpoeng. Det viser nye tal frå Grunnskolens informasjonssystem (GSI). Kunnskapsminister Kari Nessa Nordtun er glad for at kommunane i større grad prioriterer fysiske bøker, og trur utviklinga vil halde fram.",
+  "kilde": "Regjeringen",
+  "kategori": "Regjering",
+  "type": "Nyhet",
+  "dato": "2026-12-17T07:00:22Z",
+  "viktig": false,
+  "funnet": "2026-12-17T07:14:26Z",
+  "temaer": [],
+  "spor": "lopende"
+ },
+ {
+  "id": "3b07ca1887bcf9cb",
+  "tittel": "Lønnsgapet mellom kvinner og menn",
+  "lenke": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/lonnsgapet-mellom-kvinner-og-menn",
+  "ingress": "Arbeidsmarkedet i Norge har endret seg vesentlig over de siste femti årene. Kvinner har oftere høyere utdanning enn menn i dag, og nærmer seg samme sysselsettingsandel som menn. Likevel finnes det fortsatt et lønnsgap mellom kvinner og menn i Norge.",
+  "kilde": "SSB",
+  "kategori": "Statistikk",
+  "type": "",
+  "dato": "2026-12-17T07:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-17T07:14:26Z",
+  "temaer": [
+   "Arbeid og trygd"
+  ],
+  "spor": "rapporter"
+ },
+ {
+  "id": "1dcddad2986dfd15",
+  "tittel": "Mellomframskriving av tilbud av og etterspørsel etter utdanning mot 2050",
+  "lenke": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/mellomframskriving-av-tilbud-av-og-ettersporsel-etter-utdanning-mot-2050",
+  "ingress": "Dette notatet oppdaterer framskrivingen av tilbudet av og etterspørselen etter arbeidskraft for ulike utdanninger fram til 2050 som ble publisert i 2024. Datagrunnlaget for tilbudet (fra MOSART) og etterspørselen (fra KVARTS) oppdateres, og resultatene sammenlignes med resultatene fra 2024 …",
+  "kilde": "SSB",
+  "kategori": "Statistikk",
+  "type": "",
+  "dato": "2026-12-17T07:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-17T07:14:26Z",
+  "temaer": [],
+  "spor": "rapporter"
+ },
+ {
+  "id": "3217a701de84e647",
+  "tittel": "Modell for beregning av boligformue",
+  "lenke": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/artikler/modell-for-beregning-av-boligformue2026",
+  "ingress": "Formålet med publikasjonen er å beskrive resultatene fra modellen for beregning av boligformue basert på data fra årgangene 2017–2026. Resultatene fra modellen brukes til å beregne markedsverdier for boliger i Norge. Modellen bygger på ti år med boligomsetninger og beregner gjennomsnittlige …",
+  "kilde": "SSB",
+  "kategori": "Statistikk",
+  "type": "",
+  "dato": "2026-12-17T07:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-17T07:14:26Z",
+  "temaer": [
+   "Ulikhet og fordeling",
+   "Bolig"
+  ],
+  "spor": "rapporter"
+ },
+ {
+  "id": "7e276a05a316f195",
+  "tittel": "Slik beregnes markedsverdien på boligen din",
+  "lenke": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/artikler/slik-beregnes-markedsverdien-pa-boligen-din",
+  "ingress": "Lurer du på hvordan markedsverdien for boligen din blir beregnet? Her forklarer vi hvorfor man må beregne markedsverdi, hvordan dagens modell fungerer og hva det betyr for deg som eier bolig.",
+  "kilde": "SSB",
+  "kategori": "Statistikk",
+  "type": "",
+  "dato": "2026-12-17T07:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-17T07:14:26Z",
+  "temaer": [
+   "Bolig"
+  ],
+  "spor": "rapporter"
+ },
+ {
+  "id": "47a88df9355c3f92",
+  "tittel": "Pensjonsytelser i framtiden",
+  "lenke": "https://www.ssb.no/sosiale-forhold-og-kriminalitet/trygd-og-stonad/artikler/pensjonsytelser-i-framtiden",
+  "ingress": "Denne rapporten analyserer hvordan pensjonsytelsene vil utvikle seg for framtidens alderspensjonister i Norge fram mot 2080, med særlig vekt på samspillet mellom de tre pilarene i pensjonssystemet: folketrygden, tjenestepensjoner og avtalefestet pensjon (AFP).",
+  "kilde": "SSB",
+  "kategori": "Statistikk",
+  "type": "",
+  "dato": "2026-12-17T07:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-17T07:14:26Z",
+  "temaer": [
+   "Arbeid og trygd"
+  ],
+  "spor": "rapporter"
+ },
+ {
+  "id": "440d7d4a60ecd617",
+  "tittel": "Skatterekneskap",
+  "lenke": "https://www.ssb.no/offentlig-sektor/skatteregnskap/statistikk/skatterekneskap",
+  "ingress": "Skatterekneskapen syner dei akkumulerte skatteinnbetalingane ved utgangen av kvar månad",
+  "kilde": "SSB",
+  "kategori": "Statistikk",
+  "type": "",
+  "dato": "2026-12-17T07:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-17T07:14:26Z",
+  "temaer": [
+   "Skatt"
+  ],
+  "spor": "tall"
+ },
+ {
+  "id": "34c27ae49cac5d25",
+  "tittel": "Forskerpersonale",
+  "lenke": "https://www.ssb.no/teknologi-og-innovasjon/forskning-og-innovasjon-i-naeringslivet/statistikk/forskerpersonale",
+  "ingress": "Statistikken gir oversikt over menneskelige ressurser til forskning og utviklingsarbeid (FoU) i universitets- og høgskolesektoren og instituttsektoren.",
+  "kilde": "SSB",
+  "kategori": "Statistikk",
+  "type": "",
+  "dato": "2026-12-17T07:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-17T07:14:26Z",
+  "temaer": [],
+  "spor": "tall"
+ },
+ {
+  "id": "8b38dd362e897c34",
+  "tittel": "Kostnadsindeks for innenriks sjøfart",
+  "lenke": "https://www.ssb.no/transport-og-reiseliv/sjotransport/statistikk/kostnadsindeks-for-innenriks-sjofart",
+  "ingress": "Statistikken beskriver prisutviklingen for innsatsfaktorene i innenriks sjøtransport.",
+  "kilde": "SSB",
+  "kategori": "Statistikk",
+  "type": "",
+  "dato": "2026-12-17T07:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-17T07:14:26Z",
+  "temaer": [],
+  "spor": "tall"
+ },
+ {
+  "id": "fbc5a98bd952312c",
+  "tittel": "Elevar i grunnskolen",
+  "lenke": "https://www.ssb.no/utdanning/grunnskoler/statistikk/elevar-i-grunnskolen",
+  "ingress": "Statistikken inneheld informasjon om grunnskoleopplæring.",
+  "kilde": "SSB",
+  "kategori": "Statistikk",
+  "type": "",
+  "dato": "2026-12-17T07:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-17T07:14:26Z",
+  "temaer": [],
+  "spor": "tall"
+ },
+ {
+  "id": "6b020944405def7f",
+  "tittel": "Ny tilskuddsordning for økt produksjonskapasitet i norsk forsvarsindustri",
+  "lenke": "https://www.regjeringen.no/no/aktuelt/ny-tilskuddsordning-for-okt-produksjonskapasitet-i-norsk-forsvarsindustri/id3197643/",
+  "ingress": "Fra 1. januar trer en ny tilskuddsordning for økt produksjonskapasitet i kraft. Ordningen skal bidra til at norske forsvarsbedrifter kan utvide produksjon som er kritiske for å møte Forsvaret og NATOs behov.",
+  "kilde": "Regjeringen",
+  "kategori": "Regjering",
+  "type": "Nyhet",
+  "dato": "2026-12-17T06:50:00Z",
+  "viktig": false,
+  "funnet": "2026-12-17T07:14:26Z",
+  "temaer": [],
+  "spor": "lopende"
+ },
+ {
+  "id": "3583b6ea1a0aa718",
+  "tittel": "150 millionar kroner til forsking på inkludering av barn og unge",
+  "lenke": "https://www.regjeringen.no/no/aktuelt/150-millionar-kroner-til-forsking-pa-inkludering-av-barn-og-unge/id3197607/",
+  "ingress": "Korleis kan vi få fleire barn og unge med i fellesskapen? Det skal ti nye forskingsprosjekt bidra til å finne svar på. Ulike forskingsmiljø får no til saman 150 millionar kroner som ein del av samfunnsoppdraget til regjeringa «Ingen barn og unge utanfor!»",
+  "kilde": "Regjeringen",
+  "kategori": "Regjering",
+  "type": "Nyhet",
+  "dato": "2026-12-17T06:00:32Z",
+  "viktig": false,
+  "funnet": "2026-12-17T07:14:26Z",
+  "temaer": [],
+  "spor": "lopende"
+ },
+ {
+  "id": "38f306304cb3f125",
+  "tittel": "Regjeringen styrker arbeidet med sensitive teknologier og forskningssikkerhet",
+  "lenke": "https://www.regjeringen.no/no/aktuelt/regjeringen-styrker-arbeidet-med-sensitive-teknologier-og-forskningssikkerhet/id3197618/",
+  "ingress": "Norsk forskning og teknologi må beskyttes bedre. Nå vil regjeringen bygge opp et nasjonalt kompetansemiljø for sensitive teknologier og forskningssikkerhet, som skal utvikle kunnskap og verktøy som kan brukes av både offentlig og privat sektor. Det skal styrke Norges forsvarsevne, motstandskraft og …",
+  "kilde": "Regjeringen",
+  "kategori": "Regjering",
+  "type": "Nyhet",
+  "dato": "2026-12-17T05:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-17T07:14:26Z",
+  "temaer": [],
+  "spor": "lopende"
+ },
+ {
   "id": "244def5c4f2c07b1",
   "tittel": "Endringer i lov om helligdager og helligdagsfred (unntak for kinoforestillinger)",
   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200585",
@@ -1136,6 +1329,20 @@
   "funnet": "2026-12-15T16:46:00Z",
   "temaer": [],
   "spor": "tall"
+ },
+ {
+  "id": "650ef03650e5ffb9",
+  "tittel": "Etterlyser konkrete lovendringer",
+  "lenke": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1TWVBRUJDYi04b3Z0WkllbWlMTFVoZmktZVlueTRlR2FXbWhZS0JyZ3Zpckg2aTdLbHFqV05fUjd0THRQZ0Y3ZWVLV1kzS0tnSFNQMy11c1RVQmFSblN4NHVoMTRsbkkwVjdz?oc=5",
+  "ingress": "",
+  "kilde": "FrP",
+  "kategori": "Parti",
+  "type": "",
+  "dato": "2026-12-15T06:29:00Z",
+  "viktig": false,
+  "funnet": "2026-12-17T07:14:26Z",
+  "temaer": [],
+  "spor": "lopende"
  },
  {
   "id": "54976c682286bba0",

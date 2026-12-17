@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 17.12.2026 kl. 01:55. Viser de siste 14 dagene (412 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 17.12.2026 kl. 08:15. Viser de siste 14 dagene (419 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -28,6 +28,22 @@ _Sist oppdatert 17.12.2026 kl. 01:55. Viser de siste 14 dagene (412 saker). ★ 
 
 ## Alt nytt, dag for dag
 
+
+### Torsdag 17. desember
+
+- [Stadig færre førsteklassingar får si eiga digitale eining](https://www.regjeringen.no/no/aktuelt/stadig-farre-forsteklassingar-far-si-eiga-digitale-eining/id3197499/) — Regjeringen
+- [Lønnsgapet mellom kvinner og menn](https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/lonnsgapet-mellom-kvinner-og-menn) — SSB · _Arbeid og trygd_
+- [Mellomframskriving av tilbud av og etterspørsel etter utdanning mot 2050](https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/mellomframskriving-av-tilbud-av-og-ettersporsel-etter-utdanning-mot-2050) — SSB
+- [Modell for beregning av boligformue](https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/artikler/modell-for-beregning-av-boligformue2026) — SSB · _Ulikhet og fordeling, Bolig_
+- [Slik beregnes markedsverdien på boligen din](https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/artikler/slik-beregnes-markedsverdien-pa-boligen-din) — SSB · _Bolig_
+- [Pensjonsytelser i framtiden](https://www.ssb.no/sosiale-forhold-og-kriminalitet/trygd-og-stonad/artikler/pensjonsytelser-i-framtiden) — SSB · _Arbeid og trygd_
+- [Skatterekneskap](https://www.ssb.no/offentlig-sektor/skatteregnskap/statistikk/skatterekneskap) — SSB · _Skatt_
+- [Forskerpersonale](https://www.ssb.no/teknologi-og-innovasjon/forskning-og-innovasjon-i-naeringslivet/statistikk/forskerpersonale) — SSB
+- [Kostnadsindeks for innenriks sjøfart](https://www.ssb.no/transport-og-reiseliv/sjotransport/statistikk/kostnadsindeks-for-innenriks-sjofart) — SSB
+- [Elevar i grunnskolen](https://www.ssb.no/utdanning/grunnskoler/statistikk/elevar-i-grunnskolen) — SSB
+- [Ny tilskuddsordning for økt produksjonskapasitet i norsk forsvarsindustri](https://www.regjeringen.no/no/aktuelt/ny-tilskuddsordning-for-okt-produksjonskapasitet-i-norsk-forsvarsindustri/id3197643/) — Regjeringen
+- [150 millionar kroner til forsking på inkludering av barn og unge](https://www.regjeringen.no/no/aktuelt/150-millionar-kroner-til-forsking-pa-inkludering-av-barn-og-unge/id3197607/) — Regjeringen
+- [Regjeringen styrker arbeidet med sensitive teknologier og forskningssikkerhet](https://www.regjeringen.no/no/aktuelt/regjeringen-styrker-arbeidet-med-sensitive-teknologier-og-forskningssikkerhet/id3197618/) — Regjeringen
 
 ### Onsdag 16. desember
 
@@ -112,6 +128,7 @@ _Sist oppdatert 17.12.2026 kl. 01:55. Viser de siste 14 dagene (412 saker). ★ 
 - [Kollektivtransport](https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/kollektivtransport) — SSB
 - [Jernbanetransport](https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/jernbanetransport) — SSB
 - [Utenrikshandel med varer](https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer) — SSB
+- [Etterlyser konkrete lovendringer](https://news.google.com/rss/articles/CBMia0FVX3lxTFA1TWVBRUJDYi04b3Z0WkllbWlMTFVoZmktZVlueTRlR2FXbWhZS0JyZ3Zpckg2aTdLbHFqV05fUjd0THRQZ0Y3ZWVLV1kzS0tnSFNQMy11c1RVQmFSblN4NHVoMTRsbkkwVjdz?oc=5) — FrP
 - [Vi må forsterke IT-sikkerhetssystemene våre – lanserer veikart for overgang til kvantesikker kryptografi](https://www.regjeringen.no/no/aktuelt/vi-ma-forsterke-it-sikkerhetssystemene-vare-lanserer-veikart-for-overgang-til-kvantesikker-kryptografi/id3197178/) — Regjeringen
 - [Representantforslag om å reversere teoretiseringa av norsk skole og kutte timetall](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-079s/) — Stortinget – representantforslag · Dokument 8:79 S
 - [Representantforslag om å stanse den varslede økningen i nettleien fra 1. januar 2027](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-080s/) — Stortinget – representantforslag · Dokument 8:80 S · _Energi og strøm_
@@ -469,13 +486,6 @@ _Sist oppdatert 17.12.2026 kl. 01:55. Viser de siste 14 dagene (412 saker). ★ 
 - [Markering av FNs internasjonale dag for personer med funksjonsnedsettelser](https://www.regjeringen.no/no/aktuelt/markering-av-fns-internasjonale-dag-for-personer-med-funksjonsnedsettelser/id3195678/) — Regjeringen
 - [Finanstilsynets strategi mot 2030](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/finanstilsynets-strategi-mot-2030/) — Finanstilsynet
 - [Finansielt utsyn – desember 2026](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/finansielt-utsyn--desember-2026/) — Finanstilsynet · _Arbeid og trygd, Bolig_
-- [Høy yrkesdeltakelse blant mange norskfødte med innvandrerforeldre](https://www.ssb.no/befolkning/innvandrere/artikler/hoy-yrkesdeltakelse-blant-mange-norskfodte-med-innvandrerforeldre) — SSB · _Arbeid og trygd_
-- [Energifattigdom i Norge](https://www.ssb.no/energi-og-industri/energi/artikler/energifattigdom-i-norge) — SSB · _Ulikhet og fordeling, Energi og strøm_
-- [Husholdningene styrker sin finansielle stilling](https://www.ssb.no/nasjonalregnskap-og-konjunkturer/finansregnskap/statistikk/finansielle-sektorregnskaper/artikler/husholdningene-styrker-sin-finansielle-stilling) — SSB · _Ulikhet og fordeling_
-- [Auke i hotellovernattingar i oktober](https://www.ssb.no/transport-og-reiseliv/reiseliv/statistikk/overnattingar/artikler/auke-i-hotellovernattingar-i-oktober) — SSB
-- [Finansielle sektorregnskaper](https://www.ssb.no/nasjonalregnskap-og-konjunkturer/finansregnskap/statistikk/finansielle-sektorregnskaper) — SSB
-- [Overnattingar](https://www.ssb.no/transport-og-reiseliv/reiseliv/statistikk/overnattingar) — SSB
-- [Kostnadsindeks for buss](https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/kostnadsindeks-for-buss) — SSB
 
 ## Status for kildene
 
