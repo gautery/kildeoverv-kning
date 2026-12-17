@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 16.12.2026 kl. 19:55. Viser de siste 14 dagene (422 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 17.12.2026 kl. 01:55. Viser de siste 14 dagene (412 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -19,13 +19,11 @@ _Sist oppdatert 16.12.2026 kl. 19:55. Viser de siste 14 dagene (422 saker). ★ 
 
 ## Kommer fra SSB (relevant for temaene dine)
 
-- **17.12** – [Skatterekneskap, Tall for november 2026](https://www.ssb.no/offentlig-sektor/skatteregnskap/statistikk/skatterekneskap) · _Skatt_
 - **21.12** – [Grunnlag for arbeidsgiveravgift, Tall for november 2026](https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/grunnlag-for-arbeidsgiveravgift) · _Skatt_
 - **22.12** – [Antall arbeidsforhold og lønn, Tall for november 2026](https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/antall-arbeidsforhold-og-lonn) · _Arbeid og trygd_
 - **22.12** – [Skatt for personer, Tall for 2025](https://www.ssb.no/inntekt-og-forbruk/skatt-for-personer/statistikk/skatt-for-personer) · _Skatt_
 - **06.01** – [Digitalisering og IKT i offentlig sektor, Tall for 2026](https://www.ssb.no/teknologi-og-innovasjon/informasjons-og-kommunikasjonsteknologi-ikt/statistikk/digitalisering-og-ikt-i-offentlig-sektor) · _Offentlige finanser_
 - **11.01** – [Prisindeks for brukte boliger, Tall for 4. kvartal 2026](https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger) · _Bolig_
-- **15.01** – [Skatterekneskap, Tall for desember 2026](https://www.ssb.no/offentlig-sektor/skatteregnskap/statistikk/skatterekneskap) · _Skatt_
 - **15.01** – [Inntekt og formue for husholdninger, Tall for 2025](https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger) · _Ulikhet og fordeling_
 
 ## Alt nytt, dag for dag
@@ -478,16 +476,6 @@ _Sist oppdatert 16.12.2026 kl. 19:55. Viser de siste 14 dagene (422 saker). ★ 
 - [Finansielle sektorregnskaper](https://www.ssb.no/nasjonalregnskap-og-konjunkturer/finansregnskap/statistikk/finansielle-sektorregnskaper) — SSB
 - [Overnattingar](https://www.ssb.no/transport-og-reiseliv/reiseliv/statistikk/overnattingar) — SSB
 - [Kostnadsindeks for buss](https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/kostnadsindeks-for-buss) — SSB
-- [Dokument 8:68 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-068s/) — Stortinget – representantforslag · _Bolig_
-- [Dokument 8:67 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-067s/) — Stortinget – representantforslag · _Velferd og privatisering_
-- [Innst. 99 L (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-099l/) — Stortinget – innstillinger · _Energi og strøm_
-- [Innstilling frå næringskomiteen om Representantforslag fra stortingsrepresentantene Kari Sofie Bjørnsen, Mahmoud Farahmand, Bård Ludvig Thorheim, Mudassar Kapur, Tage Pettersen og Aleksander Stokkebø om en nasjonal …](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-091s/) — Stortinget – innstillinger · Innst. 91 S
-- [Innst. 100 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-100s/) — Stortinget – innstillinger
-- [Innstilling fra helse- og omsorgskomiteen om samtykke til godkjenning av EØS-komiteen si avgjerd nr. 70/2026 om innlemming av forordninga i EØS-avtalen](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-103s/) — Stortinget – innstillinger · Innst. 103 S · _EU og EØS_
-- [Innstilling fra helse- og omsorgskomiteen om Endringar i lov om medisinsk utstyr (gjennomføring av forordning (EU) 2024/568 om gebyrer og avgifter som skal betales til Det europeiske legemiddelbyrå (EMA))](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-102l/) — Stortinget – innstillinger · Innst. 102 L · _Skatt, EU og EØS_
-- [Lovvedtak om endringer i regnskapsloven mv. (forenkling)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-005/) — Stortinget – lovvedtak · Lovvedtak 5
-- [Lovvedtak om endringer i verdipapirfondloven (adgang til å inngå inntektsdelingsavtaler)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-004/) — Stortinget – lovvedtak · Lovvedtak 4
-- [Lovvedtak om endringer i utlendingsloven (familiegjenforening med barn m.m.)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-003/) — Stortinget – lovvedtak · Lovvedtak 3
 
 ## Status for kildene
 
