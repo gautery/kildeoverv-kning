@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 18.12.2026 kl. 06:15. Viser de siste 14 dagene (431 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 18.12.2026 kl. 12:21. Viser de siste 14 dagene (438 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -14,8 +14,6 @@ _Sist oppdatert 18.12.2026 kl. 06:15. Viser de siste 14 dagene (431 saker). ★ 
 - **[Prop. 36 L (2026–2027) - Endringer i politiloven (skjulte tvangsmidler i forebyggende øyemed)](https://www.regjeringen.no/no/dokumenter/prop.-36-l-20262027/id3196210/)** – Proposisjon, 11.12
 - **[Norges støtte av våpensystem i tråd med Ukrainas behov](https://kommunikasjon.ntb.no/pressemelding/19165663/norges-stotte-av-vapensystem-i-trad-med-ukrainas-behov?lang=no)** – Riksrevisjonen, 08.12
 - **[Innovasjon Noreg bør forbetre sin praksis for å utløyse prosjekta med størst potensial for vekst og verdiskaping](https://kommunikasjon.ntb.no/pressemelding/19164078/innovasjon-noreg-bor-forbetre-sin-praksis-for-a-utloyse-prosjekta-med-storst-potensial-for-vekst-og-verdiskaping?lang=no)** – Riksrevisjonen, 08.12
-- **[Prop. 33 L (2026–2027) - Lov om beskyttelse av norsk forsvarsteknologi (forsvarsteknologiloven)](https://www.regjeringen.no/no/dokumenter/prop.-33-l-20262027/id3195440/)** – Proposisjon, 04.12
-- **[Prop. 30 L (2026–2027) - Endringer i vassdragsreguleringsloven og vannfallrettighetsloven (felles konsesjonskraftpris)](https://www.regjeringen.no/no/dokumenter/prop.-30-l-20262027/id3195492/)** – Proposisjon, 04.12
 
 ## Kommer fra SSB (relevant for temaene dine)
 
@@ -32,8 +30,46 @@ _Sist oppdatert 18.12.2026 kl. 06:15. Viser de siste 14 dagene (431 saker). ★ 
 
 ### Fredag 18. desember
 
+- [Regjeringa vil ha Noreg med i ny WTO-avtale om elektronisk handel](https://www.regjeringen.no/no/aktuelt/regjeringa-vil-ha-noreg-med-i-ny-wto-avtale-om-elektronisk-handel/id3198043/) — Regjeringen
+- [Høring av forslag til forskrift til mineralloven om nasjonal sikkerhet](https://www.regjeringen.no/no/dokumenter/horing-av-forslag-til-forskrift-til-mineralloven-om-nasjonal-sikkerhet/id3197982/) — Regjeringen · Høring
+- [Endringar i lover og regler frå 1. januar 2027 frå Energidepartementet](https://www.regjeringen.no/no/aktuelt/endringar-i-lover-og-regler-fra-1.-januar-2027-fra-energidepartementet/id3197963/) — Regjeringen · _Energi og strøm_
+- [Endringer i lover og regler fra 1. januar 2027 fra Kommunal- og distriktsdepartementet](https://www.regjeringen.no/no/aktuelt/endringer-i-lover-og-regler-fra-1.-januar-2027/id3197958/) — Regjeringen
+- [Vil styrke kontrollen med norske mineralressursar](https://www.regjeringen.no/no/aktuelt/vil-styrke-kontrollen-med-norske-mineralressursar/id3197978/) — Regjeringen
+- [Mobilitet i helse- og omsorgstjenestene i perioden 2015–2025](https://www.fafo.no/publikasjoner/fafo-rapporter/mobilitet-i-helse-og-omsorgstjenestene-i-perioden-2015-2025) — Fafo · _Arbeid og trygd_
+- [Kompetanseløft 2025 og bærekraftig bemanning](https://www.fafo.no/publikasjoner/fafo-rapporter/kompetanseloft-2025-og-baerekraftig-bemanning) — Fafo
+- [Gode grunner til å velge norsk juletre](https://www.regjeringen.no/no/aktuelt/gode-grunner-til-a-velge-norsk-juletre/id3198025/) — Regjeringen
+- [Nye regler om avskoging i EU](https://www.regjeringen.no/no/aktuelt/nye-regler-om-avskoging-i-eu/id3198017/) — Regjeringen · _EU og EØS_
+- [Senterpartiet krever mer bruk av norsk kjøtt, frukt og grønt i Forsvaret](https://www.senterpartiet.no/aktuelt/senterpartiet-krever-mer-bruk-av-norsk-kjott-frukt-og-gront-i-forsvaret) — Senterpartiet
+- [Høring – Forslag til forskrifter om tildeling av tilskudd fra Fondet for forskningsavgift på landbruksprodukter og FoU-midler over jordbruksavtalen](https://www.regjeringen.no/no/dokumenter/horing-forslag-til-forskrifter-om-tildeling-av-tilskudd-fra-fondet-for-forskningsavgift-pa-landbruksprodukter-og-fou-midler-over-jordbruksavtalen/id3194206/) — Regjeringen · Høring · _Skatt_
+- [Høring - Endringer i valutaregisterloven - Utlendingsmyndighetenes tilgang til og bruk av opplysninger fra valutaregisteret](https://www.regjeringen.no/no/dokumenter/horing-endringer-i-valutaregisterloven-utlendingsmyndighetenes-tilgang-til-og-bruk-av-opplysninger-fra-valutaregisteret/id3197696/) — Regjeringen · Høring
+- [Foreslår lovendringer i forbindelse med ikraftsettingen av ny forvaltningslov](https://www.regjeringen.no/no/aktuelt/foreslar-lovendringer-i-forbindelse-med-ikraftsettingen-av-ny-forvaltningslov/id3197960/) — Regjeringen
+- [Foreslår å unnta vindkraftverk fra naturskadeforsikringsordningen](https://www.regjeringen.no/no/aktuelt/foreslar-a-unnta-vindkraftverk-fra-naturskadeforsikringsordningen/id3197961/) — Regjeringen
+- [Tildelingsbrev, instrukser og årsrapporter – Barne- og familiedepartementet](https://www.regjeringen.no/no/dokument/dep/bld/tildelingsbrev-2/tildelingsbrev-og-arsrapporter---barne--og-likestillingsdepartementet/id2588226/) — Regjeringen
+- [Høring – forslag om at vindkraftverk unntas fra naturskadeforsikringsordningen, mv.](https://www.regjeringen.no/no/dokumenter/horing-forslag-om-at-vindkraftverk-unntas-fra-naturskadeforsikringsordningen-mv/id3197713/) — Regjeringen · Høring
+- [Høring – Endringer i forvaltningsloven og sektorlovgivningen i forbindelse med ikraftsetting av ny forvaltningslov](https://www.regjeringen.no/no/dokumenter/horing-endringer-i-forvaltningsloven-og-sektorlovgivningen-i-forbindelse-med-ikraftsetting-av-ny-forvaltningslov/id3197947/) — Regjeringen · Høring
+- [Høring - oppdatering av forskrift om ikke-samarbeidsvillige jurisdiksjoner for skatteformål](https://www.regjeringen.no/no/dokumenter/horing-oppdatering-av-forskrift-om-ikke-samarbeidsvillige-jurisdiksjoner-for-skatteformal2/id3197948/) — Regjeringen · Høring · _Skatt_
+- [LIFEWOOD får rundt 60 millioner kroner til åpen plattform for boligblokker i tre](https://www.regjeringen.no/no/aktuelt/lifewood-far-rundt-60-millioner-kroner-til-apen-plattform-for-boligblokker-i-tre/id3197946/) — Regjeringen · _Bolig_
+- [Det europeiske systemrisikorådets svar på EU-kommisjonens meddelelse om konkurransekraft i banksektoren](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/det-europeiske-systemrisikoradets-svar-pa-eu-kommisjonens-meddelelse-om-konkurransekraft-i/) — Finanstilsynet · _Markedsmakt og konkurranse, EU og EØS_
+- [Ny rapport om norske fartøys deltakelse etter Deepwater Horizon-ulykken](https://www.regjeringen.no/no/aktuelt/ny-rapport-om-norske-fartoys-deltakelse-etter-deepwater-horizon-ulykken/id3197940/) — Regjeringen
+- [Føretaka overlevde marginalt betre i 2024, trass urolege tider](https://www.ssb.no/virksomheter-foretak-og-regnskap/virksomheter-og-foretak/statistikk/foretak/artikler/foretaka-overlevde-marginalt-betre-i-2024-trass-urolege-tider) — SSB
+- [69 prosent av strandsonen er tilgjengelig](https://www.ssb.no/natur-og-miljo/areal/statistikk/byggeaktivitet-i-strandsonen/artikler/69-prosent-av-strandsonen-er-tilgjengelig) — SSB
+- [Kommunale avløp 2025](https://www.ssb.no/natur-og-miljo/vann-og-avlop/artikler/kommunale-avlop-2025) — SSB
+- [Norske husholdninger på topp tre i forbruk i Europa](https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/sammenlikning-av-prisniva-i-europa/artikler/norske-husholdninger-pa-topp-tre-i-forbruk-i-europa) — SSB · _EU og EØS_
+- [Eitt av tre barn i barnevernet får også hjelp frå psykisk helsevern](https://www.ssb.no/sosiale-forhold-og-kriminalitet/barne-og-familievern/statistikk/barnevern/artikler/eitt-av-tre-barn-i-barnevernet-far-ogsa-hjelp-fra-psykisk-helsevern) — SSB
+- [Opphoping av fattigdomsproblem](https://www.ssb.no/sosiale-forhold-og-kriminalitet/levekar/artikler/opphoping-av-fattigdomsproblem) — SSB · _Ulikhet og fordeling, EU og EØS_
+- [Hva skjuler seg i sekken til nissen i år?](https://www.ssb.no/utenriksokonomi/utenrikshandel/artikler/hva-skjuler-seg-i-sekken-til-nissen-i-ar) — SSB
+- [Føretak](https://www.ssb.no/virksomheter-foretak-og-regnskap/virksomheter-og-foretak/statistikk/foretak) — SSB
+- [Byggeaktivitet i strandsonen](https://www.ssb.no/natur-og-miljo/areal/statistikk/byggeaktivitet-i-strandsonen) — SSB
+- [Sammenlikning av prisnivå i Europa](https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/sammenlikning-av-prisniva-i-europa) — SSB
+- [Regjeringen ønsker aktivitet i Sydvaranger gruve](https://www.regjeringen.no/no/aktuelt/regjeringen-onsker-aktivitet-i-sydvaranger-gruve/id3197945/) — Regjeringen
 - [Innsynskrav om vannverk i flere kommuner](https://www.regjeringen.no/no/aktuelt/innsynskrav-om-vannverk-i-flere-kommuner/id3197938/) — Regjeringen
 - [Anmodning om å avvente behandlingen av innsynskrav som gjelder vannverk](https://www.regjeringen.no/no/dokumenter/postadresse-postboks-8011-dep-0030-oslo-postmottakhod.dep.no-kontoradresse-teatergt.-9-www.hod.dep.no-telefon-22-24-90-90-org.nr.-983-887-406-avdeling-folkehelseavdelingen-saksbehandler-line-vold-22-24/id3197937/) — Regjeringen · Dokument
+- [Dokument 8:95 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-095s/) — Stortinget – representantforslag
+- [Representantforslag om å fjerne særnorske klimakrav for offshoreskip](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-094s/) — Stortinget – representantforslag · Dokument 8:94 S
+- [Dokument 8:93 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-093s/) — Stortinget – representantforslag
+- [Representantforslag om byggestart for E39 Figgjo–Ålgård i 2027](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-092s/) — Stortinget – representantforslag · Dokument 8:92 S
+- [Representantforslag om arbeid mot sosial dumping, fagforeningsknusing og hemmelighold i datasenternæringa](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-088s/) — Stortinget – representantforslag · Dokument 8:88 S
+- [Representantforslag om å la Nav bruke skjønn ved stønad til spesialutstyr til bil](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-089s/) — Stortinget – representantforslag · Dokument 8:89 S · _Arbeid og trygd_
 - [Unemployment by sex and age - monthly data (UNE_RT_M)](https://ec.europa.eu/eurostat/databrowser/product/page/UNE_RT_M) — Eurostat · Oppdaterte data · _Arbeid og trygd_
 
 ### Torsdag 17. desember
@@ -468,37 +504,6 @@ _Sist oppdatert 18.12.2026 kl. 06:15. Viser de siste 14 dagene (431 saker). ★ 
 - [Utenrikspolitisk kavalkade: Hva preget verden i 2026 – og hva venter oss i 2027?](https://www.regjeringen.no/no/aktuelt/hva-preget-verden-i-2026-og-hva-venter-oss-i-2027/id3195882/) — Regjeringen
 - [Nye kontrakter: Posten og Helthjem skal levere aviser i distriktet](https://www.regjeringen.no/no/aktuelt/nye-kontrakter-posten-og-helthjem-skal-levere-aviser-i-distriktet/id3195818/) — Regjeringen · _Velferd og privatisering_
 - [Tale ved Nordlyskonferansen i Harstad](https://www.regjeringen.no/no/aktuelt/nordlyskonferansen-i-harstad/id3195841/) — Regjeringen
-- [Vil gjøre det vanskeligere å være ung kriminell](https://hoyre.no/2026/12/04/vil-gjore-det-vanskeligere-a-vaere-ung-kriminell/) — Høyre
-- [Høring - forslag til endringer i gjeldsinformasjonsloven og gjeldsinformasjonsforskriften](https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-gjeldsinformasjonsloven-og-gjeldsinformasjonsforskriften-endringer-i-bruken-av-gjeldsopplysninger/id3195787/) — Regjeringen · Høring
-- [Høyring av endringar i gjeldsinformasjonslova: Vil endre lova for å hindre misbruk av gjeldsinformasjon](https://www.regjeringen.no/no/aktuelt/vil-endre-lova-for-a-hindre-misbruk-av-gjeldsinformasjon/id3195826/) — Regjeringen
-- [Budsjettavtalen er klar: Færre flyktninger, mindre byråkrati og mer til skolen](https://news.google.com/rss/articles/CBMisAFBVV95cUxOZXFfdm9ydUFmZlAxejVSREV1QlZKSFdURTdqb3hwRkdoOS1nMkZzZHcxLTREZG5ONkZYbE1qd2QxU2w5MnpZeV9Ic2tadTNuay1XQ3B3T1ZwdHROSC14a3RvdzBaU3IwN3Nod2s4TUhXclgyMHI0ZG90Rl84Y1I4b3ItTUxqTEFGTU5HcnJSb18ybjkxaWx1Nkk3UnBocGs1VEtiUlpucWM1RWpPOHF0ZA?oc=5) — FrP · _Offentlige finanser_
-- [Gratulasjon til statsministeren i Sverige](https://www.regjeringen.no/no/dokumenter/gratulasjon-til-statsministeren-i-sverige/id3196241/) — Regjeringen · Dokument
-- [Vernar 16 skogområde i Trøndelag og Nordland](https://www.regjeringen.no/no/aktuelt/vernar-16-skogomrade-i-trondelag-og-nordland/id3195836/) — Regjeringen
-- [Kommunene kan innføre cruiseavgift](https://www.regjeringen.no/no/aktuelt/kommunene-kan-innfore-cruiseavgift/id3195815/) — Regjeringen · _Skatt_
-- [Fastsettelse av forskrift om kommunal cruiseavgift (cruiseavgiftsforskriften)](https://www.regjeringen.no/no/dokumenter/fastsettelse-av-forskrift-om-kommunal-cruiseavgift-cruiseavgiftsforskriften/id3195820/) — Regjeringen · Dokument · _Skatt_
-- [Fastsetting og endring av forskrifter om vern av tolv skogområder i Trøndelag fylke og fire skogområder i Nordland fylke](https://www.regjeringen.no/no/dokumenter/fastsetting-og-endring-av-forskrifter-om-vern-av-tolv-skogomrader-i-trondelag-fylke-og-fire-skogomrader-i-nordland-fylke/id3195728/) — Regjeringen · Dokument
-- ★ [Prop. 33 L (2026–2027) - Lov om beskyttelse av norsk forsvarsteknologi (forsvarsteknologiloven)](https://www.regjeringen.no/no/dokumenter/prop.-33-l-20262027/id3195440/) — Regjeringen · Proposisjon
-- ★ [Prop. 30 L (2026–2027) - Endringer i vassdragsreguleringsloven og vannfallrettighetsloven (felles konsesjonskraftpris)](https://www.regjeringen.no/no/dokumenter/prop.-30-l-20262027/id3195492/) — Regjeringen · Proposisjon · _Energi og strøm_
-- [Lik pris på konsesjonskraft for alle vasskraftkommunar](https://www.regjeringen.no/no/aktuelt/lik-pris-pa-konsesjonskraft-for-alle-vasskraftkommunar/id3195810/) — Regjeringen · _Energi og strøm_
-- [Regjeringen foreslår ny lov om beskyttelse av norsk forsvarsteknologi](https://www.regjeringen.no/no/aktuelt/regjeringen-foreslar-ny-lov-om-beskyttelse-av-norsk-forsvarsteknologi/id3195780/) — Regjeringen
-- [Krever strakstiltak for togmangelen](https://www.regjeringen.no/no/aktuelt/krever-strakstiltak-for-togmangelen/id3195821/) — Regjeringen
-- [Milla Skaug Ødegaard utnevnt til ny statssekretær i Utenriksdepartementet](https://www.regjeringen.no/no/aktuelt/milla-skaug-odegaard-utnevnt-til-ny-statssekretar-i-utenriksdepartementet/id3195781/) — Regjeringen
-- [Eivind Vad Petersson utnevnt til ny statssekretær i Forsvarsdepartementet](https://www.regjeringen.no/no/aktuelt/eivind-vad-petersson-utnevnt-til-ny-statssekretar-i-forsvarsdepartementet/id3195795/) — Regjeringen
-- [Offisielt fra statsråd 4. desember 2026](https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-4.-desember-2026/id3195786/) — Regjeringen · _Skatt_
-- [Endringar blant statssekretærane](https://www.regjeringen.no/no/aktuelt/endringar-blant-statssekretarane18/id3195789/) — Regjeringen
-- [Mer penger til vaksiner og medisiner](https://news.google.com/rss/articles/CBMicEFVX3lxTE96X2tucFRHQjc3U194eFN3Tk9EWjB1dmxtdzdvS2x1MnJfSWphcTVyZWhwVHhJQWpQbkFxR0Y0aGhSUFJzS0VBaUgyeF96eEpPN1J2em8yNGZ2YXQ1cDZtMTVIRmdiVXhxcHppU3pNX0U?oc=5) — FrP
-- [Ny strategi peker ut retningen for energiforskningen mot 2050](https://www.regjeringen.no/no/aktuelt/ny-strategi-peker-ut-retningen-for-energiforskningen-mot-2050/id3195806/) — Regjeringen · _Energi og strøm_
-- [Nå går startskuddet for Statens arkitekturpris 2027](https://www.regjeringen.no/no/aktuelt/na-gar-startskuddet-for-statens-arkitekturpris-2027/id3195721/) — Regjeringen · _Markedsmakt og konkurranse_
-- [Samlet i Oslo til toppmøte om sikkerheten i verdensrommet](https://www.regjeringen.no/no/aktuelt/samlet-i-oslo-til-toppmote-om-sikkerheten-i-verdensrommet/id3195664/) — Regjeringen
-- [Framleis stabile utslepp frå jordbruket i 2025](https://www.ssb.no/jord-skog-jakt-og-fiskeri/jordbruk/artikler/framleis-stabile-utslepp-fra-jordbruket-i-2025) — SSB
-- [Nedgang i byggavfallsmengden i 2025](https://www.ssb.no/natur-og-miljo/avfall/statistikk/avfall-fra-byggeaktivitet/artikler/nedgang-i-byggavfallsmengden-i-2025) — SSB
-- [Økning i avfallsmengden i 2025](https://www.ssb.no/natur-og-miljo/avfall/statistikk/avfallsregnskapet/artikler/okning-i-avfallsmengden-i-2025) — SSB
-- [Mesteparten av farlig avfall går til deponering](https://www.ssb.no/natur-og-miljo/avfall/statistikk/farlig-avfall/artikler/mesteparten-av-farlig-avfall-gar-til-deponering) — SSB
-- [Grønnere veitrafikk](https://www.ssb.no/natur-og-miljo/forurensning-og-klima/artikler/gronnere-veitrafikk) — SSB · _Energi og strøm_
-- [Rekneskap for ikkje-finansielle føretaks utanlandsfinansiering](https://www.ssb.no/virksomheter-foretak-og-regnskap/regnskap/statistikk/rekneskap-for-ikkje-finansielle-foretaks-utanlandsfinansiering) — SSB
-- [Avfallsregnskapet](https://www.ssb.no/natur-og-miljo/avfall/statistikk/avfallsregnskapet) — SSB
-- [Avfall fra byggeaktivitet](https://www.ssb.no/natur-og-miljo/avfall/statistikk/avfall-fra-byggeaktivitet) — SSB
-- [Farlig avfall](https://www.ssb.no/natur-og-miljo/avfall/statistikk/farlig-avfall) — SSB
 
 ## Status for kildene
 
