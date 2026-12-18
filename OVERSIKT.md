@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 18.12.2026 kl. 00:37. Viser de siste 14 dagene (429 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 18.12.2026 kl. 06:15. Viser de siste 14 dagene (431 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -32,6 +32,8 @@ _Sist oppdatert 18.12.2026 kl. 00:37. Viser de siste 14 dagene (429 saker). ★ 
 
 ### Fredag 18. desember
 
+- [Innsynskrav om vannverk i flere kommuner](https://www.regjeringen.no/no/aktuelt/innsynskrav-om-vannverk-i-flere-kommuner/id3197938/) — Regjeringen
+- [Anmodning om å avvente behandlingen av innsynskrav som gjelder vannverk](https://www.regjeringen.no/no/dokumenter/postadresse-postboks-8011-dep-0030-oslo-postmottakhod.dep.no-kontoradresse-teatergt.-9-www.hod.dep.no-telefon-22-24-90-90-org.nr.-983-887-406-avdeling-folkehelseavdelingen-saksbehandler-line-vold-22-24/id3197937/) — Regjeringen · Dokument
 - [Unemployment by sex and age - monthly data (UNE_RT_M)](https://ec.europa.eu/eurostat/databrowser/product/page/UNE_RT_M) — Eurostat · Oppdaterte data · _Arbeid og trygd_
 
 ### Torsdag 17. desember
