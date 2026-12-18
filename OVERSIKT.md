@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 18.12.2026 kl. 18:43. Viser de siste 14 dagene (484 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 18.12.2026 kl. 22:56. Viser de siste 14 dagene (485 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -35,6 +35,8 @@ _Sist oppdatert 18.12.2026 kl. 18:43. Viser de siste 14 dagene (484 saker). ★ 
 
 ### Fredag 18. desember
 
+- [Garanterte pensjonsprodukter: Utsatt virkning for deler av regelverket](https://www.regjeringen.no/no/aktuelt/utsatt-virkning-for-deler-av-regelverket/id3197881/) — Regjeringen · _Arbeid og trygd_
+- [Forskrift om endring av forskrift om ikrafttredelse og overgangsregler til lov om endringer i foretakspensjonsloven og forsikringsvirksomhetsloven (forvaltning av garanterte pensjonsprodukter)](https://www.regjeringen.no/no/dokumenter/forskrift-om-endring-av-forskrift-om-ikrafttredelse-og-overgangsregler-til-lov-om-endringer-i-foretakspensjonsloven-og-forsikringsvirksomhetsloven-forvaltning-av-garanterte-pensjonsprodukter/id3198208/) — Regjeringen · Dokument · _Arbeid og trygd_
 - [Årets rapporter om lakseluspåvirkning er klare](https://www.regjeringen.no/no/aktuelt/ny-side12/id3198120/) — Regjeringen
 - [Tematilsyn – Kvalitetsstyring](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/tematilsyn--kvalitetsstyring/) — Finanstilsynet
 - [Utenriksdepartementet skjerper reiseadvarselen for Mosambik](https://www.regjeringen.no/no/aktuelt/utenriksdepartementet-skjerper-reiseadvarselen-for-mosambik/id3198160/) — Regjeringen
@@ -551,10 +553,6 @@ _Sist oppdatert 18.12.2026 kl. 18:43. Viser de siste 14 dagene (484 saker). ★ 
 - [Produksjonsindeks for tjenester](https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/produksjonsindeks-for-tjenester) — SSB
 - [Omsetningsindeks for tjenester](https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/omsetningsindeks-for-tjenester) — SSB
 - [Representantforslag om å redde Amandaprisen](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-069s/) — Stortinget – representantforslag · Dokument 8:69 S
-
-### Fredag 4. desember
-
-- [Norge takker FNs torturkomite for konstruktiv dialog](https://www.regjeringen.no/no/aktuelt/norge-takker-fns-torturkomite-for-konstruktiv-dialog/id3195931/) — Regjeringen
 
 ## Status for kildene
 
