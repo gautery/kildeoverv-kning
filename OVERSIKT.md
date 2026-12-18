@@ -1,9 +1,14 @@
 # Kildeovervåkning
 
-_Sist oppdatert 18.12.2026 kl. 12:21. Viser de siste 14 dagene (438 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 18.12.2026 kl. 18:43. Viser de siste 14 dagene (484 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
+- **[Prop. 42 L (2026–2027) - Endringer i utlendingsloven (utvidelse av antall år det kan gis midlertidig kollektiv beskyttelse)](https://www.regjeringen.no/no/dokumenter/prop.-42-l-20262027/id3197571/)** – Proposisjon, 18.12
+- **[Prop. 40 L (2026–2027) - Lov om aldersgrense for bruk av sosiale medier (so-me-loven)](https://www.regjeringen.no/no/dokumenter/prop.-40-l-20262027/id3197528/)** – Proposisjon, 18.12
+- **[Prop. 44 LS (2026–2027) - Endringer i verdipapirsentralloven og verdipapirhandelloven (gjennomføring av endringer i verdipapirsentralforordningen) og samtykke til godkjenning av EØS-komiteens beslutninger nr. 341/2026 og nr. 312/2026](https://www.regjeringen.no/no/dokumenter/prop.-44-ls-20262027/id3197672/)** – Proposisjon, 18.12
+- **[Prop. 43 S (2026–2027) - Samtykke til inngåelse av avtale om elektronisk handel fremforhandlet i Verdens handelsorganisasjon (WTO) av 28. mars 2026](https://www.regjeringen.no/no/dokumenter/prop.-43-s-20262027/id3197657/)** – Proposisjon, 18.12
+- **[Prop. 41 L (2026–2027) - Endringer i folketrygdloven (lovvalg og medlemskap i folketrygden for lokalt ansatte ved norske utenriksstasjoner)](https://www.regjeringen.no/no/dokumenter/prop.-41-l-20262027/id3197545/)** – Proposisjon, 18.12
 - **[NOU 2026: 16 - En mer treffsikker bostøtte](https://www.regjeringen.no/no/dokumenter/nou-2026-16/id3197323/)** – NOU, 16.12
 - **[25 milliarder til CO₂-fangst og -lagring: Arbeidet med å sikre gevinster bør styrkes](https://kommunikasjon.ntb.no/pressemelding/19177030/25-milliarder-til-co-fangst-og-lagring-arbeidet-med-a-sikre-gevinster-bor-styrkes?lang=no)** – Riksrevisjonen, 15.12
 - **[Prop. 39 L (2026–2027) - Endringer i jordlova og skogbrukslova (omdisponering fra skog til innmarksbeite, overtredelsesgebyr mv.)](https://www.regjeringen.no/no/dokumenter/prop.-39-l-20262027/id3196539/)** – Proposisjon, 11.12
@@ -30,6 +35,59 @@ _Sist oppdatert 18.12.2026 kl. 12:21. Viser de siste 14 dagene (438 saker). ★ 
 
 ### Fredag 18. desember
 
+- [Årets rapporter om lakseluspåvirkning er klare](https://www.regjeringen.no/no/aktuelt/ny-side12/id3198120/) — Regjeringen
+- [Tematilsyn – Kvalitetsstyring](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/tematilsyn--kvalitetsstyring/) — Finanstilsynet
+- [Utenriksdepartementet skjerper reiseadvarselen for Mosambik](https://www.regjeringen.no/no/aktuelt/utenriksdepartementet-skjerper-reiseadvarselen-for-mosambik/id3198160/) — Regjeringen
+- [Tildelingsbrev, årsrapporter og instrukser fra Kunnskapsdepartementet](https://www.regjeringen.no/no/dokument/dep/kd/Tildelingsbrev/id753324/) — Regjeringen
+- [Nytt regelverk om strukturgevinst fastsatt](https://www.regjeringen.no/no/aktuelt/ny-side11/id3198093/) — Regjeringen · _Ulikhet og fordeling_
+- [Nye regler om måling og fakturering av varme, kjøling og varmt tappevann på høring](https://www.regjeringen.no/no/aktuelt/nye-regler-om-maling-og-fakturering-av-varme-kjoling-og-varmt-tappevann-pa-horing/id3198091/) — Regjeringen · _Energi og strøm_
+- [Søk om rekrutteringskvote for kumelk i Troms og Finnmark](https://www.regjeringen.no/no/aktuelt/sok-om-rekrutteringskvote-for-kumelk-i-troms-og-finnmark/id3198117/) — Regjeringen
+- [Ny studie: Petroleumsforskning har gitt staten mer tilbake enn den har kostet](https://www.regjeringen.no/no/aktuelt/ny-studie-petroleumsforskning-har-gitt-staten-mer-tilbake-enn-den-har-kostet/id3198079/) — Regjeringen · _Skatt, Energi og strøm_
+- [Høring av forslag til ny forskrift om måling og fakturering av varme, kjøling og varmt tappevann](https://www.regjeringen.no/no/dokumenter/horing-av-forslag-til-ny-forskrift-om-maling-og-fakturering-av-varme-kjoling-og-varmt-tappevann/id3197518/) — Regjeringen · Høring · _Energi og strøm_
+- [Satser for kommunal egenbetaling for statlige barnevernstiltak – 2027](https://www.regjeringen.no/no/dokumenter/satser-for-kommunal-egenbetaling-for-statlige-barnevernstiltak-2027/id3198088/) — Regjeringen · Dokument
+- [Høyring om endringar i prosesslovgivinga](https://www.regjeringen.no/no/aktuelt/hoyring-om-prosess/id3198098/) — Regjeringen
+- [Ny rapport om markedsituasjonen for CO2-håndtering i Norge og Europa](https://www.regjeringen.no/no/aktuelt/ny-rapport-om-markedsituasjonen-for-co2-handtering-i-norge-og-europa/id3198071/) — Regjeringen · _Energi og strøm_
+- [Høring - forslag til endringer i prosesslovgivningen (adgangen til å kreve en sak i forliksrådet innstilt, rettspsykiatrisk sakkyndiges innhenting av taushetsbelagte helseopplysninger mv)](https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-prosesslovgivningen-adgangen-til-a-kreve-en-sak-i-forliksradet-innstilt-rettspsykiatrisk-sakkyndiges-innhenting-av-taushetsbelagte-helseopplysninger-mv/id3198084/) — Regjeringen · Høring
+- [Oljepionerer får avslag: – FrP vil endre loven](https://news.google.com/rss/articles/CBMiekFVX3lxTE9NSXhBYkNRMURmNERBUnZCejRyd1J4UWNZckxxQTNod1NxWno5UUdYOWIwU1hHNzJYb0hhRGIxTC04MlJHUlYybE9OU2oxTU1BWTFKWGxnY1lHbEw5NjBLRm9FUmlvM19UcmZqVjN3WWU0SnpMWVJkVTVR?oc=5) — FrP
+- [Endringer i lover og regler fra 1. januar 2027 fra Digitaliserings- og forvaltningsdepartementet](https://www.regjeringen.no/no/aktuelt/endringer-i-lover-og-regler-fra-1.-januar-2027-fra-digitaliserings-og-forvaltningsdepartementet/id3197704/) — Regjeringen
+- [Høyring - endringar i utlendingsloven og -forskriften mv. (avvikling av EØS-registreringsordninga mv.)](https://www.regjeringen.no/no/dokumenter/hoyring-endringar-i-utlendingsloven-og-forskriften-mv.-avvikling-av-eos-registreringsordninga-mv/id3197877/) — Regjeringen · Dokument · _EU og EØS_
+- [Ny kartlegging viser store forskjeller i marginer på matvarer](https://www.regjeringen.no/no/aktuelt/ny-kartlegging-viser-store-forskjeller-i-marginer-pa-matvarer/id3198052/) — Regjeringen
+- [Endringer i lover og forskrifter fra 1. januar 2027 fra Barne- og familiedepartementet](https://www.regjeringen.no/no/aktuelt/endringer-i-lover-og-forskrifter-fra-1.-januar-2027-fra-barne-og-familiedepartementet/id3197616/) — Regjeringen
+- [Endringer i lover og forskrifter fra 1. januar 2027 fra Samferdselsdepartementet](https://www.regjeringen.no/no/aktuelt/endringer-i-lover-og-forskrifter-fra-1.-januar-2027-fra-samferdselsdepartementet/id3197913/) — Regjeringen
+- [Endringer i lover og regler fra 1. januar 2027 fra Kunnskapsdepartementet](https://www.regjeringen.no/no/aktuelt/endringer-i-lover-og-regler-fra-1.-januar-2027-fra-kunnskapsdepartementet/id3197649/) — Regjeringen
+- [Endringer i lover og regler fra 1. januar 2027 fra Finansdepartementet](https://www.regjeringen.no/no/aktuelt/endringer-i-lover-og-regler-fra-1.-januar-2027-fra-finansdepartementet/id3197601/) — Regjeringen
+- [Endringar i lovar og forskrifter frå 1. januar 2027 frå Helse- og omsorgsdepartementet](https://www.regjeringen.no/no/aktuelt/endringar-i-lovar-og-forskrifter-fra-1.-januar-2027-fra-helse-og-omsorgsdepartementet/id3197592/) — Regjeringen
+- [Nytt fra nyttår på Justis- og beredskapsdepartementets område](https://www.regjeringen.no/no/aktuelt/nytt-fra-nyttar-pa-justis-og-beredskapsdepartementets-omrade/id3197321/) — Regjeringen · _Offentlige finanser_
+- [Endringar i lover og regler frå 1. januar 2027 frå Nærings- og fiskeridepartementet](https://www.regjeringen.no/no/aktuelt/endringar-i-lover-og-regler-fra-1.-januar-2027-fra-narings-og-fiskeridepartementet/id3197271/) — Regjeringen
+- [Store forskjeller i marginer på ulike dagligvareprodukter](https://konkurransetilsynet.no/store-forskjeller-i-marginer-pa-ulike-dagligvareprodukter/) — Konkurransetilsynet · _Markedsmakt og konkurranse_
+- [Forskrift om overgangsregler til lov 18. desember 2026 nr. 79 om endringer i regnskapsloven mv. (forenkling)](https://www.regjeringen.no/no/dokumenter/forskrift-om-overgangsregler-til-lov-18.-desember-2026-nr.-79-om-endringer-i-regnskapsloven-mv.-forenkling/id3198058/) — Regjeringen · Dokument
+- [Forskrift om endringer i overgangsregler til lov 21. juni 2024 nr. 42 om endringer i regnskapsloven mv. (bærekraftsrapportering) og forskrift om standarder for bærekraftsrapportering](https://www.regjeringen.no/no/dokumenter/forskrift-om-endringer-i-overgangsregler-til-lov-21.-juni-2024-nr.-42-om-endringer-i-regnskapsloven-mv.-barekraftsrapportering-og-forskrift-om-standarder-for-barekraftsrapportering/id3198059/) — Regjeringen · Dokument
+- [Endringer i trygdereglene for lokalt ansatte ved norske utenriksstasjoner](https://www.regjeringen.no/no/aktuelt/endringer-i-trygdereglene-for-lokalt-ansatte-ved-norske-utenriksstasjoner/id3197981/) — Regjeringen · _Arbeid og trygd, EU og EØS_
+- [Vernar 41 nye skogområde](https://www.regjeringen.no/no/aktuelt/ny-side3/id3197979/) — Regjeringen
+- [Endringar i lover og reglar som trer i kraft 1. januar frå Arbeids- og inkluderingsdepartementet](https://www.regjeringen.no/no/aktuelt/endringar-i-lover-og-reglar-som-trer-i-kraft-1.-januar-fra-arbeids-og-inkluderingsdepartementet/id3197444/) — Regjeringen
+- [Regjeringa sender lov om aldersgrense for sosiale medium til Stortinget](https://www.regjeringen.no/no/aktuelt/regjeringa-sender-lov-om-aldersgrense-for-sosiale-medium-til-stortinget/id3197762/) — Regjeringen
+- [Rundskriv A-1/2026 Statlege rettleiande retningslinjer for økonomisk stønad for 2027](https://www.regjeringen.no/no/dokumenter/rundskriv-a-12026-statlege-rettleiande-retningslinjer-for-okonomisk-stonad-for-2027/id3197990/) — Regjeringen · Dokument
+- ★ [Prop. 42 L (2026–2027) - Endringer i utlendingsloven (utvidelse av antall år det kan gis midlertidig kollektiv beskyttelse)](https://www.regjeringen.no/no/dokumenter/prop.-42-l-20262027/id3197571/) — Regjeringen · Proposisjon
+- [Forenklinger i regnskapsloven trer i kraft 1. januar 2027](https://www.regjeringen.no/no/aktuelt/forenklinger-i-regnskapsloven-trer-i-kraft-1.-januar-2027/id3197597/) — Regjeringen
+- [Foreslår raskere oppgjør ved kjøp og salg av verdipapirer](https://www.regjeringen.no/no/aktuelt/foreslar-raskere-oppgjor-ved-kjop-og-salg-av-verdipapirer/id3197466/) — Regjeringen · _EU og EØS_
+- [Kriminalomsorgen overtar driften av utlendingsinternatet](https://www.regjeringen.no/no/aktuelt/kriminalomsorgen-overtar-driften-av-utlendingsinternatet/id3198023/) — Regjeringen
+- [Forskrift om endringer i forskrift 9. desember 2016 nr. 1502 om finansforetak og finanskonsern og om endringer i forskrift 22. august 2014 nr. 1097 om kapitalkrav og gjennomføring av CRR/CRD-regelverket mv.](https://www.regjeringen.no/no/dokumenter/forskrift-om-endringer-i-forskrift-9.-desember-2016-nr.-1502-om-finansforetak-og-finanskonsern-og-om-endringer-i-forskrift-22.-august-2014-nr.-1097-om-kapitalkrav-og-gjennomforing-av-crrcrd-regelverket/id3197763/) — Regjeringen · Dokument
+- [Endringer i finansforetaksloven trer i kraft 1. januar](https://www.regjeringen.no/no/aktuelt/endringer-i-finansforetaksloven-trer-i-kraft-1.-januar/id3197598/) — Regjeringen · _EU og EØS_
+- ★ [Prop. 40 L (2026–2027) - Lov om aldersgrense for bruk av sosiale medier (so-me-loven)](https://www.regjeringen.no/no/dokumenter/prop.-40-l-20262027/id3197528/) — Regjeringen · Proposisjon
+- [Videreføring av midlertidig kollektiv beskyttelse for fordrevne fra Ukraina](https://www.regjeringen.no/no/aktuelt/videreforing-av-midlertidig-kollektiv-beskyttelse-for-fordrevne-fra-ukraina/id3197756/) — Regjeringen
+- ★ [Prop. 44 LS (2026–2027) - Endringer i verdipapirsentralloven og verdipapirhandelloven (gjennomføring av endringer i verdipapirsentralforordningen) og samtykke til godkjenning av EØS-komiteens beslutninger nr. 341/2026 og nr. 312/2026](https://www.regjeringen.no/no/dokumenter/prop.-44-ls-20262027/id3197672/) — Regjeringen · Proposisjon · _EU og EØS_
+- ★ [Prop. 43 S (2026–2027) - Samtykke til inngåelse av avtale om elektronisk handel fremforhandlet i Verdens handelsorganisasjon (WTO) av 28. mars 2026](https://www.regjeringen.no/no/dokumenter/prop.-43-s-20262027/id3197657/) — Regjeringen · Proposisjon
+- ★ [Prop. 41 L (2026–2027) - Endringer i folketrygdloven (lovvalg og medlemskap i folketrygden for lokalt ansatte ved norske utenriksstasjoner)](https://www.regjeringen.no/no/dokumenter/prop.-41-l-20262027/id3197545/) — Regjeringen · Proposisjon · _Arbeid og trygd_
+- [Nye regler om inntektsdelingsavtaler trer i kraft fra 1. januar 2027](https://www.regjeringen.no/no/aktuelt/nye-regler-om-inntektsdelingsavtaler-trer-i-kraft-fra-1.-januar-2027/id3197467/) — Regjeringen · _Markedsmakt og konkurranse_
+- [Forslag til ny lov vil gjøre det enklere for frivilligheten](https://www.regjeringen.no/no/aktuelt/forslag-til-ny-lov-vil-gjore-det-enklere-for-frivilligheten/id3197599/) — Regjeringen
+- [Høring – forslag til ny lov om Frivillighetsregisteret og nye forskrifter til loven mv.](https://www.regjeringen.no/no/dokumenter/horing-forslag-til-ny-lov-om-frivillighetsregisteret-og-nye-forskrifter-til-loven-mv/id3197165/) — Regjeringen · Høring
+- [Endringer i engasjementsrapporteringen (KRT-1115)](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/endringer-i-engasjementsrapporteringen-krt-1115/) — Finanstilsynet
+- [Strengere regler for familiegjenforening med barn](https://www.regjeringen.no/no/aktuelt/strengere-regler-for-familiegjenforening-med-barn/id3197836/) — Regjeringen
+- [Gøran Johansen Stenseth blir ny grensekommisær](https://www.regjeringen.no/no/aktuelt/goran-johansen-stenseth-blir-ny-grensekommisar/id3197852/) — Regjeringen
+- [Økt bidrag fra turister som besøker Longyearbyen](https://www.regjeringen.no/no/aktuelt/okt-bidrag-fra-turister-som-besoker-longyearbyen/id3197953/) — Regjeringen
+- [Offisielt fra statsråd 18. desember 2026](https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-18.-desember-2026/id3197912/) — Regjeringen
+- [Utvider adgangen til å dele informasjon for å stanse økonomisk kriminalitet](https://www.regjeringen.no/no/aktuelt/utvider-adgangen-til-a-dele-informasjon-for-a-stanse-okonomisk-kriminalitet/id3198022/) — Regjeringen
+- [Fastsettelse og endring av forskrifter om vern av 41 skogområder i fylkene Agder, Buskerud, Innlandet, Møre og Romsdal, Rogaland, Telemark, Trøndelag, Vestfold, Vestland og Østfold. Opphevelse av vedtak 24. oktober 1957 om Øyer prestegård naturminne](https://www.regjeringen.no/no/dokumenter/fastsettelse-og-endring-av-forskrifter-om-vern-av-41-skogomrader-i-fylkene-agder-buskerud-innlandet-more-og-romsdal-rogaland-telemark-trondelag-vestfold-vestland-og-ostfold.-opphevelse-av-vedtak-24./id3197651/) — Regjeringen · Dokument
 - [Regjeringa vil ha Noreg med i ny WTO-avtale om elektronisk handel](https://www.regjeringen.no/no/aktuelt/regjeringa-vil-ha-noreg-med-i-ny-wto-avtale-om-elektronisk-handel/id3198043/) — Regjeringen
 - [Høring av forslag til forskrift til mineralloven om nasjonal sikkerhet](https://www.regjeringen.no/no/dokumenter/horing-av-forslag-til-forskrift-til-mineralloven-om-nasjonal-sikkerhet/id3197982/) — Regjeringen · Høring
 - [Endringar i lover og regler frå 1. januar 2027 frå Energidepartementet](https://www.regjeringen.no/no/aktuelt/endringar-i-lover-og-regler-fra-1.-januar-2027-fra-energidepartementet/id3197963/) — Regjeringen · _Energi og strøm_
@@ -70,6 +128,8 @@ _Sist oppdatert 18.12.2026 kl. 12:21. Viser de siste 14 dagene (438 saker). ★ 
 - [Representantforslag om byggestart for E39 Figgjo–Ålgård i 2027](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-092s/) — Stortinget – representantforslag · Dokument 8:92 S
 - [Representantforslag om arbeid mot sosial dumping, fagforeningsknusing og hemmelighold i datasenternæringa](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-088s/) — Stortinget – representantforslag · Dokument 8:88 S
 - [Representantforslag om å la Nav bruke skjønn ved stønad til spesialutstyr til bil](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-089s/) — Stortinget – representantforslag · Dokument 8:89 S · _Arbeid og trygd_
+- [Dokument 8:91 L (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-091l/) — Stortinget – representantforslag
+- [Representantforslag om å avlyse Forsvarsmateriells pågående matanbud](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-096s/) — Stortinget – representantforslag · Dokument 8:96 S · _Velferd og privatisering_
 - [Unemployment by sex and age - monthly data (UNE_RT_M)](https://ec.europa.eu/eurostat/databrowser/product/page/UNE_RT_M) — Eurostat · Oppdaterte data · _Arbeid og trygd_
 
 ### Torsdag 17. desember
@@ -495,15 +555,6 @@ _Sist oppdatert 18.12.2026 kl. 12:21. Viser de siste 14 dagene (438 saker). ★ 
 ### Fredag 4. desember
 
 - [Norge takker FNs torturkomite for konstruktiv dialog](https://www.regjeringen.no/no/aktuelt/norge-takker-fns-torturkomite-for-konstruktiv-dialog/id3195931/) — Regjeringen
-- [Internasjonal skipsfart: Viktige framsteg for ny klimaavtale](https://www.regjeringen.no/no/aktuelt/viktige-framsteg-for-ny-klimaavtale/id3195956/) — Regjeringen · _Energi og strøm_
-- [Statsministerens tale ved en markering for alle kretsvinnerne til «Årets ildsjel»](https://www.regjeringen.no/no/aktuelt/statsministerens-tale-ved-en-markering-for-alle-kretsvinnerne-til-arets-ildsjel/id3196226/) — Regjeringen
-- [Idretts-ildsjeler fra hele landet deltok på mottakelse](https://www.regjeringen.no/no/aktuelt/idretts-ildsjeler-fra-hele-landet-deltokpa-mottakelse/id3195928/) — Regjeringen
-- [Arbeidet med kvantesikker kryptografi må prioriteres](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/arbeidet-med-kvantesikker-kryptografi-ma-prioriteres/) — Finanstilsynet
-- [Rammeplanen for ingeniørutdanningen beholdes](https://www.regjeringen.no/no/aktuelt/rammeplanen-for-ingeniorutdanningen-beholdes/id3195927/) — Regjeringen
-- [Høring - forslag til endring i forskrift om forenklet forelegg i vegtrafikk-saker - oppjustering av bøtesatser - lavere bøtesatser for mindreårige mv.](https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endring-i-forskrift-om-forenklet-forelegg-i-vegtrafikk-saker-oppjustering-av-botesatser-lavere-botesatser-for-mindrearige-mv/id3195829/) — Regjeringen · Høring
-- [Utenrikspolitisk kavalkade: Hva preget verden i 2026 – og hva venter oss i 2027?](https://www.regjeringen.no/no/aktuelt/hva-preget-verden-i-2026-og-hva-venter-oss-i-2027/id3195882/) — Regjeringen
-- [Nye kontrakter: Posten og Helthjem skal levere aviser i distriktet](https://www.regjeringen.no/no/aktuelt/nye-kontrakter-posten-og-helthjem-skal-levere-aviser-i-distriktet/id3195818/) — Regjeringen · _Velferd og privatisering_
-- [Tale ved Nordlyskonferansen i Harstad](https://www.regjeringen.no/no/aktuelt/nordlyskonferansen-i-harstad/id3195841/) — Regjeringen
 
 ## Status for kildene
 
