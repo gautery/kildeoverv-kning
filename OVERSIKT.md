@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 19.12.2026 kl. 21:15. Viser de siste 14 dagene (486 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 20.12.2026 kl. 00:02. Viser de siste 14 dagene (487 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -36,6 +36,7 @@ _Sist oppdatert 19.12.2026 kl. 21:15. Viser de siste 14 dagene (486 saker). ★ 
 ### Lørdag 19. desember
 
 - [Næringsministeren ber bedriftene ta en digital sikkerhetsvask før jul](https://www.regjeringen.no/no/aktuelt/naringsministeren-ber-bedriftene-ta-en-digital-sikkerhetsvask-for-jul/id3198210/) — Regjeringen
+- [Unemployment by sex and age - monthly data (UNE_RT_M)](https://ec.europa.eu/eurostat/databrowser/product/page/UNE_RT_M) — Eurostat · Oppdaterte data · _Arbeid og trygd_
 
 ### Fredag 18. desember
 

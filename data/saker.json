@@ -14,6 +14,22 @@
   "spor": "lopende"
  },
  {
+  "id": "1f0a94aa5fee4c6d",
+  "tittel": "Unemployment by sex and age - monthly data (UNE_RT_M)",
+  "lenke": "https://ec.europa.eu/eurostat/databrowser/product/page/UNE_RT_M",
+  "ingress": "Eurostat-datasett UNE_RT_M har fått nye tall.",
+  "kilde": "Eurostat",
+  "kategori": "Statistikk",
+  "type": "Oppdaterte data",
+  "dato": "2026-12-18T23:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-19T23:01:36Z",
+  "temaer": [
+   "Arbeid og trygd"
+  ],
+  "spor": "tall"
+ },
+ {
   "id": "8100899875206678",
   "tittel": "Garanterte pensjonsprodukter: Utsatt virkning for deler av regelverket",
   "lenke": "https://www.regjeringen.no/no/aktuelt/utsatt-virkning-for-deler-av-regelverket/id3197881/",
