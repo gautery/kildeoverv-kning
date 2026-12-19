@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 19.12.2026 kl. 02:15. Viser de siste 14 dagene (485 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 19.12.2026 kl. 13:05. Viser de siste 14 dagene (486 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -32,6 +32,10 @@ _Sist oppdatert 19.12.2026 kl. 02:15. Viser de siste 14 dagene (485 saker). ★ 
 
 ## Alt nytt, dag for dag
 
+
+### Lørdag 19. desember
+
+- [Næringsministeren ber bedriftene ta en digital sikkerhetsvask før jul](https://www.regjeringen.no/no/aktuelt/naringsministeren-ber-bedriftene-ta-en-digital-sikkerhetsvask-for-jul/id3198210/) — Regjeringen
 
 ### Fredag 18. desember
 
