@@ -1,5 +1,5 @@
 {
- "oppdatert": "2026-12-19T23:01:36Z",
+ "oppdatert": "2026-12-20T01:54:00Z",
  "utvalgt": [],
  "saker": [
   {
@@ -19255,14 +19255,14 @@
  "kalender": [
   {
    "dato": "2026-12-21",
-   "tittel": "Internasjonale reservar og valutalikviditet, Tall for november 2026",
-   "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
+   "tittel": "Trafikkulykker med personskade, Tall for november 2026",
+   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
    "temaer": []
   },
   {
    "dato": "2026-12-21",
-   "tittel": "Trafikkulykker med personskade, Tall for november 2026",
-   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
+   "tittel": "Internasjonale reservar og valutalikviditet, Tall for november 2026",
+   "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
    "temaer": []
   },
   {
@@ -19377,12 +19377,6 @@
   },
   {
    "dato": "2027-01-08",
-   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
-   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
-   "temaer": []
-  },
-  {
-   "dato": "2027-01-08",
    "tittel": "Omsetningsindeks for tjenester, Tall for november 2026",
    "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/omsetningsindeks-for-tjenester",
    "temaer": []
@@ -19391,6 +19385,12 @@
    "dato": "2027-01-08",
    "tittel": "Produksjonsindeks for tjenester, Tall for november 2026",
    "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/produksjonsindeks-for-tjenester",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-08",
+   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
+   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
    "temaer": []
   },
   {
@@ -19512,6 +19512,40 @@
    "tittel": "Fylkesfordelt nasjonalregnskap , Tall for 2024",
    "lenke": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/statistikk/fylkesfordelt-nasjonalregnskap",
    "temaer": []
+  },
+  {
+   "dato": "2027-01-19",
+   "tittel": "Elektrisitet, Tall for desember 2026",
+   "lenke": "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet",
+   "temaer": [
+    "Energi og strøm"
+   ]
+  },
+  {
+   "dato": "2027-01-19",
+   "tittel": "Døde, Tall for desember 2026",
+   "lenke": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-19",
+   "tittel": "Byggekostnadsindeks for veganlegg, Tall for 4. kvartal 2026",
+   "lenke": "https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggekostnadsindeks-for-veganlegg",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-19",
+   "tittel": "Byggeareal, Tall for 4. kvartal 2026",
+   "lenke": "https://www.ssb.no/bygg-bolig-og-eiendom/bygg-og-anlegg/statistikk/byggeareal",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-19",
+   "tittel": "Tilknytning til arbeid, utdanning og velferdsordninger, Tall for 2025",
+   "lenke": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger",
+   "temaer": [
+    "Velferd og privatisering"
+   ]
   }
  ],
  "status": [

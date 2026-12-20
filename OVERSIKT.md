@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 20.12.2026 kl. 00:02. Viser de siste 14 dagene (487 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 20.12.2026 kl. 02:54. Viser de siste 14 dagene (487 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -29,6 +29,8 @@ _Sist oppdatert 20.12.2026 kl. 00:02. Viser de siste 14 dagene (487 saker). ★ 
 - **11.01** – [Prisindeks for brukte boliger, Tall for 4. kvartal 2026](https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger) · _Bolig_
 - **15.01** – [Skatterekneskap, Tall for desember 2026](https://www.ssb.no/offentlig-sektor/skatteregnskap/statistikk/skatterekneskap) · _Skatt_
 - **15.01** – [Inntekt og formue for husholdninger, Tall for 2025](https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger) · _Ulikhet og fordeling_
+- **19.01** – [Elektrisitet, Tall for desember 2026](https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet) · _Energi og strøm_
+- **19.01** – [Tilknytning til arbeid, utdanning og velferdsordninger, Tall for 2025](https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger) · _Velferd og privatisering_
 
 ## Alt nytt, dag for dag
 
