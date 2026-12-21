@@ -1,7 +1,54 @@
 {
- "oppdatert": "2026-12-20T23:29:54Z",
+ "oppdatert": "2026-12-21T05:31:27Z",
  "utvalgt": [],
  "saker": [
+  {
+   "id": "11451fe113a94512",
+   "tittel": "Tax Time: The Price Effects of Synchronized Transfers -- by Erich Muehlegger, David S. Rapson",
+   "lenke": "https://www.nber.org/papers/w36154",
+   "ingress": "Government transfers may increase equilibrium prices when recipients spend them simultaneously in markets with costly supply adjustment. Using 6.2 million wholesale used-vehicle transactions, we estimate a February–April price premium of 4%, reaching 6–8% for older vehicles. Exploiting exogenous …",
+   "kilde": "NBER working papers",
+   "kategori": "Forskning",
+   "type": "",
+   "dato": "2026-12-21T05:31:27Z",
+   "viktig": false,
+   "tema_fra_tittel": true,
+   "funnet": "2026-12-21T05:31:27Z",
+   "temaer": [
+    "Skatt"
+   ],
+   "spor": "rapporter"
+  },
+  {
+   "id": "a27d3748cc60eea9",
+   "tittel": "Numerators and Denominators: The Return to Work and the Labor Supply Elasticities of Unmarried Mothers -- by Jacob Bastian",
+   "lenke": "https://www.nber.org/papers/w36157",
+   "ingress": "Labor supply elasticities for unmarried mothers drive the predicted employment and poverty effects of tax and transfer reforms, but the values drawn from five decades of Earned Income Tax Credit (EITC) expansions range from about 0.25 to above 1. Much of this range reflects how the change in work …",
+   "kilde": "NBER working papers",
+   "kategori": "Forskning",
+   "type": "",
+   "dato": "2026-12-21T05:31:27Z",
+   "viktig": false,
+   "tema_fra_tittel": true,
+   "funnet": "2026-12-21T05:31:27Z",
+   "temaer": [],
+   "spor": "rapporter"
+  },
+  {
+   "id": "3a2f35362e974a13",
+   "tittel": "Creating New Businesses in America: The Determinants of and Returns to Entrepreneurship -- by Raj Chetty, Gaia Dossi, Matthew Smith, John Van Reenen, Owen M. Zidar, Eric Zwick",
+   "lenke": "https://www.nber.org/papers/w36158",
+   "ingress": "We study the determinants of and returns to entrepreneurship using anonymized data on 10 million business founders constructed by linking individual and corporate tax returns. Individuals’ propensities to start businesses—especially high-growth firms—vary sharply by parental background and …",
+   "kilde": "NBER working papers",
+   "kategori": "Forskning",
+   "type": "",
+   "dato": "2026-12-21T05:31:27Z",
+   "viktig": false,
+   "tema_fra_tittel": true,
+   "funnet": "2026-12-21T05:31:27Z",
+   "temaer": [],
+   "spor": "rapporter"
+  },
   {
    "id": "c3111aa6dc8a0264",
    "tittel": "Næringsministeren ber bedriftene ta en digital sikkerhetsvask før jul",
@@ -19254,38 +19301,6 @@
  ],
  "kalender": [
   {
-   "dato": "2026-12-21",
-   "tittel": "Internasjonale reservar og valutalikviditet, Tall for november 2026",
-   "lenke": "https://www.ssb.no/utenriksokonomi/fordringer-og-gjeld-overfor-utlandet/statistikk/internasjonale-reservar-og-valutalikviditet",
-   "temaer": []
-  },
-  {
-   "dato": "2026-12-21",
-   "tittel": "Trafikkulykker med personskade, Tall for november 2026",
-   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
-   "temaer": []
-  },
-  {
-   "dato": "2026-12-21",
-   "tittel": "Grunnlag for arbeidsgiveravgift, Tall for november 2026",
-   "lenke": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/grunnlag-for-arbeidsgiveravgift",
-   "temaer": [
-    "Skatt"
-   ]
-  },
-  {
-   "dato": "2026-12-21",
-   "tittel": "Sal av petroleumsprodukt og flytande biodrivstoff, Tall for november 2026",
-   "lenke": "https://www.ssb.no/energi-og-industri/olje-og-gass/statistikk/sal-av-petroleumsprodukt",
-   "temaer": []
-  },
-  {
-   "dato": "2026-12-21",
-   "tittel": "Leiemarkedsundersøkelsen, Tall for 2026",
-   "lenke": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/leiemarkedsundersokelsen",
-   "temaer": []
-  },
-  {
    "dato": "2026-12-22",
    "tittel": "Arbeidskraftundersøkelsen , Tall for november 2026",
    "lenke": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
@@ -19546,6 +19561,32 @@
    "temaer": [
     "Velferd og privatisering"
    ]
+  },
+  {
+   "dato": "2027-01-20",
+   "tittel": "Eksport av laks, Tall for uke 2 2027",
+   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-20",
+   "tittel": "Opna konkursar, Tall for 4. kvartal 2026",
+   "lenke": "https://www.ssb.no/virksomheter-foretak-og-regnskap/konkurser/statistikk/opna-konkursar",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-20",
+   "tittel": "Materialstrømsregnskap, Tall for 2024",
+   "lenke": "https://www.ssb.no/natur-og-miljo/miljoregnskap/statistikk/materialstromsregnskap",
+   "temaer": [
+    "Energi og strøm"
+   ]
+  },
+  {
+   "dato": "2027-01-20",
+   "tittel": "Inntekt for personlig næringsdrivende, Tall for 2025",
+   "lenke": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekter-personlig-naeringsdrivende",
+   "temaer": []
   }
  ],
  "status": [

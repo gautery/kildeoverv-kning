@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 21.12.2026 kl. 00:30. Viser de siste 14 dagene (487 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 21.12.2026 kl. 06:32. Viser de siste 14 dagene (489 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -22,7 +22,6 @@ _Sist oppdatert 21.12.2026 kl. 00:30. Viser de siste 14 dagene (487 saker). ★ 
 
 ## Kommer fra SSB (relevant for temaene dine)
 
-- **21.12** – [Grunnlag for arbeidsgiveravgift, Tall for november 2026](https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/grunnlag-for-arbeidsgiveravgift) · _Skatt_
 - **22.12** – [Antall arbeidsforhold og lønn, Tall for november 2026](https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/antall-arbeidsforhold-og-lonn) · _Arbeid og trygd_
 - **22.12** – [Skatt for personer, Tall for 2025](https://www.ssb.no/inntekt-og-forbruk/skatt-for-personer/statistikk/skatt-for-personer) · _Skatt_
 - **06.01** – [Digitalisering og IKT i offentlig sektor, Tall for 2026](https://www.ssb.no/teknologi-og-innovasjon/informasjons-og-kommunikasjonsteknologi-ikt/statistikk/digitalisering-og-ikt-i-offentlig-sektor) · _Offentlige finanser_
@@ -31,9 +30,16 @@ _Sist oppdatert 21.12.2026 kl. 00:30. Viser de siste 14 dagene (487 saker). ★ 
 - **15.01** – [Inntekt og formue for husholdninger, Tall for 2025](https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger) · _Ulikhet og fordeling_
 - **19.01** – [Elektrisitet, Tall for desember 2026](https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet) · _Energi og strøm_
 - **19.01** – [Tilknytning til arbeid, utdanning og velferdsordninger, Tall for 2025](https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger) · _Velferd og privatisering_
+- **20.01** – [Materialstrømsregnskap, Tall for 2024](https://www.ssb.no/natur-og-miljo/miljoregnskap/statistikk/materialstromsregnskap) · _Energi og strøm_
 
 ## Alt nytt, dag for dag
 
+
+### Mandag 21. desember
+
+- [Tax Time: The Price Effects of Synchronized Transfers -- by Erich Muehlegger, David S. Rapson](https://www.nber.org/papers/w36154) — NBER working papers · _Skatt_
+- [Numerators and Denominators: The Return to Work and the Labor Supply Elasticities of Unmarried Mothers -- by Jacob Bastian](https://www.nber.org/papers/w36157) — NBER working papers
+- [Creating New Businesses in America: The Determinants of and Returns to Entrepreneurship -- by Raj Chetty, Gaia Dossi, Matthew Smith, John Van Reenen, Owen M. Zidar, Eric Zwick](https://www.nber.org/papers/w36158) — NBER working papers
 
 ### Lørdag 19. desember
 
@@ -559,7 +565,6 @@ _Sist oppdatert 21.12.2026 kl. 00:30. Viser de siste 14 dagene (487 saker). ★ 
 - [Omsetning i olje og gass, industri, bergverk og kraftforsyning](https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/omsetning-i-olje-og-gass-industri-bergverk-og-kraftforsyning) — SSB
 - [Produksjonsindeks for tjenester](https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/produksjonsindeks-for-tjenester) — SSB
 - [Omsetningsindeks for tjenester](https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/omsetningsindeks-for-tjenester) — SSB
-- [Representantforslag om å redde Amandaprisen](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-069s/) — Stortinget – representantforslag · Dokument 8:69 S
 
 ## Status for kildene
 
