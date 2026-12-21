@@ -1,7 +1,51 @@
 {
- "oppdatert": "2026-12-21T15:05:59Z",
+ "oppdatert": "2026-12-21T22:36:22Z",
  "utvalgt": [],
  "saker": [
+  {
+   "id": "01b02f0ac258e489",
+   "tittel": "Endrer forskriften om utnyttelse av overskuddsvarme",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/endrer-forskriften-om-utnyttelse-av-overskuddsvarme/id3198412/",
+   "ingress": "Regjeringen gjør endringer i hvilke anlegg som omfattes av analyseplikten knyttet til utnyttelse av overskuddsvarme, samt hvilke anlegg som må utnytte overskuddsvarme dersom analysen viser at det er lønnsomt.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-21T18:56:47Z",
+   "viktig": false,
+   "funnet": "2026-12-21T22:36:22Z",
+   "temaer": [
+    "Arbeid og trygd"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "f9b66be23e54827d",
+   "tittel": "Deltakarforskrifta for 2027",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/deltakarforskrifta-for-2027/id3198407/",
+   "ingress": "Departementet har fastsett deltakarforskrifta for 2027. Forskrifta regulerer kven som har høve til å delta i dei viktigaste kystfiskeria og i den konvensjonelle havfiskeflåten sitt fiske.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-21T16:17:09Z",
+   "viktig": false,
+   "funnet": "2026-12-21T22:36:22Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "a61e0a699cb664b8",
+   "tittel": "Ønsker innspill til ny strategi for kjønns- og seksualitetsmangfold",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/onsker-innspill-til-ny-strategi-for-kjonns-og-seksualitetsmangfold/id3198340/",
+   "ingress": "Regjeringen lager en ny strategi for kjønns- og seksualitetsmangfold, og inviterer til fire innspillsmøter i 2027.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-21T15:06:37Z",
+   "viktig": false,
+   "funnet": "2026-12-21T22:36:22Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
   {
    "id": "e5ab9ac9e38c2586",
    "tittel": "Høring - forskrift om tilskudd til fellesanlegg for innfrysing av bær til industri",
@@ -8210,6 +8254,22 @@
    "spor": "lopende"
   },
   {
+   "id": "24e71e8e1aaf5b38",
+   "tittel": "Fortsatt kutt i trygd under behandling",
+   "lenke": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XYXJub2YweDl6R1puYmVZc0wtYWhTaUcyZkNGNk55Q0E1Z25JYTdfMkVTTlZqQlY5LUZFMEJQMXZuc3pESlBBcVdmR3I3eHJPdkZCOXowVGNyTzdpSTM4UHVnSWF4Tk1oRXVBdWZldXVqVGc?oc=5",
+   "ingress": "",
+   "kilde": "FrP",
+   "kategori": "Parti",
+   "type": "",
+   "dato": "2026-12-04T08:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-21T22:36:22Z",
+   "temaer": [
+    "Arbeid og trygd"
+   ],
+   "spor": "lopende"
+  },
+  {
    "id": "00556aafdb0a250c",
    "tittel": "Framleis stabile utslepp frå jordbruket i 2025",
    "lenke": "https://www.ssb.no/jord-skog-jakt-og-fiskeri/jordbruk/artikler/framleis-stabile-utslepp-fra-jordbruket-i-2025",
@@ -9452,6 +9512,20 @@
    "dato": "2026-12-02T08:05:00Z",
    "viktig": false,
    "funnet": "2026-12-02T08:57:58Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "dee4472ad87051b6",
+   "tittel": "FrP vil sikre pendlerparkering ved nye Moss stasjon og i resten av landet",
+   "lenke": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTHBCUEFtZ0FjckI5TF9icWE1TzlZZ0pTbFZKaEpWOWczdzNhQkN4WUxsajdzbERJM1hEUXk4cnpremVvamJRSTlvQll0RDJkX1pfQkpCUy15SXUtWGctRGtXdzJ3MUEycWJxaW5OLWowbHNkenZFT04yVzhPQ0U2RU50b0h5alBvSnhxdXZaM1pweVJRZlI3N0Vmam1uQkZzT1E?oc=5",
+   "ingress": "",
+   "kilde": "FrP",
+   "kategori": "Parti",
+   "type": "",
+   "dato": "2026-12-02T08:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-21T22:36:22Z",
    "temaer": [],
    "spor": "lopende"
   },
@@ -19869,6 +19943,12 @@
   },
   {
    "dato": "2027-01-08",
+   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
+   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-08",
    "tittel": "Omsetningsindeks for tjenester, Tall for november 2026",
    "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/omsetningsindeks-for-tjenester",
    "temaer": []
@@ -19877,12 +19957,6 @@
    "dato": "2027-01-08",
    "tittel": "Produksjonsindeks for tjenester, Tall for november 2026",
    "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/produksjonsindeks-for-tjenester",
-   "temaer": []
-  },
-  {
-   "dato": "2027-01-08",
-   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
-   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
    "temaer": []
   },
   {

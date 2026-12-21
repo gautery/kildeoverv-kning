@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 21.12.2026 kl. 16:06. Viser de siste 14 dagene (499 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 21.12.2026 kl. 23:36. Viser de siste 14 dagene (501 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -37,6 +37,9 @@ _Sist oppdatert 21.12.2026 kl. 16:06. Viser de siste 14 dagene (499 saker). ★ 
 
 ### Mandag 21. desember
 
+- [Endrer forskriften om utnyttelse av overskuddsvarme](https://www.regjeringen.no/no/aktuelt/endrer-forskriften-om-utnyttelse-av-overskuddsvarme/id3198412/) — Regjeringen · _Arbeid og trygd_
+- [Deltakarforskrifta for 2027](https://www.regjeringen.no/no/aktuelt/deltakarforskrifta-for-2027/id3198407/) — Regjeringen
+- [Ønsker innspill til ny strategi for kjønns- og seksualitetsmangfold](https://www.regjeringen.no/no/aktuelt/onsker-innspill-til-ny-strategi-for-kjonns-og-seksualitetsmangfold/id3198340/) — Regjeringen
 - [Høring - forskrift om tilskudd til fellesanlegg for innfrysing av bær til industri](https://www.regjeringen.no/no/dokumenter/horing-forskrift-om-tilskudd-til-fellesanlegg-for-innfrysing-av-bar-til-industri/id3198289/) — Regjeringen · Høring
 - [Forsinkelsesrente og standardkompensasjon for inndrivelseskostnader fra 1. januar 2027](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/forsinkelsesrente-og-standardkompensasjon-for-inndrivelseskostnader-fra-1.-januar-2027) — Finanstilsynet
 - [Fisket etter brosme og lange i nord i 2027](https://www.regjeringen.no/no/aktuelt/fisket-etter-brosme-og-lange-i-nord-i-2027/id3198329/) — Regjeringen
@@ -571,10 +574,6 @@ _Sist oppdatert 21.12.2026 kl. 16:06. Viser de siste 14 dagene (499 saker). ★ 
 - [Lovvedtak om endringer i verdipapirhandelloven (europeiske grønne obligasjoner)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-007/) — Stortinget – lovvedtak · Lovvedtak 7 · _EU og EØS_
 - [Lovvedtak om endringer i verdipapirhandelloven mv. (lettelser i prospekt- og verdipapirregelverket)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-006/) — Stortinget – lovvedtak · Lovvedtak 6
 - [Representantforslag om lovfestet rett til barnehageplass for barn født i desember](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-070l/) — Stortinget – representantforslag · Dokument 8:70 L · _Velferd og privatisering_
-
-### Mandag 7. desember
-
-- [Statsministerens innlegg under finansdebatten i Stortinget](https://www.regjeringen.no/no/aktuelt/statsministerens-innlegg-under-finansdebatten-i-stortinget/id3196231/) — Regjeringen · _Skatt, Energi og strøm, Velferd og privatisering_
 
 ## Status for kildene
 
