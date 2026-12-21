@@ -1,7 +1,501 @@
 {
- "oppdatert": "2026-12-21T05:31:27Z",
+ "oppdatert": "2026-12-21T15:05:59Z",
  "utvalgt": [],
  "saker": [
+  {
+   "id": "e5ab9ac9e38c2586",
+   "tittel": "Høring - forskrift om tilskudd til fellesanlegg for innfrysing av bær til industri",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/horing-forskrift-om-tilskudd-til-fellesanlegg-for-innfrysing-av-bar-til-industri/id3198289/",
+   "ingress": "Landbruks- og matdepartementet sender med dette forslag til forskrift om tilskudd til fellesanlegg for innfrysing av bær til industri på høring.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Høring",
+   "dato": "2026-12-21T14:59:23Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "44e61ec866d0bd51",
+   "tittel": "Forsinkelsesrente og standardkompensasjon for inndrivelseskostnader fra 1. januar 2027",
+   "lenke": "https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/forsinkelsesrente-og-standardkompensasjon-for-inndrivelseskostnader-fra-1.-januar-2027",
+   "ingress": "Finanstilsynet har i forskrift fastsatt forsinkelsesrenten for første halvår 2027. Rentesatsen skal være 12,50 prosent p.a. Finanstilsynet har videre fastsatt standardkompensasjon for inndrivelseskostnader i norske kroner til 420 kroner.",
+   "kilde": "Finanstilsynet",
+   "kategori": "Tilsyn",
+   "type": "",
+   "dato": "2026-12-21T14:44:08Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "95f13bbd690ff391",
+   "tittel": "Fisket etter brosme og lange i nord i 2027",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/fisket-etter-brosme-og-lange-i-nord-i-2027/id3198329/",
+   "ingress": "Nærings- og fiskeridepartementet har fastsett kvote og regulering for fisket etter brosme og lange nord for 62 grader nord i 2027.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-21T14:07:36Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "2c3939c92ee669db",
+   "tittel": "Fisket etter torsk i Nordsjøen og Skagerrak i 2027",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/fisket-etter-torsk-i-nordsjoen-og-skagerrak-i-2027/id3198333/",
+   "ingress": "Nærings- og fiskeridepartementet har fastsett reguleringane av fiske etter torsk i Nordsjøen og Skagerrak for 2027.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-21T14:02:24Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "569fbe9977b16d17",
+   "tittel": "Kreft i brann- og feieryrkene tas inn på dagens yrkessykdomsliste",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/kreft-i-brann-og-feieryrkene-tas-som-et-hurtigspor-inn-pa-dagens-yrkessykdomsliste/id3198346/",
+   "ingress": "Regjeringen har besluttet at sju kreftformer som kan ramme ansatte i brann- og feieryrket, tas inn på dagens yrkessykdomsliste som et hurtigspor fra 1. januar 2027.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-21T14:00:21Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "0ce1282f5ca33549",
+   "tittel": "Rune Støstad ny landbruks- og matminister",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/rune-stostad-ny-landbruks-og-matminister/id3198394/",
+   "ingress": "Rune Støstad (Ap) er i Statsråd i dag utnevnt til landbruks- og matminister.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-21T13:44:24Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "4da45750bf29dfc3",
+   "tittel": "Rundskriv H-3/26 Statsbudsjettet for 2027 – Det økonomiske opplegget for kommuner og fylkeskommuner 2027 og endringer i statsbudsjettet for 2026",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/rundskriv-h-326-statsbudsjettet-for-2027-det-okonomiske-opplegget-for-kommuner-og-fylkeskommuner/id3198347/",
+   "ingress": "Dette rundskrivet orienterer om endringer i statsbudsjettet for 2026 og det økonomiske opplegget for kommunesektoren i 2027 etter Stortingets budsjettvedtak. Det ligger også vedlagt oversikter over endringer i rammetilskuddet for 2027 for kommuner og fylkeskommuner i forhold til forslagene i Prop …",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Dokument",
+   "dato": "2026-12-21T12:20:26Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [
+    "Offentlige finanser"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "a7c7dc0556faacdc",
+   "tittel": "Tydeligere regler for næringslivet på Svalbard",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/tydeligere-regler-for-naringslivet-pa-svalbard/id3198119/",
+   "ingress": "Regjeringen foreslår at flere av lovene som regulerer næringslivet på fastlandet, også skal gjelde på Svalbard. Målet er å skape klarere og mer forutsigbare rammer for bedriftene på øygruppen.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-21T12:00:23Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "f95b6091fa12c8ee",
+   "tittel": "Høring- forslag om å gjøre regelverket for sammenslutnings- og registerretten og regelverket for regnskap, bokføring og revisjon gjeldende på Svalbard",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/horing-forslag-om-a-gjore-regelverket-for-sammenslutnings-og-registerretten-og-regelverket-for-regnskap-bokforing-og-revisjon-gjeldende-pa-svalbard/id3197904/",
+   "ingress": "Nærings- og fiskeridepartementet og Finansdepartementet sender med dette på alminnelig høring forslag om å gjøre regelverket for sammenslutnings- og registerretten og regelverket for regnskap, bokføring og revisjon gjeldende på Svalbard.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Høring",
+   "dato": "2026-12-21T12:00:23Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "c6a8db1856857d3c",
+   "tittel": "Rekordhøg utbetaling til frivillige organisasjonar",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/rekordhog-utbetaling-til-frivillige-organisasjonar/id3197899/",
+   "ingress": "Over 25 000 frivillige lag og foreiningar i heile landet får i år utbetalt nær 3,15 milliardar kroner i momskompensasjon. Dette er ein auke på nær 280 millionar kroner frå 2026 og er den høgste utbetalinga nokonsinne. Talet på godkjende søknader har auka og det store talet på mottakarar viser at …",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-21T12:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "f70903e9acab8b12",
+   "tittel": "Temarapport – ESMA har publisert resultatene fra en kartlegging av noterte foretaks rapportering om immaterielle eiendeler",
+   "lenke": "https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/temarapport--esma-har-publisert-resultatene-fra-en-kartlegging-av-noterte-foretaks-rapportering-om/",
+   "ingress": "Den europeiske verdipapir- og markedstilsynsmyndigheten (ESMA) har publisert resultatene fra en kartlegging av europeiske foretaks rapportering om immaterielle eiendeler.",
+   "kilde": "Finanstilsynet",
+   "kategori": "Tilsyn",
+   "type": "",
+   "dato": "2026-12-21T11:22:02Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [
+    "EU og EØS"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "97e7d86c5caee6f7",
+   "tittel": "Foreslår å gi norske myndigheter bedre verktøy i bekjempelsen av terrorhandlinger og alvorlig kriminalitet",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/foreslar-a-gi-norske-myndigheter-bedre-verktoy-i-bekjempelsen-av-terrorhandlinger-og-alvorlig-kriminalitet/id3198336/",
+   "ingress": "Justis- og beredskapsdepartementet har sendt på høring et forslag om å gjennomføre PNR-avtalen i grenseloven, grenseforskriften og politiregisterforskriften.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-21T11:15:08Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "64b3b9946e9b6217",
+   "tittel": "Høring - forslag til endringer i grenseloven, grenseforskriften og politiregisterforskriften - gjennomføring av PNR-avtalen",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-grenseloven-grenseforskriften-og-politiregisterforskriften-gjennomforing-av-pnr-avtalen/id3197703/",
+   "ingress": "Justis- og beredskapsdepartementet sender med dette på høring forslag til endringer i grenseloven, grenseforskriften og politiregisterforskriften for å gjennomføre PNR-avtalen.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Høring",
+   "dato": "2026-12-21T11:03:24Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "52a6c393eb1b33c0",
+   "tittel": "Regjeringen styrker seks kommuner i Nord-Norge med ny ordning for forsvarskommuner",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/regjeringen-styrker-seks-kommuner-i-nord-norge-med-ny-ordning-for-kommuner/id3198300/",
+   "ingress": "Regjeringen inviterer seks kommuner i Nord-Norge til å delta i en ny ordning for forsvarskommuner, der hver mottar 1,5 millioner kroner årlig til å styrke samarbeidet med forsvarssektoren. Målet er å legge bedre til rette for både Forsvarets vekst og utviklingen av lokalsamfunnene.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-21T11:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "7f861320aa403198",
+   "tittel": "Offisielt frå statsrådet 21. desember 2026",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-21.-desember-2026/id3198252/",
+   "ingress": "I statsrådet i dag vart det gjort endringar i regjeringa.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-21T10:30:00Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "daca38b00bac1434",
+   "tittel": "Endringer i lov om god handelsskikk i dagligvarekjeden mv.",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/endringer-i-lov-om-god-handelsskikk-i-dagligvarekjeden-mv/id3197705/",
+   "ingress": "Sanksjon av Stortingets vedtak 14. desember 2026 til lov om endringer i lov om god handelsskikk i dagligvarekjeden mv. (presiseringer i god handelsskikk-standarden mv.). Delt ikraftsetting av loven. Endringsloven del I trer i kraft 1. mai 2027.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Dokument",
+   "dato": "2026-12-21T10:30:00Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [
+    "Markedsmakt og konkurranse"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "6a08eec94afa3894",
+   "tittel": "Temarapport - ESMA har publisert resultatene fra en kartlegging av noterte foretaks rapportering om klimaomstilling",
+   "lenke": "https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/temarapport---esma-har-publisert-resultatene-fra-en-kartlegging-av-noterte-foretaks-rapportering-om/",
+   "ingress": "Den europeiske verdipapir- og markedstilsynsmyndigheten (ESMA) har publisert resultatene fra en kartlegging av europeiske foretaks rapportering om klimaomstilling etter ESRS for rapporteringsåret 2025.",
+   "kilde": "Finanstilsynet",
+   "kategori": "Tilsyn",
+   "type": "",
+   "dato": "2026-12-21T10:29:11Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [
+    "EU og EØS"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "78b73d25729596e5",
+   "tittel": "Nøkkeloverrekkelse i Landbruks- og matdepartementet",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/nokkeloverrekkelse-i-landbruks-og-matdepartementet/id3198085/",
+   "ingress": "I forbindelse med endringene i regjeringen i dag er det lagt opp til nøkkeloverrekkelse med Nils Kristen Sandtrøen og Rune Støstad i Landbruks- og matdepartementet mandag 21. desember kl. 13.00. Oppmøte i resepsjonen senest kl. 12.45.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-21T10:26:12Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "0b85df6a133a2853",
+   "tittel": "Norsk støtte styrker motstandskraften",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/norsk-stotte-styrker-motstandskraften/id3198316/",
+   "ingress": "I 2026 ble 15 milliarder utbetalt i sivil støtte til Ukraina fra Norge gjennom Nansen-programmet, opp fra 12,5 milliarder i 2025. Norge har aldri før gitt så mye bistand til ett land.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-21T10:22:25Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "ed2ebeb27a14b393",
+   "tittel": "Endringar blant dei politiske rådgivarane",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/endringar-blant-dei-politiske-radgivarane12/id3198287/",
+   "ingress": "Etter endringane i regjeringa i dag, sluttar Per Gunnar Skorge som politisk rådgivar for landbruks- og matminister Nils Kristen Sandtrøen. Skorge er engasjert på ny som politisk rådgivar for landbruks- og matminister Rune Støstad.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-21T10:15:00Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "7f298324b1618515",
+   "tittel": "Tidspunkt for nøkkeloverrekkelse",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/tidspunkt-for-nokkeloverrekkelse/id3198293/",
+   "ingress": "I forbindelse med endringene i regjeringen i dag er det lagt opp til nøkkeloverrekkelse med Nils Kristen Sandtrøen og Rune Støstad i Landbruks- og matdepartementet kl. 13.00.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-21T10:15:00Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "ca5d4746144a8a0e",
+   "tittel": "Endringar blant statssekretærane",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/endringar-blant-statssekretarane19/id3198282/",
+   "ingress": "I samband med endringane i regjeringa i dag, er det i statsråd gjort endringar blant statssekretærane.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-21T10:15:00Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "8ee539959ce8a0d0",
+   "tittel": "Endringar i regjeringa",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/endringar-i-regjeringa/id3198280/",
+   "ingress": "Kongen har i statsråd i dag gjort endringar i regjeringa.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-21T10:15:00Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "751027355c49dffc",
+   "tittel": "Beslutning om makrotilsynstiltak i Danmark",
+   "lenke": "https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/beslutning-om-makrotilsynstiltak-i-danmark/",
+   "ingress": "Danske myndigheter har innført et makrotilsynstiltak rettet mot eksponeringer innen næringseiendom og eiendomsutvikling. Ingen norske banker har relevante utlån i Danmark som overstiger den fastsatte grensen for vesentlighet. Finanstilsynet har derfor besluttet at norske banker ikke skal …",
+   "kilde": "Finanstilsynet",
+   "kategori": "Tilsyn",
+   "type": "",
+   "dato": "2026-12-21T09:46:34Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "acd3f51e9d68065c",
+   "tittel": "Konsesjonskraftprisen for 2027 er fastsett",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/konsesjonskraftprisen-for-2027-er-fastsett/id3198288/",
+   "ingress": "Konsesjonskraftprisen for 2027 er fastsett til 13,48 øre per kilowattime (kWh). Dette er ein reduksjon på 1,22 øre samanlikna med prisen for 2026, som var 14,7 øre per kWh.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-21T08:30:00Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [
+    "Energi og strøm"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "933156897472deb3",
+   "tittel": "Statsministeren varsler endringer i regjeringen",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/pressekonferanse2/id3198230/",
+   "ingress": "I et statsråd på Slottet i dag kl. 11.00 vil det bli gjort endringer i regjeringen.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-21T08:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "107c9bee8f9cb806",
+   "tittel": "Høring av ekspertpanelets rapport om ivaretakelse av barn og unge med rusmiddelproblemer",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/horing-av-ekspertpanelets-rapport-om-ivaretakelse-av-barn-og-unge-med-rusmiddelproblemer/id3198250/",
+   "ingress": "Helse- og omsorgsdepartementet og Barne- og familiedepartementet sender med dette rapporten Felles ivaretakelse av barn med et problematisk forhold til rusmidler på offentlig høring.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Høring",
+   "dato": "2026-12-21T07:55:19Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "c3b4520506c97b48",
+   "tittel": "AP-regjeringen vil la utlendingsmyndighetene undersøke valutatransaksjoner",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/ap-regjeringen-vil-la-utlendingsmyndighetene-undersoke-valutatransaksjoner/id3198251/",
+   "ingress": "Justis- og beredskapsdepartementet har sendt på høring forslag til endringer i valutaregisterloven. Forslaget vil gi utlendingsmyndighetene adgang til å søke i valutaregisteret i saker etter utlendingsloven og statsborgerloven.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-21T07:25:27Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "f6945bf347f4a378",
+   "tittel": "Ukrainske flyktninger kommer raskere i jobb enn andre flyktninger",
+   "lenke": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/ukrainske-flyktninger-kommer-raskere-i-jobb-enn-andre-flyktninger",
+   "ingress": "Nesten 60 prosent av ukrainske flyktninger som kom til Norge i 2022, var sysselsatte ved utgangen av 2025. Det er 20 prosentpoeng høyere enn blant andre flyktninger som kom samme år, og høyere enn det man normalt ser etter bare tre års botid. Dette skyldes blant annet et kortere og mer …",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-21T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [],
+   "spor": "rapporter"
+  },
+  {
+   "id": "3522841936135cd2",
+   "tittel": "Mobilitet og lønn",
+   "lenke": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/mobilitet-og-lonn",
+   "ingress": "Denne rapporten følger 384 755 personer med master- eller doktorgrad registrert i Norge i 2015 gjennom fire tidspunkter frem til 2024.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-21T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [
+    "Arbeid og trygd"
+   ],
+   "spor": "rapporter"
+  },
+  {
+   "id": "ca7767d82f7586db",
+   "tittel": "Klart dyrest å leie i Oslo",
+   "lenke": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/leiemarkedsundersokelsen/artikler/klart-dyrest-a-leie-i-oslo",
+   "ingress": "Leiemarkedsundersøkelsen (LMU) for 2026 viser at Oslo fortsatt har landets høyeste husleier. Leieprisene avhenger mye av hvor i hovedstaden du bor, men også mellom sentrale og mindre urbane strøk ellers i landet.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-21T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [
+    "Bolig"
+   ],
+   "spor": "tall"
+  },
+  {
+   "id": "dbe3f9f398e49e99",
+   "tittel": "Leiemarkedsundersøkelsen",
+   "lenke": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/leiemarkedsundersokelsen",
+   "ingress": "SSBs Leiemarkedsundersøkelse er en årlig undersøkelse om husleienivåer",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-21T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [
+    "Bolig"
+   ],
+   "spor": "tall"
+  },
+  {
+   "id": "edc5c66b768e334c",
+   "tittel": "FrP vil sikre togpendlerne tog – ikke buss",
+   "lenke": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsVk4wR0Y5empQMU5NeW1ON01RRU5SX1pvMllpY1NUUnR2Yjl4TWxXSlhSUkU5SVlwZlRXRElrcDJVVlJ3NTJ1cmRfMk9ZekRSNTFoRnNBTzZqb3Rzc3UwS2FkVWNZSVFMQk40aV9CaXpIMkdJRmc?oc=5",
+   "ingress": "",
+   "kilde": "FrP",
+   "kategori": "Parti",
+   "type": "",
+   "dato": "2026-12-21T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "a73fb25ab1317586",
+   "tittel": "Senja kommune får innføre overnattingsavgift",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/ny-side13/id3198149/",
+   "ingress": "Senja kommune får godkjent sin plan for besøksbidrag. Dermed får kommunen et nytt verktøy for å møte lokale utfordringer fra reiselivet.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-21T06:00:31Z",
+   "viktig": false,
+   "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [
+    "Skatt"
+   ],
+   "spor": "lopende"
+  },
   {
    "id": "11451fe113a94512",
    "tittel": "Tax Time: The Price Effects of Synchronized Transfers -- by Erich Muehlegger, David S. Rapson",
@@ -19280,23 +19774,6 @@
     "Bolig"
    ],
    "spor": "rapporter"
-  },
-  {
-   "id": "ab42a8cbc903c49f",
-   "tittel": "Nye skatteforslag:",
-   "lenke": "https://mdg.no/politikk/aktuelt/nyhet/skattekommisjon",
-   "ingress": "MDG er klare for å forhandle om skatter og avgifter til høsten, og vil jobbe for et system som belønner grønne valg.",
-   "kilde": "MDG",
-   "kategori": "Parti",
-   "type": "",
-   "dato": "2026-06-24T10:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-22T02:12:09Z",
-   "temaer": [
-    "Skatt",
-    "Arbeid og trygd"
-   ],
-   "spor": "lopende"
   }
  ],
  "kalender": [
@@ -19392,12 +19869,6 @@
   },
   {
    "dato": "2027-01-08",
-   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
-   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
-   "temaer": []
-  },
-  {
-   "dato": "2027-01-08",
    "tittel": "Omsetningsindeks for tjenester, Tall for november 2026",
    "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/omsetningsindeks-for-tjenester",
    "temaer": []
@@ -19406,6 +19877,12 @@
    "dato": "2027-01-08",
    "tittel": "Produksjonsindeks for tjenester, Tall for november 2026",
    "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/produksjonsindeks-for-tjenester",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-08",
+   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
+   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
    "temaer": []
   },
   {
@@ -19561,6 +20038,18 @@
    "temaer": [
     "Velferd og privatisering"
    ]
+  },
+  {
+   "dato": "2027-01-20",
+   "tittel": "Sal av petroleumsprodukt og flytande biodrivstoff, Tall for desember 2026",
+   "lenke": "https://www.ssb.no/energi-og-industri/olje-og-gass/statistikk/sal-av-petroleumsprodukt",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-20",
+   "tittel": "Trafikkulykker med personskade, Tall for desember 2026",
+   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
+   "temaer": []
   },
   {
    "dato": "2027-01-20",

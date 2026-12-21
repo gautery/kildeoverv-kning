@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 21.12.2026 kl. 06:32. Viser de siste 14 dagene (489 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 21.12.2026 kl. 16:06. Viser de siste 14 dagene (499 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -37,6 +37,40 @@ _Sist oppdatert 21.12.2026 kl. 06:32. Viser de siste 14 dagene (489 saker). ★ 
 
 ### Mandag 21. desember
 
+- [Høring - forskrift om tilskudd til fellesanlegg for innfrysing av bær til industri](https://www.regjeringen.no/no/dokumenter/horing-forskrift-om-tilskudd-til-fellesanlegg-for-innfrysing-av-bar-til-industri/id3198289/) — Regjeringen · Høring
+- [Forsinkelsesrente og standardkompensasjon for inndrivelseskostnader fra 1. januar 2027](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/forsinkelsesrente-og-standardkompensasjon-for-inndrivelseskostnader-fra-1.-januar-2027) — Finanstilsynet
+- [Fisket etter brosme og lange i nord i 2027](https://www.regjeringen.no/no/aktuelt/fisket-etter-brosme-og-lange-i-nord-i-2027/id3198329/) — Regjeringen
+- [Fisket etter torsk i Nordsjøen og Skagerrak i 2027](https://www.regjeringen.no/no/aktuelt/fisket-etter-torsk-i-nordsjoen-og-skagerrak-i-2027/id3198333/) — Regjeringen
+- [Kreft i brann- og feieryrkene tas inn på dagens yrkessykdomsliste](https://www.regjeringen.no/no/aktuelt/kreft-i-brann-og-feieryrkene-tas-som-et-hurtigspor-inn-pa-dagens-yrkessykdomsliste/id3198346/) — Regjeringen
+- [Rune Støstad ny landbruks- og matminister](https://www.regjeringen.no/no/aktuelt/rune-stostad-ny-landbruks-og-matminister/id3198394/) — Regjeringen
+- [Rundskriv H-3/26 Statsbudsjettet for 2027 – Det økonomiske opplegget for kommuner og fylkeskommuner 2027 og endringer i statsbudsjettet for 2026](https://www.regjeringen.no/no/dokumenter/rundskriv-h-326-statsbudsjettet-for-2027-det-okonomiske-opplegget-for-kommuner-og-fylkeskommuner/id3198347/) — Regjeringen · Dokument · _Offentlige finanser_
+- [Tydeligere regler for næringslivet på Svalbard](https://www.regjeringen.no/no/aktuelt/tydeligere-regler-for-naringslivet-pa-svalbard/id3198119/) — Regjeringen
+- [Høring- forslag om å gjøre regelverket for sammenslutnings- og registerretten og regelverket for regnskap, bokføring og revisjon gjeldende på Svalbard](https://www.regjeringen.no/no/dokumenter/horing-forslag-om-a-gjore-regelverket-for-sammenslutnings-og-registerretten-og-regelverket-for-regnskap-bokforing-og-revisjon-gjeldende-pa-svalbard/id3197904/) — Regjeringen · Høring
+- [Rekordhøg utbetaling til frivillige organisasjonar](https://www.regjeringen.no/no/aktuelt/rekordhog-utbetaling-til-frivillige-organisasjonar/id3197899/) — Regjeringen
+- [Temarapport – ESMA har publisert resultatene fra en kartlegging av noterte foretaks rapportering om immaterielle eiendeler](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/temarapport--esma-har-publisert-resultatene-fra-en-kartlegging-av-noterte-foretaks-rapportering-om/) — Finanstilsynet · _EU og EØS_
+- [Foreslår å gi norske myndigheter bedre verktøy i bekjempelsen av terrorhandlinger og alvorlig kriminalitet](https://www.regjeringen.no/no/aktuelt/foreslar-a-gi-norske-myndigheter-bedre-verktoy-i-bekjempelsen-av-terrorhandlinger-og-alvorlig-kriminalitet/id3198336/) — Regjeringen
+- [Høring - forslag til endringer i grenseloven, grenseforskriften og politiregisterforskriften - gjennomføring av PNR-avtalen](https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-grenseloven-grenseforskriften-og-politiregisterforskriften-gjennomforing-av-pnr-avtalen/id3197703/) — Regjeringen · Høring
+- [Regjeringen styrker seks kommuner i Nord-Norge med ny ordning for forsvarskommuner](https://www.regjeringen.no/no/aktuelt/regjeringen-styrker-seks-kommuner-i-nord-norge-med-ny-ordning-for-kommuner/id3198300/) — Regjeringen
+- [Offisielt frå statsrådet 21. desember 2026](https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-21.-desember-2026/id3198252/) — Regjeringen
+- [Endringer i lov om god handelsskikk i dagligvarekjeden mv.](https://www.regjeringen.no/no/dokumenter/endringer-i-lov-om-god-handelsskikk-i-dagligvarekjeden-mv/id3197705/) — Regjeringen · Dokument · _Markedsmakt og konkurranse_
+- [Temarapport - ESMA har publisert resultatene fra en kartlegging av noterte foretaks rapportering om klimaomstilling](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/temarapport---esma-har-publisert-resultatene-fra-en-kartlegging-av-noterte-foretaks-rapportering-om/) — Finanstilsynet · _EU og EØS_
+- [Nøkkeloverrekkelse i Landbruks- og matdepartementet](https://www.regjeringen.no/no/aktuelt/nokkeloverrekkelse-i-landbruks-og-matdepartementet/id3198085/) — Regjeringen
+- [Norsk støtte styrker motstandskraften](https://www.regjeringen.no/no/aktuelt/norsk-stotte-styrker-motstandskraften/id3198316/) — Regjeringen
+- [Endringar blant dei politiske rådgivarane](https://www.regjeringen.no/no/aktuelt/endringar-blant-dei-politiske-radgivarane12/id3198287/) — Regjeringen
+- [Tidspunkt for nøkkeloverrekkelse](https://www.regjeringen.no/no/aktuelt/tidspunkt-for-nokkeloverrekkelse/id3198293/) — Regjeringen
+- [Endringar blant statssekretærane](https://www.regjeringen.no/no/aktuelt/endringar-blant-statssekretarane19/id3198282/) — Regjeringen
+- [Endringar i regjeringa](https://www.regjeringen.no/no/aktuelt/endringar-i-regjeringa/id3198280/) — Regjeringen
+- [Beslutning om makrotilsynstiltak i Danmark](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/beslutning-om-makrotilsynstiltak-i-danmark/) — Finanstilsynet
+- [Konsesjonskraftprisen for 2027 er fastsett](https://www.regjeringen.no/no/aktuelt/konsesjonskraftprisen-for-2027-er-fastsett/id3198288/) — Regjeringen · _Energi og strøm_
+- [Statsministeren varsler endringer i regjeringen](https://www.regjeringen.no/no/aktuelt/pressekonferanse2/id3198230/) — Regjeringen
+- [Høring av ekspertpanelets rapport om ivaretakelse av barn og unge med rusmiddelproblemer](https://www.regjeringen.no/no/dokumenter/horing-av-ekspertpanelets-rapport-om-ivaretakelse-av-barn-og-unge-med-rusmiddelproblemer/id3198250/) — Regjeringen · Høring
+- [AP-regjeringen vil la utlendingsmyndighetene undersøke valutatransaksjoner](https://www.regjeringen.no/no/aktuelt/ap-regjeringen-vil-la-utlendingsmyndighetene-undersoke-valutatransaksjoner/id3198251/) — Regjeringen
+- [Ukrainske flyktninger kommer raskere i jobb enn andre flyktninger](https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/ukrainske-flyktninger-kommer-raskere-i-jobb-enn-andre-flyktninger) — SSB
+- [Mobilitet og lønn](https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/mobilitet-og-lonn) — SSB · _Arbeid og trygd_
+- [Klart dyrest å leie i Oslo](https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/leiemarkedsundersokelsen/artikler/klart-dyrest-a-leie-i-oslo) — SSB · _Bolig_
+- [Leiemarkedsundersøkelsen](https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/leiemarkedsundersokelsen) — SSB · _Bolig_
+- [FrP vil sikre togpendlerne tog – ikke buss](https://news.google.com/rss/articles/CBMidkFVX3lxTFBsVk4wR0Y5empQMU5NeW1ON01RRU5SX1pvMllpY1NUUnR2Yjl4TWxXSlhSUkU5SVlwZlRXRElrcDJVVlJ3NTJ1cmRfMk9ZekRSNTFoRnNBTzZqb3Rzc3UwS2FkVWNZSVFMQk40aV9CaXpIMkdJRmc?oc=5) — FrP
+- [Senja kommune får innføre overnattingsavgift](https://www.regjeringen.no/no/aktuelt/ny-side13/id3198149/) — Regjeringen · _Skatt_
 - [Tax Time: The Price Effects of Synchronized Transfers -- by Erich Muehlegger, David S. Rapson](https://www.nber.org/papers/w36154) — NBER working papers · _Skatt_
 - [Numerators and Denominators: The Return to Work and the Labor Supply Elasticities of Unmarried Mothers -- by Jacob Bastian](https://www.nber.org/papers/w36157) — NBER working papers
 - [Creating New Businesses in America: The Determinants of and Returns to Entrepreneurship -- by Raj Chetty, Gaia Dossi, Matthew Smith, John Van Reenen, Owen M. Zidar, Eric Zwick](https://www.nber.org/papers/w36158) — NBER working papers
@@ -541,30 +575,6 @@ _Sist oppdatert 21.12.2026 kl. 06:32. Viser de siste 14 dagene (489 saker). ★ 
 ### Mandag 7. desember
 
 - [Statsministerens innlegg under finansdebatten i Stortinget](https://www.regjeringen.no/no/aktuelt/statsministerens-innlegg-under-finansdebatten-i-stortinget/id3196231/) — Regjeringen · _Skatt, Energi og strøm, Velferd og privatisering_
-- [BPA-ekspertutvalget overleverer sin rapport](https://www.regjeringen.no/no/aktuelt/bpa-ekspertutvalget-overleverer-sin-rapport/id3196021/) — Regjeringen
-- [Utenriksdepartementet endrer reiseadvarselen for Malaysia](https://www.regjeringen.no/no/aktuelt/utenriksdepartementet-endrer-reiseadvarselen-for-malaysia/id3196159/) — Regjeringen
-- [Utenriksdepartementet fjerner reiseadvarselen for Cuba](https://www.regjeringen.no/no/aktuelt/utenriksdepartementet-fjerner-reiseadvarselen-for-cuba/id3196157/) — Regjeringen
-- [Innlegg i Stortingets debatt om statsbudsjettet](https://www.regjeringen.no/no/aktuelt/innlegg-i-stortingets-debatt-om-statsbudsjettet/id3196002/) — Regjeringen · _Offentlige finanser_
-- [Sp har sikret at dagens rammevilkår for petroleumsindustrien videreføres](https://www.senterpartiet.no/aktuelt/sp-har-sikret-at-dagens-rammevilkar-for-petroleumsindustrien-viderefores) — Senterpartiet
-- [Presseinvitasjon: Hvordan skal Norge utvikle romkompetansen?](https://www.regjeringen.no/no/aktuelt/presseinvitasjon-hvordan-skal-norge-utvikle-romkompetansen/id3196046/) — Regjeringen
-- [Høring - forslag til revidert forordning om Den europeiske grense- og kystvakt (Frontex)](https://www.regjeringen.no/no/dokumenter/horing-forslag-til-revidert-forordning-om-den-europeiske-grense-og-kystvakt-frontex/id3196042/) — Regjeringen · Høring · _EU og EØS_
-- [– Norge har ikke en styringsdyktig regjering](https://hoyre.no/2026/12/07/norge-har-ikke-en-styringsdyktig-regjering/) — Høyre
-- [MDG kutter utslipp og begrenser oljeleting i Arktis](https://mdg.no/politikk/aktuelt/nyhet/budsjett-2027) — MDG
-- [Programkomiteens endelige utkast til Bergen FrPs partiprogram](https://news.google.com/rss/articles/CBMimwFBVV95cUxOcFpSMUNFNl95WXB5ejljb0RnbWU3UmdSS1BrSkFJeXJzSWIyMHZKQTVGUURIS3pyUWZieVpmRTRaX3MxaC1Cbm4xWkUtUmRBTEc5bmlBNmp0anBsU01fb21yRXJlVlJsOFF0dTFpVm4zU0lKOXgxckpZOWR0T0NOeUdjVmFuZUM4LVU3YVJRcVg4b3BBcUI2UzBDOA?oc=5) — FrP
-- [Presseinvitasjon: Vil mobilisere mer privat kapital til norske vekstbedrifter](https://www.regjeringen.no/no/aktuelt/presseinvitasjon-vil-mobilisere-mer-privat-kapital-til-norske-vekstbedrifter/id3196019/) — Regjeringen
-- [Kompetanse for digital omstilling i offentlig sektor](https://www.regjeringen.no/no/dokumenter/kompetanse-for-digital-omstilling-i-offentlig-sektor/id3195893/) — Regjeringen · Dokument · _Offentlige finanser_
-- [Regjeringa og KS vil ruste leiarar for digital omstilling](https://www.regjeringen.no/no/aktuelt/regjeringa-og-ks-vil-ruste-leiarar-for-digital-omstilling/id3196000/) — Regjeringen
-- [Endelig budsjettenighet](https://www.sv.no/blog/2026/12/07/endelig-budsjettenighet/) — SV · _Ulikhet og fordeling, Offentlige finanser_
-- [Flertall for statsbudsjettet 2027: Senterpartiet sikrer store løft for hele landet](https://www.senterpartiet.no/aktuelt/flertall-for-statsbudsjettet-2027-senterpartiet-sikrer-store-loft-for-hele-landet) — Senterpartiet · _Offentlige finanser_
-- [Tildelingsbrev, årsrapporter og instrukser – Samferdselsdepartementet](https://www.regjeringen.no/no/dokument/dep/sd/tildelingsbrev-arsrapporter-og-instrukser-samferdselsdepartementet/id749211/) — Regjeringen
-- [Svak vekst i industriproduksjonen](https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning/artikler/svak-vekst-i-industriproduksjonen) — SSB
-- [Omsetningen i industrien ned i oktober](https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/omsetning-i-olje-og-gass-industri-bergverk-og-kraftforsyning/artikler/endringer-i-industriomsetningen) — SSB
-- [Håndverkere får oftest godkjent yrkesskade](https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/arbeidsulykker/artikler/handverkere-far-oftest-godkjent-yrkesskade) — SSB
-- [Levekårsundersøkelsen om helse 2025](https://www.ssb.no/helse/helseforhold-og-levevaner/artikler/levekarsundersokelsen-om-helse-2025) — SSB · _EU og EØS_
-- [Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning](https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning) — SSB
-- [Omsetning i olje og gass, industri, bergverk og kraftforsyning](https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/omsetning-i-olje-og-gass-industri-bergverk-og-kraftforsyning) — SSB
-- [Produksjonsindeks for tjenester](https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/produksjonsindeks-for-tjenester) — SSB
-- [Omsetningsindeks for tjenester](https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/omsetningsindeks-for-tjenester) — SSB
 
 ## Status for kildene
 
