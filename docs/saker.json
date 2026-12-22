@@ -1,7 +1,344 @@
 {
- "oppdatert": "2026-12-22T03:53:58Z",
+ "oppdatert": "2026-12-22T11:30:10Z",
  "utvalgt": [],
  "saker": [
+  {
+   "id": "06f738c0481fef65",
+   "tittel": "Representantforslag om årlig framleggelse for Stortinget av vurdering av operativ evne (VOE) for Politiets sikkerhetstjeneste (PST)",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200481",
+   "ingress": "",
+   "kilde": "Stortinget – høringer i komiteene",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-22T11:30:10Z",
+   "viktig": false,
+   "funnet": "2026-12-22T11:30:10Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "f1e5705bf8058d77",
+   "tittel": "Representantforslag om å beskytte ofrene for vold i nære relasjoner",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200555",
+   "ingress": "",
+   "kilde": "Stortinget – høringer i komiteene",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-22T11:30:10Z",
+   "viktig": false,
+   "funnet": "2026-12-22T11:30:10Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "1d35b8c312699998",
+   "tittel": "Representantforslag om ei særlov om Vanvikansaka",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200557",
+   "ingress": "",
+   "kilde": "Stortinget – høringer i komiteene",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-22T11:30:10Z",
+   "viktig": false,
+   "funnet": "2026-12-22T11:30:10Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "01139f05d33f6763",
+   "tittel": "Representantforslag om en mer forutsigbar og åpen budsjettering av politiet basert på reelle behov",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200496",
+   "ingress": "",
+   "kilde": "Stortinget – høringer i komiteene",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-22T11:30:10Z",
+   "viktig": false,
+   "funnet": "2026-12-22T11:30:10Z",
+   "temaer": [
+    "Offentlige finanser"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "928c36b5f43e8ba2",
+   "tittel": "Representantforslag om forsterket innsats mot menneskehandel, sexkjøp og ufrivillig prostitusjon",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200461",
+   "ingress": "",
+   "kilde": "Stortinget – høringer i komiteene",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-22T11:30:10Z",
+   "viktig": false,
+   "funnet": "2026-12-22T11:30:10Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "986c4cdb27f8dedb",
+   "tittel": "Representantforslag om å senke terskelen for fengsling av farlige ungdommer",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200514",
+   "ingress": "",
+   "kilde": "Stortinget – høringer i komiteene",
+   "kategori": "Storting",
+   "type": "",
+   "dato": "2026-12-22T11:30:10Z",
+   "viktig": false,
+   "funnet": "2026-12-22T11:30:10Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "570b22a2efe8d091",
+   "tittel": "Registreringsløysing for ideelle velferdsaktørar skal gi ideell sektor meir føreseielege rammer",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/registreringsloysing-for-ideelle-velferdsaktorar-skal-gi-ideell-sektor-meir-foreseielege-rammer/id3198019/",
+   "ingress": "Regjeringa sender i dag eit forslag til ny lov om registrering av ideelle velferdsaktørar på høyring. Regjeringa foreslår å etablere ei registreringsløysing for ideelle aktørar som leverer offentleg finansierte velferdstenester. Lova vil også innehalde ein definisjon av ideelle velferdsaktørar …",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-22T11:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-22T11:30:10Z",
+   "temaer": [
+    "Velferd og privatisering"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "0c448d73151c70bc",
+   "tittel": "Høring - ny lov om registrering av ideelle velferdsaktører",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/horing-ny-lov-om-registrering-av-ideelle-velferdsaktorer/id3197714/",
+   "ingress": "Digitaliserings- og forvaltningsdepartementet sender på høring forslag til ny lov om registrering av ideelle velferdsaktører. Lovforslaget inneholder en definisjon av ideell velferdsaktør og fastsetter de sentrale rettslige rammene for registreringsløsningen. Loven inneholder bestemmelser om blant …",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Høring",
+   "dato": "2026-12-22T11:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-22T11:30:10Z",
+   "temaer": [
+    "Velferd og privatisering"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "de5ec525bb66d610",
+   "tittel": "Godkjenner plan for gondol i Vefsn kommune",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/godkjenner-plan-for-gondol-i-vefsn-kommune/id3198417/",
+   "ingress": "Kommunal- og distriktsdepartementet godkjenner detaljregulering for Nord Gondol med endringer for å ta hensyn til reindriften på Øyfjellet.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-22T11:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-22T11:30:10Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "24837d14e362ff98",
+   "tittel": "Unemployment by sex and age - monthly data (UNE_RT_M)",
+   "lenke": "https://ec.europa.eu/eurostat/databrowser/product/page/UNE_RT_M",
+   "ingress": "Eurostat-datasett UNE_RT_M har fått nye tall.",
+   "kilde": "Eurostat",
+   "kategori": "Statistikk",
+   "type": "Oppdaterte data",
+   "dato": "2026-12-22T11:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-22T11:30:10Z",
+   "temaer": [
+    "Arbeid og trygd"
+   ],
+   "spor": "tall"
+  },
+  {
+   "id": "844bd24387dc2d86",
+   "tittel": "Regulering av torsk, hyse og sei i nord i 2027",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/regulering-av-torsk-hyse-og-sei-i-nord-i-2027/id3198458/",
+   "ingress": "Nærings- og fiskeridepartementet har fastsett forskrift om reguleringa av torsk, hyse og sei nord for 62 grader nord i 2027. Reguleringa byggjer i hovudsak på ordningane frå i år.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-22T10:42:52Z",
+   "viktig": false,
+   "funnet": "2026-12-22T11:30:10Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "740237bc09ca6144",
+   "tittel": "Regjeringa styrkjer innsatsen mot ungdomskriminalitet i Nord-Noreg",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/regjeringa-styrkjer-innsatsen-mot-ungdomskriminalitet-i-nord-noreg/id3197962/",
+   "ingress": "Regjeringa utvidar tilbodet om multisystemisk terapi (MST) med 8,5 millionar kroner i 2027. Midlane skal gå til eit nytt team i Hålogaland. MST-teamet skal gi skreddarsydd hjelp til ungdom som driv med kriminalitet eller har andre alvorlege utfordringar.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-22T09:53:13Z",
+   "viktig": false,
+   "funnet": "2026-12-22T11:30:10Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "31c7c3da208ca21d",
+   "tittel": "Regulering av fisket etter kolmule i 2027",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/regulering-av-fisket-etter-kolmule-i-2027/id3198455/",
+   "ingress": "I kyststatsforhandlingane om kolmule vart det semje om å fastsetje ein totalkvote (TAC) på 1 064 191 tonn kolmule i 2027. Kvotenivået er i tråd med rådet frå Det internasjonale havforskingsrådet (ICES).",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-22T09:35:28Z",
+   "viktig": false,
+   "funnet": "2026-12-22T11:30:10Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "839be5d1bb140fcd",
+   "tittel": "Økonomistyring i staten",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/okonomistyring-i-staten/id3143157/",
+   "ingress": "Det er fastsatt et felles administrativt regelverk for økonomistyring i staten. Regelverket består av Reglement for økonomistyring i staten og Bestemmelser om økonomistyring i staten, fastsatt 12. desember 2003 med endringer, senest 11. desember 2026.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Dokument",
+   "dato": "2026-12-22T09:11:02Z",
+   "viktig": false,
+   "funnet": "2026-12-22T11:30:10Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "110d7e9760298796",
+   "tittel": "Departementet svarer ut anbefalingene fra valgobservasjon av stortingsvalget i 2025",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/departementet-svarer-ut-anbefalingene-fra-valgobservasjon-av-stortingsvalget-i-2025/id3198421/",
+   "ingress": "Valgobservatørene som overvar stortingsvalget i 2025 mener valget ble godt gjennomført og profesjonelt organisert, men at vi blant annet bør vurdere ulike former for valgkampregulering og jobbe for økt politisk representasjon blant personer med funksjonsnedsettelser. Departementet har nå svart ut …",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-22T08:54:39Z",
+   "viktig": false,
+   "funnet": "2026-12-22T11:30:10Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "1ac7b32a48895570",
+   "tittel": "Fastsettelse av krav til ansvarlig kapital og konvertibel gjeld (MREL)",
+   "lenke": "https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/fastsettelse-av-krav-til-ansvarlig-kapital-og-konvertibel-gjeld-mrel/",
+   "ingress": "Finanstilsynet har i desember 2026 fastsatt nye minstekrav til summen av ansvarlig kapital og konvertibel gjeld for åtte banker.",
+   "kilde": "Finanstilsynet",
+   "kategori": "Tilsyn",
+   "type": "",
+   "dato": "2026-12-22T07:30:10Z",
+   "viktig": false,
+   "funnet": "2026-12-22T11:30:10Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "79f86f040476fdfa",
+   "tittel": "Nye guidekrav på Svalbard gjelder fra juli 2028",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/nye-guidekrav-pa-svalbard-gjelder-fra-juli-2028/id3198021/",
+   "ingress": "Reiselivsnæringen på Svalbard får bedre tid til å forberede seg på de nye kompetansekravene til guider. Målet er å sikre at det er nok godkjente guider når ordningen innføres.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-22T07:00:21Z",
+   "viktig": false,
+   "funnet": "2026-12-22T11:30:10Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "f2842c9a6d5e8192",
+   "tittel": "Arbeidsledigheten på 4,6 prosent",
+   "lenke": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen/artikler/arbeidsledigheten-pa-4-6-prosent",
+   "ingress": "I november utgjorde de arbeidsledige 4,6 prosent av arbeidsstyrken. Ledigheten har holdt seg stabil rundt dette nivået i hele 2026.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-22T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-22T11:30:10Z",
+   "temaer": [
+    "Arbeid og trygd"
+   ],
+   "spor": "tall"
+  },
+  {
+   "id": "813ca4bcd15560e9",
+   "tittel": "Frisklivssentraler og liknende tilbud i norske kommuner 2025",
+   "lenke": "https://www.ssb.no/helse/helsetjenester/artikler/frisklivssentraler-og-liknende-tilbud-i-norske-kommuner-2025",
+   "ingress": "Kommunene står fritt til å organisere sitt helsefremmende og forebyggende helsearbeid på den måten de ønsker og anser som mest formålstjenlig. Dette kan organiseres på ulikt vis; som egne enheter for læring og mestring, som felles frisklivs- og mestringstilbud, i regi av ulike tjenester i kommunen …",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-22T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-22T11:30:10Z",
+   "temaer": [],
+   "spor": "rapporter"
+  },
+  {
+   "id": "23bf307bb5a0d7ac",
+   "tittel": "Skatten økte mer enn inntektene i 2025",
+   "lenke": "https://www.ssb.no/inntekt-og-forbruk/skatt-for-personer/statistikk/skatt-for-personer/artikler/skatten-okte-mer-enn-inntektene-i-2025",
+   "ingress": "God inntektsvekst i 2025 ble fulgt av sterkere vekst i fastsatt skatt, blant annet som følge av lavere inntektsfradrag. Skattebelastningen økte for alle inntektsgrupper unntatt gruppen med lavest inntekt, men økt personfradrag dempet utviklingen.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-22T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-22T11:30:10Z",
+   "temaer": [
+    "Skatt"
+   ],
+   "spor": "tall"
+  },
+  {
+   "id": "e6044ede8e2158d0",
+   "tittel": "Livskvalitetsundersøkelsen 2026",
+   "lenke": "https://www.ssb.no/sosiale-forhold-og-kriminalitet/levekar/artikler/livskvalitetsundersokelsen-2026",
+   "ingress": "Livskvalitetsundersøkelsen ble gjennomført våren 2026 av Statistisk sentralbyrå (SSB). Formålet med undersøkelsen var å samle inn data og publisere offentlig statistikk om livskvaliteten til den voksne befolkningen i Norge.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-22T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-22T11:30:10Z",
+   "temaer": [],
+   "spor": "rapporter"
+  },
+  {
+   "id": "b33f94d1a8d71e06",
+   "tittel": "Skatt for personer",
+   "lenke": "https://www.ssb.no/inntekt-og-forbruk/skatt-for-personer/statistikk/skatt-for-personer",
+   "ingress": "Statistikken gir en oversikt over skattepliktige inntekter, inntektsfradrag og skattepliktig formue, samt skatter og skattefradrag, for personer med et skatteforhold til Norge",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-22T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-22T11:30:10Z",
+   "temaer": [
+    "Skatt",
+    "Ulikhet og fordeling"
+   ],
+   "spor": "tall"
+  },
+  {
+   "id": "2acf8d5fee41d14b",
+   "tittel": "Gratulasjon til statsministeren i Israel",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/gratulasjon-til-statsministeren-i-israel/id3198470/",
+   "ingress": "Statsminister Jonas Gahr Støres gratulasjonsbrev til Israels statsminister Gadi Eisenkot.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Dokument",
+   "dato": "2026-12-21T20:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-22T11:30:10Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
   {
    "id": "01b02f0ac258e489",
    "tittel": "Endrer forskriften om utnyttelse av overskuddsvarme",
@@ -19832,22 +20169,6 @@
    "funnet": "2026-11-22T02:12:09Z",
    "temaer": [],
    "spor": "lopende"
-  },
-  {
-   "id": "063db6777faef445",
-   "tittel": "Samferdselsdepartementet har svak oppfølging av Bane NORs eiendomsvirksomhet",
-   "lenke": "https://kommunikasjon.ntb.no/pressemelding/18967612/samferdselsdepartementet-har-svak-oppfolging-av-bane-nors-eiendomsvirksomhet?lang=no",
-   "ingress": "Bane NOR-konsernet utvikler boliger, hoteller og næringsbygg i stort omfang. Men mye av dette skjer utenfor normal gangavstand til togstasjonene, og bidrar i liten grad til å understøtte jernbanen.",
-   "kilde": "Riksrevisjonen",
-   "kategori": "Kontroll",
-   "type": "Riksrevisjonen",
-   "dato": "2026-06-25T08:30:00Z",
-   "viktig": true,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [
-    "Bolig"
-   ],
-   "spor": "rapporter"
   }
  ],
  "kalender": [
@@ -20151,14 +20472,14 @@
   },
   {
    "dato": "2027-01-21",
-   "tittel": "Gardsbruk, jordbruksareal og husdyr, Tall for 2026",
-   "lenke": "https://www.ssb.no/jord-skog-jakt-og-fiskeri/jordbruk/statistikk/gardsbruk-jordbruksareal-og-husdyr",
+   "tittel": "Miljøvernutgifter, Tall for 2025",
+   "lenke": "https://www.ssb.no/natur-og-miljo/miljoregnskap/statistikk/miljovernutgifter",
    "temaer": []
   },
   {
    "dato": "2027-01-21",
-   "tittel": "Miljøvernutgifter, Tall for 2025",
-   "lenke": "https://www.ssb.no/natur-og-miljo/miljoregnskap/statistikk/miljovernutgifter",
+   "tittel": "Gardsbruk, jordbruksareal og husdyr, Tall for 2026",
+   "lenke": "https://www.ssb.no/jord-skog-jakt-og-fiskeri/jordbruk/statistikk/gardsbruk-jordbruksareal-og-husdyr",
    "temaer": []
   }
  ],

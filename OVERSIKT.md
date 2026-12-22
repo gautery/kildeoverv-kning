@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 22.12.2026 kl. 04:54. Viser de siste 14 dagene (481 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 22.12.2026 kl. 12:30. Viser de siste 14 dagene (481 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -18,7 +18,6 @@ _Sist oppdatert 22.12.2026 kl. 04:54. Viser de siste 14 dagene (481 saker). ★ 
 - **[Prop. 34 L (2026–2027) - Endringer i lov om helligdager og helligdagsfred (unntak for kinoforestillinger)](https://www.regjeringen.no/no/dokumenter/prop.-34-l-20262027/id3196255/)** – Proposisjon, 11.12
 - **[Prop. 36 L (2026–2027) - Endringer i politiloven (skjulte tvangsmidler i forebyggende øyemed)](https://www.regjeringen.no/no/dokumenter/prop.-36-l-20262027/id3196210/)** – Proposisjon, 11.12
 - **[Norges støtte av våpensystem i tråd med Ukrainas behov](https://kommunikasjon.ntb.no/pressemelding/19165663/norges-stotte-av-vapensystem-i-trad-med-ukrainas-behov?lang=no)** – Riksrevisjonen, 08.12
-- **[Innovasjon Noreg bør forbetre sin praksis for å utløyse prosjekta med størst potensial for vekst og verdiskaping](https://kommunikasjon.ntb.no/pressemelding/19164078/innovasjon-noreg-bor-forbetre-sin-praksis-for-a-utloyse-prosjekta-med-storst-potensial-for-vekst-og-verdiskaping?lang=no)** – Riksrevisjonen, 08.12
 
 ## Kommer fra SSB (relevant for temaene dine)
 
@@ -34,8 +33,34 @@ _Sist oppdatert 22.12.2026 kl. 04:54. Viser de siste 14 dagene (481 saker). ★ 
 ## Alt nytt, dag for dag
 
 
+### Tirsdag 22. desember
+
+- [Representantforslag om årlig framleggelse for Stortinget av vurdering av operativ evne (VOE) for Politiets sikkerhetstjeneste (PST)](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200481) — Stortinget – høringer i komiteene
+- [Representantforslag om å beskytte ofrene for vold i nære relasjoner](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200555) — Stortinget – høringer i komiteene
+- [Representantforslag om ei særlov om Vanvikansaka](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200557) — Stortinget – høringer i komiteene
+- [Representantforslag om en mer forutsigbar og åpen budsjettering av politiet basert på reelle behov](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200496) — Stortinget – høringer i komiteene · _Offentlige finanser_
+- [Representantforslag om forsterket innsats mot menneskehandel, sexkjøp og ufrivillig prostitusjon](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200461) — Stortinget – høringer i komiteene
+- [Representantforslag om å senke terskelen for fengsling av farlige ungdommer](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200514) — Stortinget – høringer i komiteene
+- [Registreringsløysing for ideelle velferdsaktørar skal gi ideell sektor meir føreseielege rammer](https://www.regjeringen.no/no/aktuelt/registreringsloysing-for-ideelle-velferdsaktorar-skal-gi-ideell-sektor-meir-foreseielege-rammer/id3198019/) — Regjeringen · _Velferd og privatisering_
+- [Høring - ny lov om registrering av ideelle velferdsaktører](https://www.regjeringen.no/no/dokumenter/horing-ny-lov-om-registrering-av-ideelle-velferdsaktorer/id3197714/) — Regjeringen · Høring · _Velferd og privatisering_
+- [Godkjenner plan for gondol i Vefsn kommune](https://www.regjeringen.no/no/aktuelt/godkjenner-plan-for-gondol-i-vefsn-kommune/id3198417/) — Regjeringen
+- [Unemployment by sex and age - monthly data (UNE_RT_M)](https://ec.europa.eu/eurostat/databrowser/product/page/UNE_RT_M) — Eurostat · Oppdaterte data · _Arbeid og trygd_
+- [Regulering av torsk, hyse og sei i nord i 2027](https://www.regjeringen.no/no/aktuelt/regulering-av-torsk-hyse-og-sei-i-nord-i-2027/id3198458/) — Regjeringen
+- [Regjeringa styrkjer innsatsen mot ungdomskriminalitet i Nord-Noreg](https://www.regjeringen.no/no/aktuelt/regjeringa-styrkjer-innsatsen-mot-ungdomskriminalitet-i-nord-noreg/id3197962/) — Regjeringen
+- [Regulering av fisket etter kolmule i 2027](https://www.regjeringen.no/no/aktuelt/regulering-av-fisket-etter-kolmule-i-2027/id3198455/) — Regjeringen
+- [Økonomistyring i staten](https://www.regjeringen.no/no/dokumenter/okonomistyring-i-staten/id3143157/) — Regjeringen · Dokument
+- [Departementet svarer ut anbefalingene fra valgobservasjon av stortingsvalget i 2025](https://www.regjeringen.no/no/aktuelt/departementet-svarer-ut-anbefalingene-fra-valgobservasjon-av-stortingsvalget-i-2025/id3198421/) — Regjeringen
+- [Fastsettelse av krav til ansvarlig kapital og konvertibel gjeld (MREL)](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/fastsettelse-av-krav-til-ansvarlig-kapital-og-konvertibel-gjeld-mrel/) — Finanstilsynet
+- [Nye guidekrav på Svalbard gjelder fra juli 2028](https://www.regjeringen.no/no/aktuelt/nye-guidekrav-pa-svalbard-gjelder-fra-juli-2028/id3198021/) — Regjeringen
+- [Arbeidsledigheten på 4,6 prosent](https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen/artikler/arbeidsledigheten-pa-4-6-prosent) — SSB · _Arbeid og trygd_
+- [Frisklivssentraler og liknende tilbud i norske kommuner 2025](https://www.ssb.no/helse/helsetjenester/artikler/frisklivssentraler-og-liknende-tilbud-i-norske-kommuner-2025) — SSB
+- [Skatten økte mer enn inntektene i 2025](https://www.ssb.no/inntekt-og-forbruk/skatt-for-personer/statistikk/skatt-for-personer/artikler/skatten-okte-mer-enn-inntektene-i-2025) — SSB · _Skatt_
+- [Livskvalitetsundersøkelsen 2026](https://www.ssb.no/sosiale-forhold-og-kriminalitet/levekar/artikler/livskvalitetsundersokelsen-2026) — SSB
+- [Skatt for personer](https://www.ssb.no/inntekt-og-forbruk/skatt-for-personer/statistikk/skatt-for-personer) — SSB · _Skatt, Ulikhet og fordeling_
+
 ### Mandag 21. desember
 
+- [Gratulasjon til statsministeren i Israel](https://www.regjeringen.no/no/dokumenter/gratulasjon-til-statsministeren-i-israel/id3198470/) — Regjeringen · Dokument
 - [Endrer forskriften om utnyttelse av overskuddsvarme](https://www.regjeringen.no/no/aktuelt/endrer-forskriften-om-utnyttelse-av-overskuddsvarme/id3198412/) — Regjeringen · _Arbeid og trygd_
 - [Deltakarforskrifta for 2027](https://www.regjeringen.no/no/aktuelt/deltakarforskrifta-for-2027/id3198407/) — Regjeringen
 - [Ønsker innspill til ny strategi for kjønns- og seksualitetsmangfold](https://www.regjeringen.no/no/aktuelt/onsker-innspill-til-ny-strategi-for-kjonns-og-seksualitetsmangfold/id3198340/) — Regjeringen
@@ -530,29 +555,6 @@ _Sist oppdatert 22.12.2026 kl. 04:54. Viser de siste 14 dagene (481 saker). ★ 
 - [Regjeringen tar grep for mer ombygging og klimavennlig bygging](https://www.regjeringen.no/no/aktuelt/regjeringen-tar-grep-for-mer-ombygging-og-klimavennlig-bygging/id3196244/) — Regjeringen · _Bolig_
 - ★ [Norges støtte av våpensystem i tråd med Ukrainas behov](https://kommunikasjon.ntb.no/pressemelding/19165663/norges-stotte-av-vapensystem-i-trad-med-ukrainas-behov?lang=no) — Riksrevisjonen · Riksrevisjonen
 - [KrF kjemper for styrket kommuneøkonomi](https://krf.no/nyheter/krf-kjemper-for-styrket-kommuneokonomi/) — KrF · _Offentlige finanser, Velferd og privatisering_
-- ★ [Innovasjon Noreg bør forbetre sin praksis for å utløyse prosjekta med størst potensial for vekst og verdiskaping](https://kommunikasjon.ntb.no/pressemelding/19164078/innovasjon-noreg-bor-forbetre-sin-praksis-for-a-utloyse-prosjekta-med-storst-potensial-for-vekst-og-verdiskaping?lang=no) — Riksrevisjonen · Riksrevisjonen
-- [Sp med ros til NRK si distriktssatsing](https://www.senterpartiet.no/aktuelt/sp-med-ros-til-nrk-si-distriktssatsing) — Senterpartiet
-- [Innspill til politiske prosesser i 2026](https://taxjustice.no/artikkel/innspill-til-politiske-prosesser-i-2026) — Tax Justice Norge · _Skatt_
-- [Pressekonferanse med statsministeren og fredsprisvinnaren](https://www.regjeringen.no/no/aktuelt/pressekonferanse-med-statsministeren-og-fredsprisvinnaren/id3195364/) — Regjeringen
-- [Sp med gjennomslag for styrking av sjukehusøkonomien](https://www.senterpartiet.no/aktuelt/sp-med-gjennomslag-for-styrking-av-sjukehusokonomien) — Senterpartiet
-- [Eksportkontroll – oppdatering i varelistene](https://www.regjeringen.no/no/aktuelt/eksportkontroll-oppdatering-i-varelistene/id3196250/) — Regjeringen
-- [Petroleumsvirksomheten bidro til 216 000 arbeidsplasser i Norge i 2025](https://www.regjeringen.no/no/aktuelt/petroleumsvirksomheten-bidro-til-216-000-arbeidsplasser-i-norge-i-2025/id3196238/) — Regjeringen · _Arbeid og trygd, Energi og strøm_
-- [Høring - Forslag til endringer i utlendingsloven for å gjennomføre returforordningen i norsk rett (del I)](https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-utlendingsloven-for-a-gjennomfore-returforordningen-i-norsk-rett-del-i/id3196194/) — Regjeringen · Høring · _EU og EØS_
-- [Norge en betydelig maritim partner for USA viser ny rapport](https://www.regjeringen.no/no/aktuelt/norge-en-betydelig-maritim-partner-for-usa-viser-ny-rapport/id3196187/) — Regjeringen
-- [Norwegian maritime activity in the US](https://www.regjeringen.no/no/dokumenter/norwegian-maritime-activity-in-the-us/id3196190/) — Regjeringen · Dokument
-- [Noreg og Færøyane einige om fiskekvoteavtale for 2027](https://www.regjeringen.no/no/aktuelt/noreg-og-faroyane-einige-om-fiskekvoteavtale-for-2027/id3196182/) — Regjeringen
-- [Kompetanse for et teknologiklart forsvar](https://www.regjeringen.no/no/dokumenter/kompetanse-for-et-teknologiklart-forsvar/id3196068/) — Regjeringen · Dokument
-- [Ny strategi for teknologikompetanse i forsvarssektoren](https://www.regjeringen.no/no/aktuelt/ny-strategi-for-teknologikompetanse-i-forsvarssektoren/id3196062/) — Regjeringen
-- [Mange unge er utenfor arbeid og utdanning – men de fleste i bare en kort periode](https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/mange-unge-er-utenfor-arbeid-og-utdanning-men-de-fleste-i-bare-en-kort-periode) — SSB
-- [En av fem flyktninger har sekundærflyttet](https://www.ssb.no/befolkning/innvandrere/artikler/en-av-fem-flyktninger-har-sekundaerflyttet) — SSB
-- [Mange får høyere inntekt etter flytting](https://www.ssb.no/befolkning/innvandrere/artikler/mange-far-hoyere-inntekt-etter-flytting) — SSB
-- [Det bygges færre fritidsbygg enn tidligere](https://www.ssb.no/natur-og-miljo/areal/statistikk/fritidsbyggomrader/artikler/det-bygges-faerre-fritidsbygg-enn-tidligere) — SSB
-- [Auke av biologisk avfall til biogassproduksjon i Noreg](https://www.ssb.no/natur-og-miljo/avfall/statistikk/avfallshandtering-ved-avfallsanlegg/artikler/auke-av-biologisk-avfall-til-biogassproduksjon-i-noreg) — SSB
-- [Høyere overføringer og subsidier](https://www.ssb.no/offentlig-sektor/offentlig-forvaltning/statistikk/offentlig-forvaltnings-inntekter-og-utgifter/artikler/hoyere-overforinger-og-subsidier) — SSB
-- [Fritidsbyggområder](https://www.ssb.no/natur-og-miljo/areal/statistikk/fritidsbyggomrader) — SSB
-- [Avfallshandtering ved avfallsanlegg](https://www.ssb.no/natur-og-miljo/avfall/statistikk/avfallshandtering-ved-avfallsanlegg) — SSB
-- [Offentlig forvaltnings fordringer og gjeld](https://www.ssb.no/offentlig-sektor/offentlig-forvaltning/statistikk/offentlig-forvaltnings-fordringer-og-gjeld) — SSB
-- [Offentlig forvaltnings inntekter og utgifter](https://www.ssb.no/offentlig-sektor/offentlig-forvaltning/statistikk/offentlig-forvaltnings-inntekter-og-utgifter) — SSB
 
 ## Status for kildene
 
