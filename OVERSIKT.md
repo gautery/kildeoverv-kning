@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 22.12.2026 kl. 20:16. Viser de siste 14 dagene (478 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 23.12.2026 kl. 00:51. Viser de siste 14 dagene (472 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -542,15 +542,6 @@ _Sist oppdatert 22.12.2026 kl. 20:16. Viser de siste 14 dagene (478 saker). ★ 
 - [Innstilling fra valgkomiteen om valg av medlemmer og varamedlemmer til Nobelkomiteen](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-111s/) — Stortinget – innstillinger · Innst. 111 S
 - [Innst. 13 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-013s/) — Stortinget – innstillinger · _Offentlige finanser_
 - [Innst. 3 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-003s/) — Stortinget – innstillinger · _Skatt_
-- [Distribution of income by quantiles (ILC_DI01)](https://ec.europa.eu/eurostat/databrowser/product/page/ILC_DI01) — Eurostat · Oppdaterte data
-- [Income quintile share ratio S80/S20 for disposable income by sex and age group (ILC_DI11)](https://ec.europa.eu/eurostat/databrowser/product/page/ILC_DI11) — Eurostat · Oppdaterte data
-- [At-risk-of-poverty rate by poverty threshold, age and sex - EU-SILC and ECHP surveys (ILC_LI02)](https://ec.europa.eu/eurostat/databrowser/product/page/ILC_LI02) — Eurostat · Oppdaterte data · _Ulikhet og fordeling, EU og EØS_
-- [Housing cost overburden rate by age, sex and poverty status (ILC_LVHO07A)](https://ec.europa.eu/eurostat/databrowser/product/page/ILC_LVHO07A) — Eurostat · Oppdaterte data · _Ulikhet og fordeling, Bolig_
-- [Persons at risk of poverty or social exclusion by age and sex (ILC_PEPS01N)](https://ec.europa.eu/eurostat/databrowser/product/page/ILC_PEPS01N) — Eurostat · Oppdaterte data · _Ulikhet og fordeling_
-
-### Tirsdag 8. desember
-
-- [Norge styrker beskyttelse av sivile i Ukraina](https://www.regjeringen.no/no/aktuelt/norge-styrker-beskyttelse-av-sivile-i-ukraina/id3196474/) — Regjeringen
 
 ## Status for kildene
 
