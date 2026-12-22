@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 22.12.2026 kl. 12:30. Viser de siste 14 dagene (481 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 22.12.2026 kl. 20:16. Viser de siste 14 dagene (478 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -17,7 +17,6 @@ _Sist oppdatert 22.12.2026 kl. 12:30. Viser de siste 14 dagene (481 saker). ★ 
 - **[Prop. 37 L (2026–2027) - Endringer i hvitvaskingsloven, finansavtaleloven og finansforetaksloven (forenklinger, samordning av kontantgrenser mv.)](https://www.regjeringen.no/no/dokumenter/prop.-37-l-20262027/id3196511/)** – Proposisjon, 11.12
 - **[Prop. 34 L (2026–2027) - Endringer i lov om helligdager og helligdagsfred (unntak for kinoforestillinger)](https://www.regjeringen.no/no/dokumenter/prop.-34-l-20262027/id3196255/)** – Proposisjon, 11.12
 - **[Prop. 36 L (2026–2027) - Endringer i politiloven (skjulte tvangsmidler i forebyggende øyemed)](https://www.regjeringen.no/no/dokumenter/prop.-36-l-20262027/id3196210/)** – Proposisjon, 11.12
-- **[Norges støtte av våpensystem i tråd med Ukrainas behov](https://kommunikasjon.ntb.no/pressemelding/19165663/norges-stotte-av-vapensystem-i-trad-med-ukrainas-behov?lang=no)** – Riksrevisjonen, 08.12
 
 ## Kommer fra SSB (relevant for temaene dine)
 
@@ -35,6 +34,13 @@ _Sist oppdatert 22.12.2026 kl. 12:30. Viser de siste 14 dagene (481 saker). ★ 
 
 ### Tirsdag 22. desember
 
+- [FrP ønsker deg en riktig god jul](https://news.google.com/rss/articles/CBMibkFVX3lxTFAxMVZsVmpPaHRJTVVjRlBYYUZYcmg5bWl4bkljTHUzaGR1LXo3LVVYV3YzSFVtY1VsNS1zaXMyU3ZULTZXMEM1b3UwajhNemlrSEt0by1hQUhuaHNtZ1d0SEtHY2UxQ1F2QkVmYmJB?oc=5) — FrP
+- [Lisensfelling av ulv starter 15. januar 2027](https://www.regjeringen.no/no/aktuelt/lisensfelling-av-ulv/id3198422/) — Regjeringen
+- [Fjerner gruppene i CO2-kompensasjonsordningen for fiskeflåten](https://www.regjeringen.no/no/aktuelt/fjerner-gruppene-i-co2-kompensasjonsordningen-for-fiskeflaten/id3198491/) — Regjeringen
+- [Regulering av fangst av snøkrabbe i 2027](https://www.regjeringen.no/no/aktuelt/regulering-av-fangst-av-snokrabbe-i-2027/id3198488/) — Regjeringen
+- [Regulering av norsk vårgytande sild for 2027](https://www.regjeringen.no/no/aktuelt/regulering-av-norsk-vargytande-sild-for-2027/id3198490/) — Regjeringen
+- [Fangst av kongekrabbe i 2027](https://www.regjeringen.no/no/aktuelt/fangst-av-kongekrabbe-i-2027/id3198489/) — Regjeringen
+- [Tildelingsbrev, instruksar og årsrapportar – Arbeids- og inkluderingsdepartementet](https://www.regjeringen.no/no/dokument/dep/aid/tildelingsbrev-instruksar-og-arsrapportar--arbeids--og-inkluderingsdepartementet/id750471/) — Regjeringen
 - [Representantforslag om årlig framleggelse for Stortinget av vurdering av operativ evne (VOE) for Politiets sikkerhetstjeneste (PST)](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200481) — Stortinget – høringer i komiteene
 - [Representantforslag om å beskytte ofrene for vold i nære relasjoner](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200555) — Stortinget – høringer i komiteene
 - [Representantforslag om ei særlov om Vanvikansaka](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200557) — Stortinget – høringer i komiteene
@@ -57,6 +63,7 @@ _Sist oppdatert 22.12.2026 kl. 12:30. Viser de siste 14 dagene (481 saker). ★ 
 - [Skatten økte mer enn inntektene i 2025](https://www.ssb.no/inntekt-og-forbruk/skatt-for-personer/statistikk/skatt-for-personer/artikler/skatten-okte-mer-enn-inntektene-i-2025) — SSB · _Skatt_
 - [Livskvalitetsundersøkelsen 2026](https://www.ssb.no/sosiale-forhold-og-kriminalitet/levekar/artikler/livskvalitetsundersokelsen-2026) — SSB
 - [Skatt for personer](https://www.ssb.no/inntekt-og-forbruk/skatt-for-personer/statistikk/skatt-for-personer) — SSB · _Skatt, Ulikhet og fordeling_
+- [Representantforslag om å styrke fagbevegelsen og flytte makt og verdier tilbake til de virkelige verdiskaperne](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-090s/) — Stortinget – representantforslag · Dokument 8:90 S
 
 ### Mandag 21. desember
 
@@ -66,6 +73,7 @@ _Sist oppdatert 22.12.2026 kl. 12:30. Viser de siste 14 dagene (481 saker). ★ 
 - [Ønsker innspill til ny strategi for kjønns- og seksualitetsmangfold](https://www.regjeringen.no/no/aktuelt/onsker-innspill-til-ny-strategi-for-kjonns-og-seksualitetsmangfold/id3198340/) — Regjeringen
 - [Høring - forskrift om tilskudd til fellesanlegg for innfrysing av bær til industri](https://www.regjeringen.no/no/dokumenter/horing-forskrift-om-tilskudd-til-fellesanlegg-for-innfrysing-av-bar-til-industri/id3198289/) — Regjeringen · Høring
 - [Forsinkelsesrente og standardkompensasjon for inndrivelseskostnader fra 1. januar 2027](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/forsinkelsesrente-og-standardkompensasjon-for-inndrivelseskostnader-fra-1.-januar-2027) — Finanstilsynet
+- [Nominasjonsliste Voss FrP 2027](https://news.google.com/rss/articles/CBMickFVX3lxTE5ycHlKODA3SjQ2OVBKRUdyOGI0Ql9HQTc2aFg1SC1rSjJRYUtHQjNLWTVJR1VtTndpaDZRWlF2NUpfUy1jWWU2cGRGRnUybzNFakJMV1VCX01FdFFYemVwamw4Qjdja3dwWXBJSklmbFB0UQ?oc=5) — FrP
 - [Fisket etter brosme og lange i nord i 2027](https://www.regjeringen.no/no/aktuelt/fisket-etter-brosme-og-lange-i-nord-i-2027/id3198329/) — Regjeringen
 - [Fisket etter torsk i Nordsjøen og Skagerrak i 2027](https://www.regjeringen.no/no/aktuelt/fisket-etter-torsk-i-nordsjoen-og-skagerrak-i-2027/id3198333/) — Regjeringen
 - [Kreft i brann- og feieryrkene tas inn på dagens yrkessykdomsliste](https://www.regjeringen.no/no/aktuelt/kreft-i-brann-og-feieryrkene-tas-som-et-hurtigspor-inn-pa-dagens-yrkessykdomsliste/id3198346/) — Regjeringen
@@ -543,18 +551,6 @@ _Sist oppdatert 22.12.2026 kl. 12:30. Viser de siste 14 dagene (481 saker). ★ 
 ### Tirsdag 8. desember
 
 - [Norge styrker beskyttelse av sivile i Ukraina](https://www.regjeringen.no/no/aktuelt/norge-styrker-beskyttelse-av-sivile-i-ukraina/id3196474/) — Regjeringen
-- [Representantforslag om å sikre pendlerparkering ved nye Moss stasjon og ved jernbanestasjoner i hele landet](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200564) — Stortinget – høringer i komiteene
-- [Representantforslag om å gjenreise tilliten til jernbanen](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200562) — Stortinget – høringer i komiteene
-- [Representantforslag om å sikre fremtiden til Kystruten](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200561) — Stortinget – høringer i komiteene
-- [Endringer i vassdragsreguleringsloven og vannfallrettighetsloven (felles konsesjonskraftpris)](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200569) — Stortinget – høringer i komiteene · _Energi og strøm_
-- [Utdeling av Kulturrådets ærespris](https://www.regjeringen.no/no/aktuelt/utdeling-av-kulturradets-arespris/id3196526/) — Regjeringen
-- [To norske prosjekter får strategisk status](https://www.regjeringen.no/no/aktuelt/to-norske-prosjekter-far-strategisk-status/id3196278/) — Regjeringen
-- [Høring om gjennomføring av returforordningen i norsk rett](https://www.regjeringen.no/no/aktuelt/horing-om-gjennomforing-av-returforordningen-i-norsk-rett/id3196468/) — Regjeringen · Høring · _EU og EØS_
-- [Enighet om Oslo-budsjettet!](https://news.google.com/rss/articles/CBMibEFVX3lxTE1NU3pPV0thUHd2VW5RaUEyTFhLTHFKa21waTdRRUFFQnVOTEs2SkN3M0xlX1p0NjNKNXdkRHgtZnpwc0xza1lyTkY0MkdwbWVsQndLRGRSLTM0SVBvWTIxOE5nSTZ2NWtUZEtxQQ?oc=5) — FrP · _Offentlige finanser_
-- [Tildelingsbrev, årsrapporter og instrukser – Justis- og beredskapsdepartementet](https://www.regjeringen.no/no/dokument/dep/jd/tildelingsbrev-arsrapporter-og-instrukser--justis--og-beredskapsdepartementet/id710554/) — Regjeringen
-- [Regjeringen tar grep for mer ombygging og klimavennlig bygging](https://www.regjeringen.no/no/aktuelt/regjeringen-tar-grep-for-mer-ombygging-og-klimavennlig-bygging/id3196244/) — Regjeringen · _Bolig_
-- ★ [Norges støtte av våpensystem i tråd med Ukrainas behov](https://kommunikasjon.ntb.no/pressemelding/19165663/norges-stotte-av-vapensystem-i-trad-med-ukrainas-behov?lang=no) — Riksrevisjonen · Riksrevisjonen
-- [KrF kjemper for styrket kommuneøkonomi](https://krf.no/nyheter/krf-kjemper-for-styrket-kommuneokonomi/) — KrF · _Offentlige finanser, Velferd og privatisering_
 
 ## Status for kildene
 

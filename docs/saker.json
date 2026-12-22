@@ -1,7 +1,105 @@
 {
- "oppdatert": "2026-12-22T11:30:10Z",
+ "oppdatert": "2026-12-22T19:15:53Z",
  "utvalgt": [],
  "saker": [
+  {
+   "id": "2b32dd02b0d74f47",
+   "tittel": "FrP ønsker deg en riktig god jul",
+   "lenke": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxMVZsVmpPaHRJTVVjRlBYYUZYcmg5bWl4bkljTHUzaGR1LXo3LVVYV3YzSFVtY1VsNS1zaXMyU3ZULTZXMEM1b3UwajhNemlrSEt0by1hQUhuaHNtZ1d0SEtHY2UxQ1F2QkVmYmJB?oc=5",
+   "ingress": "",
+   "kilde": "FrP",
+   "kategori": "Parti",
+   "type": "",
+   "dato": "2026-12-22T16:40:00Z",
+   "viktig": false,
+   "funnet": "2026-12-22T19:15:53Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "8af3b1137fd59b6a",
+   "tittel": "Lisensfelling av ulv starter 15. januar 2027",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/lisensfelling-av-ulv/id3198422/",
+   "ingress": "Klima- og miljødepartementet åpner for lisensfelling utenfor ulvesonen i alle regioner unntatt region 7 (Nordland). Beslutningen er tatt etter at klager på vedtakene om lisensfelling av ulv fra rovviltnemndene og Miljødirektoratet nå er ferdigbehandlet.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-22T15:51:22Z",
+   "viktig": false,
+   "funnet": "2026-12-22T19:15:53Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "2a908d6e59784d90",
+   "tittel": "Fjerner gruppene i CO2-kompensasjonsordningen for fiskeflåten",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/fjerner-gruppene-i-co2-kompensasjonsordningen-for-fiskeflaten/id3198491/",
+   "ingress": "For å gjøre kompensasjonsordningen mer rettferdig, vil regjeringen fjerne gruppeinndelingen. Alle søkere vil også måtte levere dokumentasjon på drivstoffkjøp.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-22T13:55:55Z",
+   "viktig": false,
+   "funnet": "2026-12-22T19:15:53Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "01427ba00cf05c52",
+   "tittel": "Regulering av fangst av snøkrabbe i 2027",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/regulering-av-fangst-av-snokrabbe-i-2027/id3198488/",
+   "ingress": "Nærings- og fiskeridepartementet har fastsett reguleringa for fangst av snøkrabbe i 2027. Fartøy med snøkrabbeløyve får ein garantert fartøykvote på 389 tonn og ein tilleggskvote på 111 tonn til levering av levande snøkrabbe.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-22T13:46:06Z",
+   "viktig": false,
+   "funnet": "2026-12-22T19:15:53Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "e47a5bf2d34bc758",
+   "tittel": "Regulering av norsk vårgytande sild for 2027",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/regulering-av-norsk-vargytande-sild-for-2027/id3198490/",
+   "ingress": "Nærings- og fiskeridepartementet har fastsett reguleringa av fisket etter norsk vårgytande sild for 2027. Den norske totalkvoten er på 377 381 tonn, i tråd med kyststatsavtalen mellom Noreg og Færøyane.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-22T13:28:38Z",
+   "viktig": false,
+   "funnet": "2026-12-22T19:15:53Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "fcfd755ec8a10f9b",
+   "tittel": "Fangst av kongekrabbe i 2027",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/fangst-av-kongekrabbe-i-2027/id3198489/",
+   "ingress": "Nærings- og fiskeridepartementet har fastsett totalkvoten og vedteke reguleringa av fangst av kongekrabbe i kvoteregulert område i 2027. Totalkvoten for hannkrabbar er fastsett til 1 690 tonn, ein kraftig auke frå inneverande år. Det blir òg gjort endringar i kvotemodellen.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-22T13:25:48Z",
+   "viktig": false,
+   "funnet": "2026-12-22T19:15:53Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "c6d6cb207c33ecc9",
+   "tittel": "Tildelingsbrev, instruksar og årsrapportar – Arbeids- og inkluderingsdepartementet",
+   "lenke": "https://www.regjeringen.no/no/dokument/dep/aid/tildelingsbrev-instruksar-og-arsrapportar--arbeids--og-inkluderingsdepartementet/id750471/",
+   "ingress": "Oversikt over tildelingsbrev og instruksar frå Arbeids- og inkluderingsdepartementet til underliggande verksemder, samt verksemdenes årsrapportar.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-22T12:19:46Z",
+   "viktig": false,
+   "funnet": "2026-12-22T19:15:53Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
   {
    "id": "06f738c0481fef65",
    "tittel": "Representantforslag om årlig framleggelse for Stortinget av vurdering av operativ evne (VOE) for Politiets sikkerhetstjeneste (PST)",
@@ -326,6 +424,21 @@
    "spor": "tall"
   },
   {
+   "id": "dab0b003e180c8e2",
+   "tittel": "Representantforslag om å styrke fagbevegelsen og flytte makt og verdier tilbake til de virkelige verdiskaperne",
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-090s/",
+   "ingress": "Representantforslag fra stortingsrepresentantene Marie Sneve Martinussen, Mímir Kristjánsson og Terje Kollbotn om å styrke fagbevegelsen og flytte makt og verdier tilbake til de virkelige verdiskaperne",
+   "kilde": "Stortinget – representantforslag",
+   "kategori": "Storting",
+   "type": "Dokument 8:90 S",
+   "dato": "2026-12-22T00:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-22T19:15:53Z",
+   "dokument": "Dokument 8:90 S (2026-2027)",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
    "id": "2acf8d5fee41d14b",
    "tittel": "Gratulasjon til statsministeren i Israel",
    "lenke": "https://www.regjeringen.no/no/dokumenter/gratulasjon-til-statsministeren-i-israel/id3198470/",
@@ -408,6 +521,20 @@
    "dato": "2026-12-21T14:44:08Z",
    "viktig": false,
    "funnet": "2026-12-21T15:05:59Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "d1050a3a8b5ea183",
+   "tittel": "Nominasjonsliste Voss FrP 2027",
+   "lenke": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ycHlKODA3SjQ2OVBKRUdyOGI0Ql9HQTc2aFg1SC1rSjJRYUtHQjNLWTVJR1VtTndpaDZRWlF2NUpfUy1jWWU2cGRGRnUybzNFakJMV1VCX01FdFFYemVwamw4Qjdja3dwWXBJSklmbFB0UQ?oc=5",
+   "ingress": "",
+   "kilde": "FrP",
+   "kategori": "Parti",
+   "type": "",
+   "dato": "2026-12-21T14:36:00Z",
+   "viktig": false,
+   "funnet": "2026-12-22T19:15:53Z",
    "temaer": [],
    "spor": "lopende"
   },
@@ -20242,6 +20369,12 @@
   },
   {
    "dato": "2027-01-08",
+   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
+   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-08",
    "tittel": "Omsetningsindeks for tjenester, Tall for november 2026",
    "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/omsetningsindeks-for-tjenester",
    "temaer": []
@@ -20250,12 +20383,6 @@
    "dato": "2027-01-08",
    "tittel": "Produksjonsindeks for tjenester, Tall for november 2026",
    "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/produksjonsindeks-for-tjenester",
-   "temaer": []
-  },
-  {
-   "dato": "2027-01-08",
-   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
-   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
    "temaer": []
   },
   {
@@ -20414,14 +20541,14 @@
   },
   {
    "dato": "2027-01-20",
-   "tittel": "Sal av petroleumsprodukt og flytande biodrivstoff, Tall for desember 2026",
-   "lenke": "https://www.ssb.no/energi-og-industri/olje-og-gass/statistikk/sal-av-petroleumsprodukt",
+   "tittel": "Trafikkulykker med personskade, Tall for desember 2026",
+   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
    "temaer": []
   },
   {
    "dato": "2027-01-20",
-   "tittel": "Trafikkulykker med personskade, Tall for desember 2026",
-   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
+   "tittel": "Sal av petroleumsprodukt og flytande biodrivstoff, Tall for desember 2026",
+   "lenke": "https://www.ssb.no/energi-og-industri/olje-og-gass/statistikk/sal-av-petroleumsprodukt",
    "temaer": []
   },
   {
