@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 21.12.2026 kl. 23:36. Viser de siste 14 dagene (501 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 22.12.2026 kl. 04:54. Viser de siste 14 dagene (481 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -22,8 +22,6 @@ _Sist oppdatert 21.12.2026 kl. 23:36. Viser de siste 14 dagene (501 saker). ★ 
 
 ## Kommer fra SSB (relevant for temaene dine)
 
-- **22.12** – [Antall arbeidsforhold og lønn, Tall for november 2026](https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/antall-arbeidsforhold-og-lonn) · _Arbeid og trygd_
-- **22.12** – [Skatt for personer, Tall for 2025](https://www.ssb.no/inntekt-og-forbruk/skatt-for-personer/statistikk/skatt-for-personer) · _Skatt_
 - **06.01** – [Digitalisering og IKT i offentlig sektor, Tall for 2026](https://www.ssb.no/teknologi-og-innovasjon/informasjons-og-kommunikasjonsteknologi-ikt/statistikk/digitalisering-og-ikt-i-offentlig-sektor) · _Offentlige finanser_
 - **11.01** – [Prisindeks for brukte boliger, Tall for 4. kvartal 2026](https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger) · _Bolig_
 - **15.01** – [Skatterekneskap, Tall for desember 2026](https://www.ssb.no/offentlig-sektor/skatteregnskap/statistikk/skatterekneskap) · _Skatt_
@@ -31,6 +29,7 @@ _Sist oppdatert 21.12.2026 kl. 23:36. Viser de siste 14 dagene (501 saker). ★ 
 - **19.01** – [Elektrisitet, Tall for desember 2026](https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet) · _Energi og strøm_
 - **19.01** – [Tilknytning til arbeid, utdanning og velferdsordninger, Tall for 2025](https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger) · _Velferd og privatisering_
 - **20.01** – [Materialstrømsregnskap, Tall for 2024](https://www.ssb.no/natur-og-miljo/miljoregnskap/statistikk/materialstromsregnskap) · _Energi og strøm_
+- **21.01** – [Grunnlag for arbeidsgiveravgift, Tall for desember 2026](https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/grunnlag-for-arbeidsgiveravgift) · _Skatt_
 
 ## Alt nytt, dag for dag
 
@@ -554,26 +553,6 @@ _Sist oppdatert 21.12.2026 kl. 23:36. Viser de siste 14 dagene (501 saker). ★ 
 - [Avfallshandtering ved avfallsanlegg](https://www.ssb.no/natur-og-miljo/avfall/statistikk/avfallshandtering-ved-avfallsanlegg) — SSB
 - [Offentlig forvaltnings fordringer og gjeld](https://www.ssb.no/offentlig-sektor/offentlig-forvaltning/statistikk/offentlig-forvaltnings-fordringer-og-gjeld) — SSB
 - [Offentlig forvaltnings inntekter og utgifter](https://www.ssb.no/offentlig-sektor/offentlig-forvaltning/statistikk/offentlig-forvaltnings-inntekter-og-utgifter) — SSB
-- [Dokument 8:71 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-071s/) — Stortinget – representantforslag
-- [Innst. 108 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-108s/) — Stortinget – innstillinger
-- [Innst. 8 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-008s/) — Stortinget – innstillinger · _Offentlige finanser_
-- [Innst. 10 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-010s/) — Stortinget – innstillinger · _Offentlige finanser_
-- [Innst. 109 L (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-109l/) — Stortinget – innstillinger · _Offentlige finanser, Arbeid og trygd_
-- [Innst. 4 L (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-004l/) — Stortinget – innstillinger · _Skatt_
-- [Innst. 16 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-016s/) — Stortinget – innstillinger · _Offentlige finanser_
-- [Innst. 15 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-015s/) — Stortinget – innstillinger · _Offentlige finanser, Energi og strøm_
-- [Innst. 9 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-009s/) — Stortinget – innstillinger · _Offentlige finanser, Energi og strøm_
-- [Innst. 11 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-011s/) — Stortinget – innstillinger · _Offentlige finanser_
-- [Lovvedtak om rettidig tilgjengelighet og forsyning av forsvarsprodukter (forsvarsforsyningsloven)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-014/) — Stortinget – lovvedtak · Lovvedtak 14
-- [Lovvedtak om endringer i trossamfunnsloven mv. (taushetsplikt)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-013/) — Stortinget – lovvedtak · Lovvedtak 13
-- [Lovvedtak om endringer i skatteforvaltningsloven](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-012/) — Stortinget – lovvedtak · Lovvedtak 12 · _Skatt_
-- [Lovvedtak om endringer i lov om Statens pensjonsfond](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-011/) — Stortinget – lovvedtak · Lovvedtak 11 · _Offentlige finanser, Arbeid og trygd_
-- [Lovvedtak om endringer i skattebetalingsloven](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-010/) — Stortinget – lovvedtak · Lovvedtak 10 · _Skatt_
-- [Lovvedtak om endringer i skatteloven](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-009/) — Stortinget – lovvedtak · Lovvedtak 9 · _Skatt_
-- [Lovvedtak om endringer i finansmarkedslovgivningen (etablering av felles europeisk tilgangspunkt)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-008/) — Stortinget – lovvedtak · Lovvedtak 8 · _EU og EØS_
-- [Lovvedtak om endringer i verdipapirhandelloven (europeiske grønne obligasjoner)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-007/) — Stortinget – lovvedtak · Lovvedtak 7 · _EU og EØS_
-- [Lovvedtak om endringer i verdipapirhandelloven mv. (lettelser i prospekt- og verdipapirregelverket)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-006/) — Stortinget – lovvedtak · Lovvedtak 6
-- [Representantforslag om lovfestet rett til barnehageplass for barn født i desember](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-070l/) — Stortinget – representantforslag · Dokument 8:70 L · _Velferd og privatisering_
 
 ## Status for kildene
 
