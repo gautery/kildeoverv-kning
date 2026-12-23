@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 23.12.2026 kl. 00:51. Viser de siste 14 dagene (472 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 23.12.2026 kl. 06:56. Viser de siste 14 dagene (467 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -28,6 +28,7 @@ _Sist oppdatert 23.12.2026 kl. 00:51. Viser de siste 14 dagene (472 saker). ★ 
 - **19.01** – [Tilknytning til arbeid, utdanning og velferdsordninger, Tall for 2025](https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger) · _Velferd og privatisering_
 - **20.01** – [Materialstrømsregnskap, Tall for 2024](https://www.ssb.no/natur-og-miljo/miljoregnskap/statistikk/materialstromsregnskap) · _Energi og strøm_
 - **21.01** – [Grunnlag for arbeidsgiveravgift, Tall for desember 2026](https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/grunnlag-for-arbeidsgiveravgift) · _Skatt_
+- **22.01** – [Prisindeks for utleie av næringseiendom, Tall for 2025](https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-utleie-av-naeringseiendom) · _Bolig_
 
 ## Alt nytt, dag for dag
 
@@ -537,11 +538,6 @@ _Sist oppdatert 23.12.2026 kl. 00:51. Viser de siste 14 dagene (472 saker). ★ 
 - [Statsregnskapets inntekter og utgifter](https://www.ssb.no/offentlig-sektor/statlige-finanser/statistikk/statsregnskapets-inntekter-og-utgifter) — SSB · _Offentlige finanser_
 - [Produsentprisindeksen](https://www.ssb.no/priser-og-prisindekser/produsent-og-engrosprisindekser/statistikk/produsentprisindeksen) — SSB
 - [Prisindeks for førstegangsomsetning innenlands](https://www.ssb.no/priser-og-prisindekser/produsent-og-engrosprisindekser/statistikk/prisindeks-for-forstegangsomsetning-innenlands) — SSB
-- [Jobbe i Barne- og familiedepartementet](https://www.regjeringen.no/no/dep/bfd/stillinger/jobbe-i-barne-og-familiedepartementet/id3191026/) — Regjeringen
-- [Dokument 8:72 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-072s/) — Stortinget – representantforslag
-- [Innstilling fra valgkomiteen om valg av medlemmer og varamedlemmer til Nobelkomiteen](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-111s/) — Stortinget – innstillinger · Innst. 111 S
-- [Innst. 13 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-013s/) — Stortinget – innstillinger · _Offentlige finanser_
-- [Innst. 3 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-003s/) — Stortinget – innstillinger · _Skatt_
 
 ## Status for kildene
 

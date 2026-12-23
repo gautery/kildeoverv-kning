@@ -1,38 +1,8 @@
 [
  {
-  "dato": "2026-12-23",
-  "tittel": "Eksport av laks, Tall for uke 51 2026",
-  "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
-  "temaer": []
- },
- {
-  "dato": "2026-12-23",
-  "tittel": "Kredittindikator, Tall for november 2026",
-  "lenke": "https://www.ssb.no/bank-og-finansmarked/finansielle-indikatorer/statistikk/kredittindikator",
-  "temaer": []
- },
- {
-  "dato": "2026-12-23",
-  "tittel": "Pengemengde, Tall for november 2026",
-  "lenke": "https://www.ssb.no/bank-og-finansmarked/finansielle-indikatorer/statistikk/pengemengde",
-  "temaer": []
- },
- {
   "dato": "2026-12-29",
   "tittel": "Varehandelsindeksen, Tall for november 2026",
   "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/varehandel/statistikk/varehandelsindeksen",
-  "temaer": []
- },
- {
-  "dato": "2026-12-30",
-  "tittel": "Eksport av laks, Tall for uke 52 2026",
-  "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
-  "temaer": []
- },
- {
-  "dato": "2027-01-06",
-  "tittel": "Eksport av laks, Tall for uke 53 2026",
-  "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
   "temaer": []
  },
  {
@@ -143,12 +113,6 @@
  },
  {
   "dato": "2027-01-13",
-  "tittel": "Eksport av laks, Tall for uke 1 2027",
-  "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
-  "temaer": []
- },
- {
-  "dato": "2027-01-13",
   "tittel": "Byggekostnadsindeks for røyrleggjararbeid i kontor- og forretningsbygg, Tall for desember 2026",
   "lenke": "https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-royrleggjararbeid-i-kontor-og-forretningsbygg",
   "temaer": []
@@ -253,12 +217,6 @@
  },
  {
   "dato": "2027-01-20",
-  "tittel": "Eksport av laks, Tall for uke 2 2027",
-  "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
-  "temaer": []
- },
- {
-  "dato": "2027-01-20",
   "tittel": "Opna konkursar, Tall for 4. kvartal 2026",
   "lenke": "https://www.ssb.no/virksomheter-foretak-og-regnskap/konkurser/statistikk/opna-konkursar",
   "temaer": []
@@ -307,6 +265,26 @@
   "dato": "2027-01-21",
   "tittel": "Gardsbruk, jordbruksareal og husdyr, Tall for 2026",
   "lenke": "https://www.ssb.no/jord-skog-jakt-og-fiskeri/jordbruk/statistikk/gardsbruk-jordbruksareal-og-husdyr",
+  "temaer": []
+ },
+ {
+  "dato": "2027-01-22",
+  "tittel": "Skogavvirkning for salg, Tall for 4. kvartal 2026",
+  "lenke": "https://www.ssb.no/jord-skog-jakt-og-fiskeri/skogbruk/statistikk/skogavvirkning-for-salg",
+  "temaer": []
+ },
+ {
+  "dato": "2027-01-22",
+  "tittel": "Prisindeks for utleie av næringseiendom, Tall for 2025",
+  "lenke": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-utleie-av-naeringseiendom",
+  "temaer": [
+   "Bolig"
+  ]
+ },
+ {
+  "dato": "2027-01-22",
+  "tittel": "Skogavvirkning for salg, Tall for 2026",
+  "lenke": "https://www.ssb.no/jord-skog-jakt-og-fiskeri/skogbruk/statistikk/skogavvirkning-for-salg",
   "temaer": []
  }
 ]
