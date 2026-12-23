@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 23.12.2026 kl. 14:41. Viser de siste 14 dagene (453 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 23.12.2026 kl. 20:57. Viser de siste 14 dagene (450 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -521,12 +521,6 @@ _Sist oppdatert 23.12.2026 kl. 14:41. Viser de siste 14 dagene (453 saker). ★ 
 - [Innst. 14 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-014s/) — Stortinget – innstillinger · _Offentlige finanser_
 - [Lovvedtak om endringer i straffeprosessloven mv. (prosessuelle regler for selvstendig inndragning)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-016/) — Stortinget – lovvedtak · Lovvedtak 16
 - [Lovvedtak om endringer i utlendingsloven (overføring av driften av utlendingsinternatet fra politiet til kriminalomsorgen, restriksjoner under oppholdet mv.)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-015/) — Stortinget – lovvedtak · Lovvedtak 15
-
-### Onsdag 9. desember
-
-- [Statssekretæren deltok på Nordic Food Waste Summit i København](https://www.regjeringen.no/no/aktuelt/statssekretaren-deltok-pa-nordic-food-waste-summit-i-kobenhavn/id3196052/) — Regjeringen
-- [Endringer i utlendingsloven (utvidet adgang til frihetsberøvelse mv. i saker som berører grunnleggende nasjonale interesser)](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200542) — Stortinget – høringer i komiteene
-- [Utbetalinga frå Havbruksfondet er klar](https://www.regjeringen.no/no/aktuelt/ny-side4/id3196527/) — Regjeringen · _Offentlige finanser_
 
 ## Status for kildene
 
