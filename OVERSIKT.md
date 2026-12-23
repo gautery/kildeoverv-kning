@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 23.12.2026 kl. 06:56. Viser de siste 14 dagene (467 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 23.12.2026 kl. 14:41. Viser de siste 14 dagene (453 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -32,6 +32,16 @@ _Sist oppdatert 23.12.2026 kl. 06:56. Viser de siste 14 dagene (467 saker). ★ 
 
 ## Alt nytt, dag for dag
 
+
+### Onsdag 23. desember
+
+- [Veiledning om kommunenes håndtering av innsynskrav](https://www.regjeringen.no/no/aktuelt/veiledning-om-kommunenes-handtering-av-innsynskrav/id3198512/) — Regjeringen
+- [Veiledning til kommunene om håndtering av innsynskrav i opplysninger om kritisk infrastruktur – vannverk mv.](https://www.regjeringen.no/no/dokumenter/veiledning-til-kommunene-om-handtering-av-innsynskrav-i-opplysninger-om-kritisk-infrastruktur-vannverk-mv/id3198513/) — Regjeringen · Dokument
+- [Ny norsk dommer ved Den europeiske menneskerettsdomstolen – innstilling fra innstillingskomiteen](https://www.regjeringen.no/no/aktuelt/ny-norsk-dommer-ved-den-europeiske-menneskerettsdomstolen-innstilling-fra-innstillingskomiteen/id3198462/) — Regjeringen · _EU og EØS_
+- [Ikke glem IT-sikkerheten selv om julefreden senker seg](https://www.regjeringen.no/no/aktuelt/ikke-glem-it-sikkerheten-selv-om-julefreden-senker-seg/id3198499/) — Regjeringen
+- [Fra 1801 til 2026: færre kvinner og flere eldre](https://www.ssb.no/befolkning/metoder-og-dokumentasjon/fra-1801-til-2026-faerre-kvinner-og-flere-eldre) — SSB
+- [To århundrer med statistiske kart](https://www.ssb.no/befolkning/regioner/artikler/to-arhundrer-med-statistiske-kart) — SSB
+- [Utenforskap rammer oftere de uten fullført videregående](https://www.regjeringen.no/no/aktuelt/utenforskap-rammer-oftere-de-uten-fullfort-videregaende/id3197859/) — Regjeringen · _Velferd og privatisering_
 
 ### Tirsdag 22. desember
 
@@ -517,27 +527,6 @@ _Sist oppdatert 23.12.2026 kl. 06:56. Viser de siste 14 dagene (467 saker). ★ 
 - [Statssekretæren deltok på Nordic Food Waste Summit i København](https://www.regjeringen.no/no/aktuelt/statssekretaren-deltok-pa-nordic-food-waste-summit-i-kobenhavn/id3196052/) — Regjeringen
 - [Endringer i utlendingsloven (utvidet adgang til frihetsberøvelse mv. i saker som berører grunnleggende nasjonale interesser)](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200542) — Stortinget – høringer i komiteene
 - [Utbetalinga frå Havbruksfondet er klar](https://www.regjeringen.no/no/aktuelt/ny-side4/id3196527/) — Regjeringen · _Offentlige finanser_
-- [Vil ha fleire unge inn i romsektoren](https://www.regjeringen.no/no/aktuelt/vil-ha-fleire-unge-inn-i-romsektoren/id3196567/) — Regjeringen
-- [– Dette er ikke trygg styring, Støre](https://hoyre.no/2026/12/09/dette-er-ikke-trygg-styring-store/) — Høyre
-- [Noreg med lågast antibiotikaforbruk til dyr i Europa](https://www.regjeringen.no/no/aktuelt/noreg-med-lagast-antibiotikaforbruk-til-dyr-i-europa/id3196480/) — Regjeringen · _EU og EØS_
-- [Svar på henvendelse om en kommunes myndighet til å fastsette lokale bestemmelser om hule eiker som utvalgt naturtype etter naturmangfoldloven § 52](https://www.regjeringen.no/no/dokumenter/svar-pa-henvendelse-om-en-kommunes-myndighet-til-a-fastsette-lokale-bestemmelser-om-hule-eiker-som-utvalgt-naturtype-etter-naturmangfoldloven-kapittel-vi/id3196483/) — Regjeringen · Dokument
-- [Gi innspel til ny handlingsplan mot valdtekt](https://www.regjeringen.no/no/aktuelt/gi-innspel-til-ny-handlingsplan-mot-valdtekt/id3196508/) — Regjeringen
-- [Bevissikring i markedet for kister](https://konkurransetilsynet.no/bevissikring-i-markedet-for-kister/) — Konkurransetilsynet · _Markedsmakt og konkurranse_
-- [Presseinvitasjon: Overlevering av NOU om bustøtte](https://www.regjeringen.no/no/aktuelt/overlevering-av-nou-om-bustotte/id3196486/) — Regjeringen
-- [Fylkesnytt fra Østfold, Buskerud, Oslo og Akershus 2/2026](https://www.regjeringen.no/no/aktuelt/fylkesnytt-oaob/id3196051/) — Regjeringen
-- [Registrerte AIF-forvalteres etterlevelse av hvitvaskingsloven](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/registrerte-aif-forvalteres-etterlevelse-av-hvitvaskingsloven/) — Finanstilsynet
-- [Planarbeidet for Andøya Spaceport gjennomføres som statlig reguleringsplan](https://www.regjeringen.no/no/aktuelt/planarbeidet-for-andoya-spaceport-gjennomfores-som-statlig-reguleringsplan/id3196228/) — Regjeringen
-- [AMLA publiserer retningslinjer for risikovurdering og løpende oppfølging](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/amla-publiserer-retningslinjer-for-risikovurdering-og-lopende-oppfolging/) — Finanstilsynet · _EU og EØS_
-- [Høring om ny familievernforskrift og endringer i familievernkontorloven mv.](https://www.regjeringen.no/no/dokumenter/horing-om-ny-familievernforskrift-og-endringer-i-familievernkontorloven-mv/id3196242/) — Regjeringen · Høring
-- [Regjeringa sender ny familievernforskrift på høyring: Ønskjer å dempe konflikt og fange opp risiko for barn](https://www.regjeringen.no/no/aktuelt/regjeringa-sender-ny-familievernforskrift-pa-hoyring-onskjer-a-dempe-konflikt-og-fange-opp-risiko-for-barn/id3196058/) — Regjeringen
-- [Ber om forslag til kandidater til Bioteknologiråd](https://www.regjeringen.no/no/aktuelt/ber-om-forslag-til-kandidater-til-bioteknologirad/id3196475/) — Regjeringen
-- [Høye olje- og gasspriser trakk opp BNI](https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/statistikk/nasjonalregnskap-inntekts-og-kapitalregnskapet/artikler/hoye-olje-og-gasspriser-trakk-opp-bni) — SSB · _Skatt_
-- [Fortsatt høy prisvekst i industrien](https://www.ssb.no/priser-og-prisindekser/produsent-og-engrosprisindekser/statistikk/produsentprisindeksen/artikler/produsentprisindeksen-endring-siste-maned) — SSB
-- [Valutakurs og marginer: En analyse av norske regnskaps- og tolldata](https://www.ssb.no/utenriksokonomi/utenrikshandel/artikler/valutakurs-og-marginer-en-analyse-av-norske-regnskaps-og-tolldata) — SSB
-- [Nasjonalregnskap, inntekts- og kapitalregnskapet](https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/statistikk/nasjonalregnskap-inntekts-og-kapitalregnskapet) — SSB
-- [Statsregnskapets inntekter og utgifter](https://www.ssb.no/offentlig-sektor/statlige-finanser/statistikk/statsregnskapets-inntekter-og-utgifter) — SSB · _Offentlige finanser_
-- [Produsentprisindeksen](https://www.ssb.no/priser-og-prisindekser/produsent-og-engrosprisindekser/statistikk/produsentprisindeksen) — SSB
-- [Prisindeks for førstegangsomsetning innenlands](https://www.ssb.no/priser-og-prisindekser/produsent-og-engrosprisindekser/statistikk/prisindeks-for-forstegangsomsetning-innenlands) — SSB
 
 ## Status for kildene
 

@@ -1,7 +1,109 @@
 {
- "oppdatert": "2026-12-23T05:56:02Z",
+ "oppdatert": "2026-12-23T13:41:05Z",
  "utvalgt": [],
  "saker": [
+  {
+   "id": "ae20cda7be2cb9bf",
+   "tittel": "Veiledning om kommunenes håndtering av innsynskrav",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/veiledning-om-kommunenes-handtering-av-innsynskrav/id3198512/",
+   "ingress": "Et høyt antall kommuner har fått uvanlig mange likeartede innsynskrav som gjelder vannverkenes infrastruktur. Justis- og beredskapsdepartementet sender derfor ut veiledning til landets kommuner om hvordan de kan håndteres.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-23T11:46:28Z",
+   "viktig": false,
+   "funnet": "2026-12-23T13:41:05Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "6d8c5aabafb0fe9e",
+   "tittel": "Veiledning til kommunene om håndtering av innsynskrav i opplysninger om kritisk infrastruktur – vannverk mv.",
+   "lenke": "https://www.regjeringen.no/no/dokumenter/veiledning-til-kommunene-om-handtering-av-innsynskrav-i-opplysninger-om-kritisk-infrastruktur-vannverk-mv/id3198513/",
+   "ingress": "",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Dokument",
+   "dato": "2026-12-23T11:41:14Z",
+   "viktig": false,
+   "funnet": "2026-12-23T13:41:05Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "01f67feb3d42ec32",
+   "tittel": "Ny norsk dommer ved Den europeiske menneskerettsdomstolen – innstilling fra innstillingskomiteen",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/ny-norsk-dommer-ved-den-europeiske-menneskerettsdomstolen-innstilling-fra-innstillingskomiteen/id3198462/",
+   "ingress": "Den sittende norske dommerens funksjonsperiode utløper ved utgangen av 2027. Norske myndigheter skal nominere tre kandidater til stillingen, som grunnlag for Parlamentarikerforsamlingens valg. Dommerne velges for en periode på ni år og kan ikke gjenvelges.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-23T09:58:29Z",
+   "viktig": false,
+   "funnet": "2026-12-23T13:41:05Z",
+   "temaer": [
+    "EU og EØS"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "77c2fbc349a6e8f9",
+   "tittel": "Ikke glem IT-sikkerheten selv om julefreden senker seg",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/ikke-glem-it-sikkerheten-selv-om-julefreden-senker-seg/id3198499/",
+   "ingress": "– Bare de siste månedene har antallet og omfanget av cyberangrep økt voldsomt. Vi må forvente at noen forsøker å lure oss på internett også i julen, sier justis- og beredskapsminister Astri Aas-Hansen.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-23T09:23:01Z",
+   "viktig": false,
+   "funnet": "2026-12-23T13:41:05Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "22a42ed5ff2a6fa7",
+   "tittel": "Fra 1801 til 2026: færre kvinner og flere eldre",
+   "lenke": "https://www.ssb.no/befolkning/metoder-og-dokumentasjon/fra-1801-til-2026-faerre-kvinner-og-flere-eldre",
+   "ingress": "Denne artikkelen sammenligner den norske befolkningen i 1801 og i 2026. Det før-industrielle Norge hadde en ung befolkning, med overvekt av kvinner. Kvinner utgjorde et flertall i 304 av 321 prestegjeld og i de fleste aldersgrupper bortsett fra de yngste. 225 år senere er forholdet reversert, med …",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-23T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-23T13:41:05Z",
+   "temaer": [],
+   "spor": "tall"
+  },
+  {
+   "id": "de6baecc01deab02",
+   "tittel": "To århundrer med statistiske kart",
+   "lenke": "https://www.ssb.no/befolkning/regioner/artikler/to-arhundrer-med-statistiske-kart",
+   "ingress": "Statistisk sentralbyrå har rekonstruert to århundrer med norske kommunegrenser. Kartdataene har stor nytteverdi for mange brukere. Her er en kort beskrivelse av metodene som er brukt, samt noe veiledning for bruk av de produserte kartene. Arbeidet er støttet av Eurostat.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-23T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-23T13:41:05Z",
+   "temaer": [],
+   "spor": "rapporter"
+  },
+  {
+   "id": "19a14a13d51f74d0",
+   "tittel": "Utenforskap rammer oftere de uten fullført videregående",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/utenforskap-rammer-oftere-de-uten-fullfort-videregaende/id3197859/",
+   "ingress": "Halvparten av de som er utenfor jobb og utdanning har ikke fullført videregående opplæring. De med utdanning innen velferdsyrker er sjeldnere utenfor.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-23T06:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-23T13:41:05Z",
+   "temaer": [
+    "Velferd og privatisering"
+   ],
+   "spor": "lopende"
+  },
   {
    "id": "2b32dd02b0d74f47",
    "tittel": "FrP ønsker deg en riktig god jul",
@@ -20282,20 +20384,6 @@
     "Arbeid og trygd"
    ],
    "spor": "rapporter"
-  },
-  {
-   "id": "4b3f55d6c7aa1bd7",
-   "tittel": "– Et historisk år for MDG",
-   "lenke": "https://mdg.no/politikk/aktuelt/nyhet/sommerpk26",
-   "ingress": "Dette er ståa i MDG etter første år med en stor gruppe på Stortinget.",
-   "kilde": "MDG",
-   "kategori": "Parti",
-   "type": "",
-   "dato": "2026-06-26T10:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-22T02:12:09Z",
-   "temaer": [],
-   "spor": "lopende"
   }
  ],
  "kalender": [
@@ -20303,6 +20391,18 @@
    "dato": "2026-12-29",
    "tittel": "Varehandelsindeksen, Tall for november 2026",
    "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/varehandel/statistikk/varehandelsindeksen",
+   "temaer": []
+  },
+  {
+   "dato": "2026-12-30",
+   "tittel": "Eksport av laks, Tall for uke 52 2026",
+   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-06",
+   "tittel": "Eksport av laks, Tall for uke 53 2026",
+   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
    "temaer": []
   },
   {
@@ -20339,6 +20439,12 @@
   },
   {
    "dato": "2027-01-08",
+   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
+   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-08",
    "tittel": "Omsetningsindeks for tjenester, Tall for november 2026",
    "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/omsetningsindeks-for-tjenester",
    "temaer": []
@@ -20347,12 +20453,6 @@
    "dato": "2027-01-08",
    "tittel": "Produksjonsindeks for tjenester, Tall for november 2026",
    "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/produksjonsindeks-for-tjenester",
-   "temaer": []
-  },
-  {
-   "dato": "2027-01-08",
-   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
-   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
    "temaer": []
   },
   {
@@ -20409,6 +20509,12 @@
    "dato": "2027-01-12",
    "tittel": "Bedrifter, Tall for 2027",
    "lenke": "https://www.ssb.no/virksomheter-foretak-og-regnskap/virksomheter-og-foretak/statistikk/virksomheter",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-13",
+   "tittel": "Eksport av laks, Tall for uke 1 2027",
+   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
    "temaer": []
   },
   {
@@ -20505,14 +20611,20 @@
   },
   {
    "dato": "2027-01-20",
-   "tittel": "Sal av petroleumsprodukt og flytande biodrivstoff, Tall for desember 2026",
-   "lenke": "https://www.ssb.no/energi-og-industri/olje-og-gass/statistikk/sal-av-petroleumsprodukt",
+   "tittel": "Eksport av laks, Tall for uke 2 2027",
+   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
    "temaer": []
   },
   {
    "dato": "2027-01-20",
    "tittel": "Trafikkulykker med personskade, Tall for desember 2026",
    "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-20",
+   "tittel": "Sal av petroleumsprodukt og flytande biodrivstoff, Tall for desember 2026",
+   "lenke": "https://www.ssb.no/energi-og-industri/olje-og-gass/statistikk/sal-av-petroleumsprodukt",
    "temaer": []
   },
   {
