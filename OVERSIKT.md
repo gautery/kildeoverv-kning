@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 24.12.2026 kl. 16:41. Viser de siste 14 dagene (412 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 24.12.2026 kl. 22:16. Viser de siste 14 dagene (411 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -479,10 +479,6 @@ _Sist oppdatert 24.12.2026 kl. 16:41. Viser de siste 14 dagene (412 saker). ★ 
 - [Lovvedtak om endringer i lov om god handelsskikk i dagligvarekjeden mv. (presiseringer i god handelsskikk-standarden mv.)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-018/) — Stortinget – lovvedtak · Lovvedtak 18 · _Markedsmakt og konkurranse_
 - [Lovvedtak om endringar i lov om medisinsk utstyr (gjennomføring av forordning (EU) 2024/568 om gebyrer og avgifter som skal betales til Det europeiske legemiddelbyrå (EMA))](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-017/) — Stortinget – lovvedtak · Lovvedtak 17 · _Skatt, EU og EØS_
 - [Innst. 7 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-007s/) — Stortinget – innstillinger · _Offentlige finanser_
-
-### Torsdag 10. desember
-
-- [Norge og EU er enige om bilaterale fiskeriavtaler for 2027 for Nordsjøen, Skagerrak og Sverige-avtalen](https://www.regjeringen.no/no/aktuelt/norge-og-eu-er-enige-om-bilaterale-fiskeriavtaler-for-2027-for-nordsjoen-skagerrak-og-sverige-avtalen/id3196809/) — Regjeringen · _EU og EØS_
 
 ## Status for kildene
 
