@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 24.12.2026 kl. 01:17. Viser de siste 14 dagene (442 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 24.12.2026 kl. 16:41. Viser de siste 14 dagene (412 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -483,36 +483,6 @@ _Sist oppdatert 24.12.2026 kl. 01:17. Viser de siste 14 dagene (442 saker). ★ 
 ### Torsdag 10. desember
 
 - [Norge og EU er enige om bilaterale fiskeriavtaler for 2027 for Nordsjøen, Skagerrak og Sverige-avtalen](https://www.regjeringen.no/no/aktuelt/norge-og-eu-er-enige-om-bilaterale-fiskeriavtaler-for-2027-for-nordsjoen-skagerrak-og-sverige-avtalen/id3196809/) — Regjeringen · _EU og EØS_
-- [Beskyttet: Ines jul og de hellige sjakksendingene](https://hoyre.no/2026/12/10/ines-jul-og-de-hellige-sjakksendingene/) — Høyre
-- [Ny rapport fra Teknisk beregningsutvalg for spesialisthelsetjenestens økonomi](https://www.regjeringen.no/no/aktuelt/ny-rapport-fra-teknisk-beregningsutvalg-for-spesialisthelsetjenestens-okonomi/id3196762/) — Regjeringen · _Offentlige finanser_
-- [Rapport fra Teknisk beregningsutvalg for spesialisthelsetjenestens økonomi](https://www.regjeringen.no/no/dokumenter/rapport-fra-teknisk-beregningsutvalg-for-spesialisthelsetjenestens-okonomi/id3196700/) — Regjeringen · Dokument
-- [Preseance-liste for Oslo](https://www.regjeringen.no/no/dep/ud/dep/diplomatiske-forbindelser-og-protokoll/preseance-liste-for-oslo/id2992387/) — Regjeringen
-- [Endringer i verdipapirforskriften – nytt format for innsidelister](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/endringer-i-verdipapirforskriften--nytt-format-for-innsidelister/) — Finanstilsynet · _EU og EØS_
-- [Det nye Ø-krimsenteret åpner 1. januar: – Økonomisk kriminalitet truer tilliten til samfunnet vårt](https://www.regjeringen.no/no/aktuelt/det-nye-o-krimsenteret-apner-1.-januar-okonomisk-kriminalitet-truer-tilliten-til-samfunnet-vart/id3196556/) — Regjeringen · _Offentlige finanser_
-- [Norge, EU og Storbritannia enige om fiskeriavtale](https://www.regjeringen.no/no/aktuelt/norge-eu-og-storbritannia-enige-om-fiskeriavtale/id3196763/) — Regjeringen · _EU og EØS_
-- [Lofotkommunene får innføre overnattingsavgift](https://www.regjeringen.no/no/aktuelt/ny-side10/id3196636/) — Regjeringen · _Skatt_
-- [Invitasjon: Klimastatus: Dei indirekte konsekvensane av klimaendringane](https://www.regjeringen.no/no/aktuelt/klimastatus-dei-indirekte-konsekvensane-av-klimaendringane/id3196653/) — Regjeringen
-- [Inviterer til innspill om stortingsmelding om arealplanlegging og arkitektur](https://www.regjeringen.no/no/aktuelt/inviterer-til-innspill-om-stortingsmelding-om-arealplanlegging-og-arkitektur/id3196239/) — Regjeringen
-- [O jul med demens](https://hoyre.no/2026/12/10/o-jul-med-demens/) — Høyre
-- [Ringnes framleis bunde av vilkår som skal opne for betre konkurranse](https://konkurransetilsynet.no/ringnes-framleis-bunde-av-vilkar-som-skal-opne-for-betre-konkurranse/) — Konkurransetilsynet · _Markedsmakt og konkurranse_
-- [Presseinvitasjon: Presenterer endringar i byggereglane](https://www.regjeringen.no/no/aktuelt/presenterer-endringar-i-byggereglane/id3196761/) — Regjeringen
-- [Regjeringa ber kommunane styrkje den digitale tryggleiken no](https://www.regjeringen.no/no/aktuelt/regjeringa-ber-kommunane-styrkje-den-digitale-tryggleiken-no/id3196657/) — Regjeringen
-- [Regjeringen foreslår tiltak for å styrke avdøde barns rettssikkerhet](https://www.regjeringen.no/no/aktuelt/regjeringen-foreslar-tiltak-for-a-styrke-avdode-barns-rettssikkerhet/id3196570/) — Regjeringen
-- [553 millionar kroner til samfunnsnyttige- og humanitære organisasjonar i desember](https://www.regjeringen.no/no/aktuelt/553-millionar-kroner-til-samfunnsnyttige-og-humanitare-organisasjonar-i-desember/id3196562/) — Regjeringen
-- [Regionalt nettverk: Utsikter til litt svakere vekst](https://www.norges-bank.no/aktuelt/nyheter/Pressemeldinger/2026/2026-12-10-regionalt-nettverk/) — Norges Bank – pressemeldinger · _Energi og strøm_
-- [Halvårleg oppsummerande pressekonferanse](https://www.regjeringen.no/no/aktuelt/halvarleg-oppsummerande-pressekonferanse/id3196649/) — Regjeringen
-- [ESA har forlengt dei mellombelse retningslinjene for tildeling av støtte som følgje av krisa i Midtausten (METSAF)](https://www.regjeringen.no/no/aktuelt/esa-har-forlengt-dei-mellombelse-retningslinjene-sine-for-tildeling-av-stotte-som-folgje-av-krisa-i-midtausten-metsaf/id3196642/) — Regjeringen · _EU og EØS_
-- [Norge henger etter på investeringer i nye vekstbedrifter](https://www.regjeringen.no/no/aktuelt/norge-henger-etter-pa-investeringer-i-nye-vekstbedrifter/id3196643/) — Regjeringen
-- [Ny vurdering av finansieringsordning for krisehåndtering av forsikringsforetak](https://www.regjeringen.no/no/aktuelt/ny-vurdering-av-finansieringsordning-for-krisehandtering-av-forsikringsforetak/id3196637/) — Regjeringen
-- [Varsler midlertidig stans av Telia og Lyses samarbeid](https://konkurransetilsynet.no/varsler-midlertidig-stans/) — Konkurransetilsynet · _Markedsmakt og konkurranse_
-- [Høring – forslag til endringer i straffeprosessloven og straffeloven mv. (styrking av avdøde barns rettssikkerhet)](https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-straffeprosessloven-og-straffeloven-mv.-styrking-av-avdode-barns-rettssikkerhet/id3196573/) — Regjeringen · Høring
-- [Energiprisene dempet prisveksten i november](https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen/artikler/energiprisene-dempet-prisveksten-i-november) — SSB · _Energi og strøm_
-- [Konsumprisindeksen](https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen) — SSB
-- [Godstransport på kysten](https://www.ssb.no/transport-og-reiseliv/sjotransport/statistikk/godstransport-pa-kysten) — SSB
-- [Høyere yrkesfaglig utdanning](https://www.ssb.no/utdanning/fagskoleutdanning/statistikk/hoyere-yrkesfaglig-utdanning) — SSB
-- [Støre lar klimaaktivister diktere](https://news.google.com/rss/articles/CBMibEFVX3lxTE9QTWJuYzYxTzlBWTFqZUl4RTVYZW1YaDRpakdrOWVyR0dveno3LWhVeXhqOGk1TlFSWk9xT2FVMzBPSnpWaHBEckxnWFkxWXh6aGJaOF9jMVBoZHY2ejdBVTVDYU9vNG9Ec01jSw?oc=5) — FrP
-- [Elevundersøkelsen 2026: Motivasjonen går opp og mobbetallene fortsetter å gå ned](https://www.regjeringen.no/no/aktuelt/elevundersokelsen-2026-motivasjonen-gar-opp-og-mobbetallene-fortsetter-a-ga-ned/id3196535/) — Regjeringen
-- [200 millioner kroner til forskning for mer digital motstandskraft](https://www.regjeringen.no/no/aktuelt/200-millioner-kroner-til-forskning-for-mer-digital-motstandskraft/id3196572/) — Regjeringen
 
 ## Status for kildene
 
