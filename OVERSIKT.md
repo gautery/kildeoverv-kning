@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 23.12.2026 kl. 20:57. Viser de siste 14 dagene (450 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 24.12.2026 kl. 01:17. Viser de siste 14 dagene (442 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -513,14 +513,6 @@ _Sist oppdatert 23.12.2026 kl. 20:57. Viser de siste 14 dagene (450 saker). ★ 
 - [Støre lar klimaaktivister diktere](https://news.google.com/rss/articles/CBMibEFVX3lxTE9QTWJuYzYxTzlBWTFqZUl4RTVYZW1YaDRpakdrOWVyR0dveno3LWhVeXhqOGk1TlFSWk9xT2FVMzBPSnpWaHBEckxnWFkxWXh6aGJaOF9jMVBoZHY2ejdBVTVDYU9vNG9Ec01jSw?oc=5) — FrP
 - [Elevundersøkelsen 2026: Motivasjonen går opp og mobbetallene fortsetter å gå ned](https://www.regjeringen.no/no/aktuelt/elevundersokelsen-2026-motivasjonen-gar-opp-og-mobbetallene-fortsetter-a-ga-ned/id3196535/) — Regjeringen
 - [200 millioner kroner til forskning for mer digital motstandskraft](https://www.regjeringen.no/no/aktuelt/200-millioner-kroner-til-forskning-for-mer-digital-motstandskraft/id3196572/) — Regjeringen
-- [Dokument 8:76 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-076s/) — Stortinget – representantforslag
-- [Dokument 8:74 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-074s/) — Stortinget – representantforslag
-- [Dokument 8:73 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-073s/) — Stortinget – representantforslag
-- [Dokument 8:75 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-075s/) — Stortinget – representantforslag
-- [Innst. 12 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-012s/) — Stortinget – innstillinger · _Offentlige finanser_
-- [Innst. 14 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-014s/) — Stortinget – innstillinger · _Offentlige finanser_
-- [Lovvedtak om endringer i straffeprosessloven mv. (prosessuelle regler for selvstendig inndragning)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-016/) — Stortinget – lovvedtak · Lovvedtak 16
-- [Lovvedtak om endringer i utlendingsloven (overføring av driften av utlendingsinternatet fra politiet til kriminalomsorgen, restriksjoner under oppholdet mv.)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-015/) — Stortinget – lovvedtak · Lovvedtak 15
 
 ## Status for kildene
 
