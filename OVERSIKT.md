@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 25.12.2026 kl. 17:32. Viser de siste 14 dagene (377 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 25.12.2026 kl. 22:57. Viser de siste 14 dagene (376 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -438,10 +438,6 @@ _Sist oppdatert 25.12.2026 kl. 17:32. Viser de siste 14 dagene (377 saker). ★ 
 ### Lørdag 12. desember
 
 - [Å bli utsatt for voldtekt kan ødelegge liv](https://www.regjeringen.no/no/aktuelt/a-bli-utsatt-for-voldtekt-kan-odelegge-liv/id3197050/) — Regjeringen
-
-### Fredag 11. desember
-
-- [Varslar forbod mot Evinys oppkjøp av Mer](https://konkurransetilsynet.no/varslar-forbod-mot-evinys-oppkjop-av-mer/) — Konkurransetilsynet · _Markedsmakt og konkurranse_
 
 ## Status for kildene
 
