@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 24.12.2026 kl. 22:16. Viser de siste 14 dagene (411 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 25.12.2026 kl. 02:23. Viser de siste 14 dagene (403 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -471,14 +471,6 @@ _Sist oppdatert 24.12.2026 kl. 22:16. Viser de siste 14 dagene (411 saker). ★ 
 - [Byggeareal](https://www.ssb.no/bygg-bolig-og-eiendom/bygg-og-anlegg/statistikk/byggeareal) — SSB
 - [Villreinjakt](https://www.ssb.no/jord-skog-jakt-og-fiskeri/jakt/statistikk/villreinjakt) — SSB
 - [Nye rettsakter i EØS-avtalen 10. desember](https://www.regjeringen.no/no/aktuelt/nye-rettsakter-i-eos-avtalen-10.-desember/id3196790/) — Regjeringen · _EU og EØS_
-- [Representantforslag om å bekjempe vold og trusler i norsk skole](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200528) — Stortinget – høringer i komiteene
-- [Innst. 17 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-017s/) — Stortinget – innstillinger · _Offentlige finanser_
-- [Innst. 6 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-006s/) — Stortinget – innstillinger · _Offentlige finanser_
-- [Innst. 110 L (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-110l/) — Stortinget – innstillinger
-- [Lovvedtak om lønnsnemndbehandling av arbeidstvisten mellom Fagforbundet/LO og NHO Geneo / NHO i forbindelse med tariffrevisjonen 2026 av Overenskomst 453 – Blindeforbundet, barnevern, asylmottak, kino, m.fl.](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-019/) — Stortinget – lovvedtak · Lovvedtak 19 · _Arbeid og trygd_
-- [Lovvedtak om endringer i lov om god handelsskikk i dagligvarekjeden mv. (presiseringer i god handelsskikk-standarden mv.)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-018/) — Stortinget – lovvedtak · Lovvedtak 18 · _Markedsmakt og konkurranse_
-- [Lovvedtak om endringar i lov om medisinsk utstyr (gjennomføring av forordning (EU) 2024/568 om gebyrer og avgifter som skal betales til Det europeiske legemiddelbyrå (EMA))](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-017/) — Stortinget – lovvedtak · Lovvedtak 17 · _Skatt, EU og EØS_
-- [Innst. 7 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-007s/) — Stortinget – innstillinger · _Offentlige finanser_
 
 ## Status for kildene
 
