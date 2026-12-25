@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 25.12.2026 kl. 02:23. Viser de siste 14 dagene (403 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 25.12.2026 kl. 17:32. Viser de siste 14 dagene (377 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -11,12 +11,6 @@ _Sist oppdatert 25.12.2026 kl. 02:23. Viser de siste 14 dagene (403 saker). ★ 
 - **[Prop. 41 L (2026–2027) - Endringer i folketrygdloven (lovvalg og medlemskap i folketrygden for lokalt ansatte ved norske utenriksstasjoner)](https://www.regjeringen.no/no/dokumenter/prop.-41-l-20262027/id3197545/)** – Proposisjon, 18.12
 - **[NOU 2026: 16 - En mer treffsikker bostøtte](https://www.regjeringen.no/no/dokumenter/nou-2026-16/id3197323/)** – NOU, 16.12
 - **[25 milliarder til CO₂-fangst og -lagring: Arbeidet med å sikre gevinster bør styrkes](https://kommunikasjon.ntb.no/pressemelding/19177030/25-milliarder-til-co-fangst-og-lagring-arbeidet-med-a-sikre-gevinster-bor-styrkes?lang=no)** – Riksrevisjonen, 15.12
-- **[Prop. 39 L (2026–2027) - Endringer i jordlova og skogbrukslova (omdisponering fra skog til innmarksbeite, overtredelsesgebyr mv.)](https://www.regjeringen.no/no/dokumenter/prop.-39-l-20262027/id3196539/)** – Proposisjon, 11.12
-- **[Prop. 35 L (2026–2027) - Endringer i plan- og bygningsloven (tidsfrister i byggesaker)](https://www.regjeringen.no/no/dokumenter/prop.-35-l-20262027/id3196494/)** – Proposisjon, 11.12
-- **[Prop. 38 L (2026–2027) - Lov om lønnsnemndbehandling av arbeidstvisten mellom Fagforbundet/LO og NHO Geneo/NHO i forbindelse med tariffrevisjonen 2026 av BPA-overenskomsten](https://www.regjeringen.no/no/dokumenter/prop.-38-l-20262027/id3196601/)** – Proposisjon, 11.12
-- **[Prop. 37 L (2026–2027) - Endringer i hvitvaskingsloven, finansavtaleloven og finansforetaksloven (forenklinger, samordning av kontantgrenser mv.)](https://www.regjeringen.no/no/dokumenter/prop.-37-l-20262027/id3196511/)** – Proposisjon, 11.12
-- **[Prop. 34 L (2026–2027) - Endringer i lov om helligdager og helligdagsfred (unntak for kinoforestillinger)](https://www.regjeringen.no/no/dokumenter/prop.-34-l-20262027/id3196255/)** – Proposisjon, 11.12
-- **[Prop. 36 L (2026–2027) - Endringer i politiloven (skjulte tvangsmidler i forebyggende øyemed)](https://www.regjeringen.no/no/dokumenter/prop.-36-l-20262027/id3196210/)** – Proposisjon, 11.12
 
 ## Kommer fra SSB (relevant for temaene dine)
 
@@ -32,6 +26,10 @@ _Sist oppdatert 25.12.2026 kl. 02:23. Viser de siste 14 dagene (403 saker). ★ 
 
 ## Alt nytt, dag for dag
 
+
+### Fredag 25. desember
+
+- [Fellesuttalelse fra lederne i de nordiske og baltiske landene](https://www.regjeringen.no/no/aktuelt/fellesuttalelse-fra-lederne-i-de-nordiske-og-baltiske-landene/id3198537/) — Regjeringen
 
 ### Onsdag 23. desember
 
@@ -444,33 +442,6 @@ _Sist oppdatert 25.12.2026 kl. 02:23. Viser de siste 14 dagene (403 saker). ★ 
 ### Fredag 11. desember
 
 - [Varslar forbod mot Evinys oppkjøp av Mer](https://konkurransetilsynet.no/varslar-forbod-mot-evinys-oppkjop-av-mer/) — Konkurransetilsynet · _Markedsmakt og konkurranse_
-- [Norges Bank selger valuta og kjøper kroner for å finansiere rente- og utbyttebetalinger](https://www.norges-bank.no/aktuelt/nyheter/Pressemeldinger/2026/2026-12-11-overforinger-til-staten/) — Norges Bank – pressemeldinger · _Skatt_
-- [Statsminister Støre møtte fredsprisvinner Navi Pillay](https://www.regjeringen.no/no/aktuelt/statsminister-store-motte-fredsprisvinner-navi-pillay/id3196963/) — Regjeringen
-- [Håndbok for politisk ledelse](https://www.regjeringen.no/no/dokumenter/handbok-for-politisk-ledelse2/id2478689/) — Regjeringen · Dokument
-- [Et godt budsjett for folk flest](https://news.google.com/rss/articles/CBMic0FVX3lxTE9OcnFnTDVuOTFsX19Xd2hmMHlDWkRLVlRXMTRuQkI2UmRmWm1SMEl4R0NNbXIxazVlSjNmeXI0RzBHX3NhanpHcUhCc3U3OUFTbENNYXBqektGa2FiME1BLTk4N3pxUU0zNlhHdkxOeXlfeUE?oc=5) — FrP · _Offentlige finanser_
-- [Regjeringen samler arbeidet med å etablere vinterbeite for Fosen-reinen hos energiministeren](https://www.regjeringen.no/no/aktuelt/regjeringen-samler-arbeidet-med-a-etablere-vinterbeite-for-fosen-reinen-hos-energiministeren/id3196931/) — Regjeringen · _Energi og strøm_
-- [Konsekvensutredninger: anerkjent metodikk og databaser for innlegging av data](https://www.regjeringen.no/no/dokumenter/konsekvensutredninger-anerkjent-metodikk-og-databaser-for-innlegging-av-data/id2655039/) — Regjeringen · Dokument
-- ★ [Prop. 39 L (2026–2027) - Endringer i jordlova og skogbrukslova (omdisponering fra skog til innmarksbeite, overtredelsesgebyr mv.)](https://www.regjeringen.no/no/dokumenter/prop.-39-l-20262027/id3196539/) — Regjeringen · Proposisjon
-- ★ [Prop. 35 L (2026–2027) - Endringer i plan- og bygningsloven (tidsfrister i byggesaker)](https://www.regjeringen.no/no/dokumenter/prop.-35-l-20262027/id3196494/) — Regjeringen · Proposisjon
-- [For første gong: ein milliard kroner til Norges idrettsforbund](https://www.regjeringen.no/no/aktuelt/for-forste-gong-ein-milliard-kroner-til-norges-idrettsforbund/id3196879/) — Regjeringen
-- ★ [Prop. 38 L (2026–2027) - Lov om lønnsnemndbehandling av arbeidstvisten mellom Fagforbundet/LO og NHO Geneo/NHO i forbindelse med tariffrevisjonen 2026 av BPA-overenskomsten](https://www.regjeringen.no/no/dokumenter/prop.-38-l-20262027/id3196601/) — Regjeringen · Proposisjon · _Arbeid og trygd_
-- ★ [Prop. 37 L (2026–2027) - Endringer i hvitvaskingsloven, finansavtaleloven og finansforetaksloven (forenklinger, samordning av kontantgrenser mv.)](https://www.regjeringen.no/no/dokumenter/prop.-37-l-20262027/id3196511/) — Regjeringen · Proposisjon
-- [Styrker PSTs evne til å forebygge ulovlig etterretningsvirksomhet, sabotasje og brudd på eksportkontrollregelverket](https://www.regjeringen.no/no/aktuelt/styrker-psts-evne-til-a-forebygge-ulovlig-etterretningsvirksomhet-sabotasje-og-brudd-pa-eksportkontrollregelverket/id3196877/) — Regjeringen
-- ★ [Prop. 34 L (2026–2027) - Endringer i lov om helligdager og helligdagsfred (unntak for kinoforestillinger)](https://www.regjeringen.no/no/dokumenter/prop.-34-l-20262027/id3196255/) — Regjeringen · Proposisjon
-- [Opnar for kino søndag føremiddag](https://www.regjeringen.no/no/aktuelt/opnar-for-kino-sondag-foremiddag/id3196764/) — Regjeringen
-- [Foreslår forenklinger i hvitvaskingsreglene og forbud mot kontantbetaling over 10 000 kroner](https://www.regjeringen.no/no/aktuelt/foreslar-forenklinger-i-hvitvaskingsreglene-og-forbud-mot-kontantbetaling-over-10-000-kroner/id3196891/) — Regjeringen
-- [Tydeleggjer reglar for saksbehandlingsfristar i byggesaker](https://www.regjeringen.no/no/aktuelt/tydeleggjer-reglar-for-saksbehandlingsfristar-i-byggesaker/id3196682/) — Regjeringen
-- ★ [Prop. 36 L (2026–2027) - Endringer i politiloven (skjulte tvangsmidler i forebyggende øyemed)](https://www.regjeringen.no/no/dokumenter/prop.-36-l-20262027/id3196210/) — Regjeringen · Proposisjon
-- [Offisielt frå statsrådet 11. desember 2026](https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-11.-desember-2026/id3196840/) — Regjeringen
-- [Pendlere i distriktene tar støyten](https://www.senterpartiet.no/aktuelt/pendlere-i-distriktene-tar-stoyten) — Senterpartiet
-- [Kommuneoverskridende arealtema - utredning om problemstillinger innenfor planlegging som strekker seg utover den enkelte kommune](https://www.regjeringen.no/no/dokumenter/kommuneoverskridende-arealtema-utredning-om-problemstillinger-innenfor-planlegging-som-strekker-seg-utover-den-enkelte-kommune/id3196884/) — Regjeringen · Dokument
-- [Gruppeopptak til utenrikstjenestens profesjonsprogram – admiranter og aspiranter](https://www.regjeringen.no/no/dep/ud/dep/aspirantopptaket/id450753/) — Regjeringen
-- [Strakstiltak skal gjøre togtilbudet best mulig for flest mulig](https://www.regjeringen.no/no/aktuelt/strakstiltak-skal-gjore-togtilbudet-best-mulig-for-flest-mulig/id3196829/) — Regjeringen
-- [Regjeringen støtter nye forskningssentre for petroleum](https://www.regjeringen.no/no/aktuelt/regjeringen-stotter-nye-forskningssentre-for-petroleum/id3196811/) — Regjeringen
-- [Liten oppgang i villreinjakta](https://www.ssb.no/jord-skog-jakt-og-fiskeri/jakt/statistikk/villreinjakt/artikler/liten-oppgang-i-villreinjakta) — SSB
-- [Byggeareal](https://www.ssb.no/bygg-bolig-og-eiendom/bygg-og-anlegg/statistikk/byggeareal) — SSB
-- [Villreinjakt](https://www.ssb.no/jord-skog-jakt-og-fiskeri/jakt/statistikk/villreinjakt) — SSB
-- [Nye rettsakter i EØS-avtalen 10. desember](https://www.regjeringen.no/no/aktuelt/nye-rettsakter-i-eos-avtalen-10.-desember/id3196790/) — Regjeringen · _EU og EØS_
 
 ## Status for kildene
 

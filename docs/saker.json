@@ -1,7 +1,21 @@
 {
- "oppdatert": "2026-12-25T01:22:36Z",
+ "oppdatert": "2026-12-25T16:31:57Z",
  "utvalgt": [],
  "saker": [
+  {
+   "id": "ba81ca7601281281",
+   "tittel": "Fellesuttalelse fra lederne i de nordiske og baltiske landene",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/fellesuttalelse-fra-lederne-i-de-nordiske-og-baltiske-landene/id3198537/",
+   "ingress": "Det nordisk-baltiske samarbeidet (NB8) er et uformelt utenriks- og sikkerhetspolitisk samarbeid mellom Danmark, Estland, Finland, Island, Latvia, Litauen, Norge og Sverige.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-25T11:21:48Z",
+   "viktig": false,
+   "funnet": "2026-12-25T16:31:57Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
   {
    "id": "ae20cda7be2cb9bf",
    "tittel": "Veiledning om kommunenes håndtering av innsynskrav",
@@ -20439,6 +20453,12 @@
   },
   {
    "dato": "2027-01-08",
+   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
+   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-08",
    "tittel": "Omsetningsindeks for tjenester, Tall for november 2026",
    "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/omsetningsindeks-for-tjenester",
    "temaer": []
@@ -20447,12 +20467,6 @@
    "dato": "2027-01-08",
    "tittel": "Produksjonsindeks for tjenester, Tall for november 2026",
    "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/produksjonsindeks-for-tjenester",
-   "temaer": []
-  },
-  {
-   "dato": "2027-01-08",
-   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
-   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
    "temaer": []
   },
   {
