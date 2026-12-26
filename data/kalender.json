@@ -51,12 +51,6 @@
  },
  {
   "dato": "2027-01-08",
-  "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
-  "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
-  "temaer": []
- },
- {
-  "dato": "2027-01-08",
   "tittel": "Omsetningsindeks for tjenester, Tall for november 2026",
   "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/omsetningsindeks-for-tjenester",
   "temaer": []
@@ -65,6 +59,12 @@
   "dato": "2027-01-08",
   "tittel": "Produksjonsindeks for tjenester, Tall for november 2026",
   "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/produksjonsindeks-for-tjenester",
+  "temaer": []
+ },
+ {
+  "dato": "2027-01-08",
+  "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
+  "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
   "temaer": []
  },
  {
@@ -229,14 +229,14 @@
  },
  {
   "dato": "2027-01-20",
-  "tittel": "Trafikkulykker med personskade, Tall for desember 2026",
-  "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
+  "tittel": "Sal av petroleumsprodukt og flytande biodrivstoff, Tall for desember 2026",
+  "lenke": "https://www.ssb.no/energi-og-industri/olje-og-gass/statistikk/sal-av-petroleumsprodukt",
   "temaer": []
  },
  {
   "dato": "2027-01-20",
-  "tittel": "Sal av petroleumsprodukt og flytande biodrivstoff, Tall for desember 2026",
-  "lenke": "https://www.ssb.no/energi-og-industri/olje-og-gass/statistikk/sal-av-petroleumsprodukt",
+  "tittel": "Trafikkulykker med personskade, Tall for desember 2026",
+  "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
   "temaer": []
  },
  {
@@ -309,6 +309,12 @@
   "dato": "2027-01-22",
   "tittel": "Skogavvirkning for salg, Tall for 2026",
   "lenke": "https://www.ssb.no/jord-skog-jakt-og-fiskeri/skogbruk/statistikk/skogavvirkning-for-salg",
+  "temaer": []
+ },
+ {
+  "dato": "2027-01-25",
+  "tittel": "Godstransport med lastebil, Tall for 3. kvartal 2026",
+  "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/godstransport-med-lastebil",
   "temaer": []
  }
 ]
