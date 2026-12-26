@@ -1,5 +1,5 @@
 {
- "oppdatert": "2026-12-26T02:18:33Z",
+ "oppdatert": "2026-12-26T16:19:41Z",
  "utvalgt": [],
  "saker": [
   {
@@ -20368,36 +20368,6 @@
    "funnet": "2026-11-22T15:15:56Z",
    "temaer": [],
    "spor": "lopende"
-  },
-  {
-   "id": "7f7af2e11932d872",
-   "tittel": "Kvinnekonferansen 28.-29.11.2026",
-   "lenke": "https://www.sv.no/blog/2026/06/29/kvinnekonferansen-2026/",
-   "ingress": "Konferansen vil ta for seg viktige kvinnepolitiske saker, med eksterne foredragsholdere og nøkkelpersoner fra partiet. Det blir mulighet for å utveksle erfaringer og få politisk påfyll. Kvinnekonferansen er et tilbud for de i og utenfor partiet – og er for alle som identifiserer seg som kvinne …",
-   "kilde": "SV",
-   "kategori": "Parti",
-   "type": "",
-   "dato": "2026-06-29T10:17:50Z",
-   "viktig": false,
-   "funnet": "2026-11-21T23:14:53Z",
-   "temaer": [],
-   "spor": "lopende"
-  },
-  {
-   "id": "7fded0eacb8e873b",
-   "tittel": "Skeive og arbeidslivet",
-   "lenke": "https://www.fafo.no/publikasjoner/fafo-notater/skeive-og-arbeidslivet-2",
-   "ingress": "Dette notatet presenterer en kartlegging av tillitsvalgtes erfaringer med skeiv tematikk på arbeidsplassene sine og setter resultatene i kontekst med funn fra forskning om skeives opplevelser og arbeidsmiljø. Analysene er basert på en spørreundersøkelse gjennomført som del av tillitsvalgtpanelet …",
-   "kilde": "Fafo",
-   "kategori": "Forskning",
-   "type": "",
-   "dato": "2026-06-29T10:00:00Z",
-   "viktig": false,
-   "funnet": "2026-11-22T17:40:24Z",
-   "temaer": [
-    "Arbeid og trygd"
-   ],
-   "spor": "rapporter"
   }
  ],
  "kalender": [
@@ -20453,6 +20423,12 @@
   },
   {
    "dato": "2027-01-08",
+   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
+   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-08",
    "tittel": "Omsetningsindeks for tjenester, Tall for november 2026",
    "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/omsetningsindeks-for-tjenester",
    "temaer": []
@@ -20461,12 +20437,6 @@
    "dato": "2027-01-08",
    "tittel": "Produksjonsindeks for tjenester, Tall for november 2026",
    "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/produksjonsindeks-for-tjenester",
-   "temaer": []
-  },
-  {
-   "dato": "2027-01-08",
-   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
-   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
    "temaer": []
   },
   {
@@ -20631,14 +20601,14 @@
   },
   {
    "dato": "2027-01-20",
-   "tittel": "Sal av petroleumsprodukt og flytande biodrivstoff, Tall for desember 2026",
-   "lenke": "https://www.ssb.no/energi-og-industri/olje-og-gass/statistikk/sal-av-petroleumsprodukt",
+   "tittel": "Trafikkulykker med personskade, Tall for desember 2026",
+   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
    "temaer": []
   },
   {
    "dato": "2027-01-20",
-   "tittel": "Trafikkulykker med personskade, Tall for desember 2026",
-   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
+   "tittel": "Sal av petroleumsprodukt og flytande biodrivstoff, Tall for desember 2026",
+   "lenke": "https://www.ssb.no/energi-og-industri/olje-og-gass/statistikk/sal-av-petroleumsprodukt",
    "temaer": []
   },
   {

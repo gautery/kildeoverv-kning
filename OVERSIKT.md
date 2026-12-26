@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 26.12.2026 kl. 03:19. Viser de siste 14 dagene (376 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 26.12.2026 kl. 17:20. Viser de siste 14 dagene (375 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -434,10 +434,6 @@ _Sist oppdatert 26.12.2026 kl. 03:19. Viser de siste 14 dagene (376 saker). ★ 
 ### Søndag 13. desember
 
 - [Norge gir 25 millioner kroner til sultrammede i Sudan](https://www.regjeringen.no/no/aktuelt/norge-gir-25-millioner-kroner-til-sultrammede-i-sudan/id3196996/) — Regjeringen
-
-### Lørdag 12. desember
-
-- [Å bli utsatt for voldtekt kan ødelegge liv](https://www.regjeringen.no/no/aktuelt/a-bli-utsatt-for-voldtekt-kan-odelegge-liv/id3197050/) — Regjeringen
 
 ## Status for kildene
 
