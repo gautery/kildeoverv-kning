@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 27.12.2026 kl. 01:42. Viser de siste 14 dagene (375 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 27.12.2026 kl. 08:09. Viser de siste 14 dagene (374 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -431,10 +431,6 @@ _Sist oppdatert 27.12.2026 kl. 01:42. Viser de siste 14 dagene (375 saker). ★ 
 - [Norge deltar på G20-toppmøtet i USA](https://www.regjeringen.no/no/aktuelt/norge-deltar-pa-g20-toppmotet-i-usa/id3197007/) — Regjeringen
 - [Dokument 8:78 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-078s/) — Stortinget – representantforslag
 - [Dokument 8:77 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-077s/) — Stortinget – representantforslag
-
-### Søndag 13. desember
-
-- [Norge gir 25 millioner kroner til sultrammede i Sudan](https://www.regjeringen.no/no/aktuelt/norge-gir-25-millioner-kroner-til-sultrammede-i-sudan/id3196996/) — Regjeringen
 
 ## Status for kildene
 
