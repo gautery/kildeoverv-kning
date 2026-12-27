@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 26.12.2026 kl. 17:20. Viser de siste 14 dagene (375 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 27.12.2026 kl. 01:42. Viser de siste 14 dagene (375 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -23,6 +23,7 @@ _Sist oppdatert 26.12.2026 kl. 17:20. Viser de siste 14 dagene (375 saker). ★ 
 - **20.01** – [Materialstrømsregnskap, Tall for 2024](https://www.ssb.no/natur-og-miljo/miljoregnskap/statistikk/materialstromsregnskap) · _Energi og strøm_
 - **21.01** – [Grunnlag for arbeidsgiveravgift, Tall for desember 2026](https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/grunnlag-for-arbeidsgiveravgift) · _Skatt_
 - **22.01** – [Prisindeks for utleie av næringseiendom, Tall for 2025](https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-utleie-av-naeringseiendom) · _Bolig_
+- **26.01** – [Antall arbeidsforhold og lønn, Tall for desember 2026](https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/antall-arbeidsforhold-og-lonn) · _Arbeid og trygd_
 
 ## Alt nytt, dag for dag
 
