@@ -1,5 +1,5 @@
 {
- "oppdatert": "2026-12-27T19:42:12Z",
+ "oppdatert": "2026-12-27T23:48:12Z",
  "utvalgt": [],
  "saker": [
   {
@@ -20601,14 +20601,14 @@
   },
   {
    "dato": "2027-01-20",
-   "tittel": "Trafikkulykker med personskade, Tall for desember 2026",
-   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
+   "tittel": "Sal av petroleumsprodukt og flytande biodrivstoff, Tall for desember 2026",
+   "lenke": "https://www.ssb.no/energi-og-industri/olje-og-gass/statistikk/sal-av-petroleumsprodukt",
    "temaer": []
   },
   {
    "dato": "2027-01-20",
-   "tittel": "Sal av petroleumsprodukt og flytande biodrivstoff, Tall for desember 2026",
-   "lenke": "https://www.ssb.no/energi-og-industri/olje-og-gass/statistikk/sal-av-petroleumsprodukt",
+   "tittel": "Trafikkulykker med personskade, Tall for desember 2026",
+   "lenke": "https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/trafikkulykker-med-personskade",
    "temaer": []
   },
   {
@@ -20691,17 +20691,17 @@
   },
   {
    "dato": "2027-01-26",
-   "tittel": "Arbeidskraftundersøkelsen , Tall for desember 2026",
-   "lenke": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
-   "temaer": []
-  },
-  {
-   "dato": "2027-01-26",
    "tittel": "Antall arbeidsforhold og lønn, Tall for desember 2026",
    "lenke": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/antall-arbeidsforhold-og-lonn",
    "temaer": [
     "Arbeid og trygd"
    ]
+  },
+  {
+   "dato": "2027-01-26",
+   "tittel": "Arbeidskraftundersøkelsen , Tall for desember 2026",
+   "lenke": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+   "temaer": []
   },
   {
    "dato": "2027-01-26",
