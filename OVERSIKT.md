@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 28.12.2026 kl. 07:18. Viser de siste 14 dagene (375 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 28.12.2026 kl. 18:44. Viser de siste 14 dagene (353 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -30,6 +30,10 @@ _Sist oppdatert 28.12.2026 kl. 07:18. Viser de siste 14 dagene (375 saker). ★ 
 
 ### Mandag 28. desember
 
+- [Uttalelse fra utenriksministeren om USAs angrep på Cuba](https://www.regjeringen.no/no/aktuelt/uttalelse-fra-utenriksministeren-om-usas-angrep-pa-cuba/id3198599/) — Regjeringen
+- [Reinkjøtt til nyttårsaften](https://www.regjeringen.no/no/aktuelt/reinkjott-til-nyttarsaften/id3198563/) — Regjeringen
+- [Nyttårsfeiring med omtanke for dyrene](https://www.regjeringen.no/no/aktuelt/nyttarsfeiring-med-omtanke-for-dyrene/id3198562/) — Regjeringen
+- [Mer effektive inndragningsregler settes i kraft fra årsskiftet](https://www.regjeringen.no/no/aktuelt/mer-effektive-inndragningsregler-settes-i-kraft-fra-arsskiftet/id3198556/) — Regjeringen
 - [The Economics of Adolescence - A Changing Critical Period -- by Adriana Lleras-Muney, Tauhidur Rahman, Carson Zhang](https://www.nber.org/papers/w36181) — NBER working papers
 - [Production Networks as Risk-Allocation Technologies: Static Neutrality and Dynamic Non-Neutrality -- by Andre Victor D. Luduvice, Eugenio I. Rojas, Felipe Saffie](https://www.nber.org/papers/w36186) — NBER working papers
 - [The Spatial Distribution of Markups -- by Jonathan Becker, Chris Edmond, Virgiliu Midrigan, Daniel Xu](https://www.nber.org/papers/w36196) — NBER working papers · _Markedsmakt og konkurranse_
@@ -409,32 +413,6 @@ _Sist oppdatert 28.12.2026 kl. 07:18. Viser de siste 14 dagene (375 saker). ★ 
 - [Representantforslag om trygge barneboliger](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200568) — Stortinget – høringer i komiteene · _Bolig_
 - [Foreslår å begrense sekundærflytting](https://www.regjeringen.no/no/aktuelt/regjeringen-sender-na-pa-horing-forslag-om-a-begrense-sekundarflytting-for-personer-med-flyktningbakgrunn-i-inntil-ti-ar/id3197167/) — Regjeringen
 - [Forslag til endringer i integreringsloven mv. (regulere sekundærflytting blant flyktninger)](https://www.regjeringen.no/no/dokumenter/ny-side2/id3196485/) — Regjeringen · Dokument
-- [Tettare handelssamarbeid med Sør-Amerika](https://www.regjeringen.no/no/aktuelt/tettare-handelssamarbeid-med-sor-amerika/id3197201/) — Regjeringen
-- [Costa Blanca Eiendom S.L. - markedsføring av salg av eiendom i Spania til norske kjøpere](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/costa-blanca-eiendom-s.l.---markedsforing-av-salg-av-eiendom-i-spania-til-norske-kjopere) — Finanstilsynet
-- [Forslag til forbud mot bruk av fossile brensler til indirekte fyring sendes på høring](https://www.regjeringen.no/no/aktuelt/forslag-til-forbud-mot-bruk-av-fossile-brensler-til-indirekte-fyring-sendes-pa-horing/id3197103/) — Regjeringen
-- [Regjeringa ber EU verne om kvotesystemet](https://www.regjeringen.no/no/aktuelt/regjeringa-ber-eu-verne-om-kvotesystemet/id3197100/) — Regjeringen · _EU og EØS_
-- [Endringer i regelverket for innleie av arbeidskraft – virkninger for virksomheter, ansatte og arbeidsmarkedet](https://www.fafo.no/publikasjoner/fafo-rapporter/endringer-i-regelverket-for-innleie-av-arbeids-kraft-virkninger-for-virksomheter-ansatte-og-arbeidsmarkedet) — Fafo
-- [Informasjons- og påseplikten og solidaransvaret i allmenngjøringsordningen](https://www.regjeringen.no/no/dokumenter/informasjons-og-paseplikten-og-solidaransvaret-i-allmenngjoringsordningen/id3197027/) — Regjeringen · Dokument
-- [Forventer at matbudbransjen også betaler bompenger](https://www.regjeringen.no/no/aktuelt/forventer-at-matbudbransjen-ogsa-betaler-bompenger/id3197047/) — Regjeringen · _Markedsmakt og konkurranse, Arbeid og trygd_
-- [AMLA lanserer oversikt over utviklinga av EUs felles kvitvaskingsregelverk](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/amla-lanserer-oversikt-over-utviklinga-av-eus-felles-kvitvaskingsregelverk/) — Finanstilsynet · _EU og EØS_
-- [Presseinvitasjon: Korleis skal vi motvirke hets og hat i Noreg?](https://www.regjeringen.no/no/aktuelt/korleis-skal-vi-motvirke-hets-og-hat-i-noreg/id3197045/) — Regjeringen
-- [Presseinvitasjon: Regjeringen legger frem ny demensplan](https://www.regjeringen.no/no/aktuelt/regjeringen-legger-frem-ny-demensplan/id3197044/) — Regjeringen
-- [Enighet mellom Norge og EU om adgang for å fiske norsk vårgytende sild og kolmule i 2027](https://www.regjeringen.no/no/aktuelt/enighet-mellom-norge-og-eu-om-adgang-for-a-fiske-norsk-vargytende-sild-og-kolmule-i-2027/id3197036/) — Regjeringen · _EU og EØS_
-- [Energiministeren i Stortinget](https://www.regjeringen.no/no/aktuelt/energiministeren-i-stortinget3/id3197183/) — Regjeringen · _Energi og strøm_
-- [Høyring med forslag om endringar i spesielle opptakskrav i opptaksforskrifta](https://www.regjeringen.no/no/dokumenter/horing-hfi/id3196181/) — Regjeringen · Høring
-- [Endringar i ankeordningen til Trygderetten frå 1. januar 2027](https://www.regjeringen.no/no/aktuelt/endringer-i-ankeordningen-til-trygderetten-fra-1.-januar-2027/id3197023/) — Regjeringen · _Arbeid og trygd_
-- [Følgeevaluering av nye innleieregler](https://www.regjeringen.no/no/dokumenter/folgeevaluering-av-nye-innleieregler/id3197024/) — Regjeringen · Dokument
-- [Norge gir 1,8 milliarder kroner til FNs nødhjelpsfond](https://www.regjeringen.no/no/aktuelt/norge-gir-18-milliarder-kroner-til-fns-nodhjelpsfond/id3197021/) — Regjeringen
-- [Slik kan du planlegge for ei trygg jul](https://www.regjeringen.no/no/aktuelt/slik-kan-du-planlegge-for-ei-trygg-jul/id3197015/) — Regjeringen
-- [Lokalmat, ei julegåve som passar for alle](https://www.regjeringen.no/no/aktuelt/lokalmat-ei-julegave-som-passar-alle/id3197012/) — Regjeringen · _Skatt_
-- [Ny rapport om kompetansebehovet innen realfag og teknologi: Størst mangel på fagarbeidere](https://www.regjeringen.no/no/aktuelt/ny-rapport-om-kompetansebehovet-innen-realfag-og-teknologi-storst-mangel-pa-fagarbeidere/id3196984/) — Regjeringen
-- [Private aktører i hjemmetjenesten - tjenestetilbud og personellsammensetning](https://www.ssb.no/helse/helsetjenester/artikler/private-aktorer-i-hjemmetjenesten-tjenestetilbud-og-personellsammensetning) — SSB
-- [Økonomiske analyser 5/2026](https://www.ssb.no/nasjonalregnskap-og-konjunkturer/okonomiske-analyser/okonomiske-analyser-5-2026) — SSB
-- [Veksten i norsk økonomi vil ta seg opp](https://www.ssb.no/nasjonalregnskap-og-konjunkturer/konjunkturer/statistikk/konjunkturtendensene/artikler/veksten-i-norsk-okonomi-vil-ta-seg-opp) — SSB
-- [Stabilt driftsresultat for offentlig eide foretak](https://www.ssb.no/offentlig-sektor/statlige-finanser/statistikk/offentlige-foretak-regnskap/artikler/stabilt-driftsresultat-for-offentlig-eide-foretak) — SSB
-- [Konjunkturtendensene](https://www.ssb.no/nasjonalregnskap-og-konjunkturer/konjunkturer/statistikk/konjunkturtendensene) — SSB
-- [Offentlige foretak, regnskap](https://www.ssb.no/offentlig-sektor/statlige-finanser/statistikk/offentlige-foretak-regnskap) — SSB
-- [Byggekostnadsindeks for bustader](https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-bustader) — SSB
 
 ## Status for kildene
 
