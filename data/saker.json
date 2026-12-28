@@ -1,5 +1,85 @@
 [
  {
+  "id": "7a4c73d68574211e",
+  "tittel": "The Economics of Adolescence - A Changing Critical Period -- by Adriana Lleras-Muney, Tauhidur Rahman, Carson Zhang",
+  "lenke": "https://www.nber.org/papers/w36181",
+  "ingress": "Adolescence is a period of rapid biological, cognitive, and social changes, with important implications for human capital formation, intergenerational inequality, and public policy. We discuss our current understanding of the changes during this critical period, and provide some novel evidence on …",
+  "kilde": "NBER working papers",
+  "kategori": "Forskning",
+  "type": "",
+  "dato": "2026-12-28T06:17:48Z",
+  "viktig": false,
+  "tema_fra_tittel": true,
+  "funnet": "2026-12-28T06:17:48Z",
+  "temaer": [],
+  "spor": "rapporter"
+ },
+ {
+  "id": "91e80d0e0a9dfb6d",
+  "tittel": "Production Networks as Risk-Allocation Technologies: Static Neutrality and Dynamic Non-Neutrality -- by Andre Victor D. Luduvice, Eugenio I. Rojas, Felipe Saffie",
+  "lenke": "https://www.nber.org/papers/w36186",
+  "ingress": "Production networks determine who receives business income and bears its risk. We study how this allocation affects precautionary saving, capital, and wealth. We show analytically that greater dispersion in entrepreneurs’ exposure to sectoral shocks raises average saving even when aggregate income …",
+  "kilde": "NBER working papers",
+  "kategori": "Forskning",
+  "type": "",
+  "dato": "2026-12-28T06:17:48Z",
+  "viktig": false,
+  "tema_fra_tittel": true,
+  "funnet": "2026-12-28T06:17:48Z",
+  "temaer": [],
+  "spor": "rapporter"
+ },
+ {
+  "id": "ca4dde3aadfc0a7b",
+  "tittel": "The Spatial Distribution of Markups -- by Jonathan Becker, Chris Edmond, Virgiliu Midrigan, Daniel Xu",
+  "lenke": "https://www.nber.org/papers/w36196",
+  "ingress": "How much does the geographic segmentation of the US economy matter for competition and market power? We answer this question using a quantitative spatial model with multi-establishment firms, oligopolistic competition, and endogenously variable markups, calibrated to match US manufacturing data …",
+  "kilde": "NBER working papers",
+  "kategori": "Forskning",
+  "type": "",
+  "dato": "2026-12-28T06:17:48Z",
+  "viktig": false,
+  "tema_fra_tittel": true,
+  "funnet": "2026-12-28T06:17:48Z",
+  "temaer": [
+   "Markedsmakt og konkurranse"
+  ],
+  "spor": "rapporter"
+ },
+ {
+  "id": "922bc4bacb125ed7",
+  "tittel": "Wealth Dynamics Without Stationarity: U.S. Inequality and the Racial Gap -- by Jess Benhabib, Alberto Bisin, Mi Luo",
+  "lenke": "https://www.nber.org/papers/w36200",
+  "ingress": "We estimate a macroeconomic model of wealth dynamics – driven by stochastic earnings, differential savings, and capital income risk – without imposing any stationarity assumption. Taking the 1962 U.S. wealth distribution as the initial condition, we match the model’s transitional dynamics to the …",
+  "kilde": "NBER working papers",
+  "kategori": "Forskning",
+  "type": "",
+  "dato": "2026-12-28T06:17:48Z",
+  "viktig": false,
+  "tema_fra_tittel": true,
+  "funnet": "2026-12-28T06:17:48Z",
+  "temaer": [
+   "Ulikhet og fordeling"
+  ],
+  "spor": "rapporter"
+ },
+ {
+  "id": "f096f81155c30fd9",
+  "tittel": "Nær full uttelling av investeringstilskudd til heldøgns omsorgsplasser i 2026",
+  "lenke": "https://www.regjeringen.no/no/aktuelt/ny-nar-full-uttelling-av-investeringstilskudd-til-heldogns-omsorgsplasser-i-2026side/id3198548/",
+  "ingress": "I statsbudsjettet for 2026 ble det satt av 3,365 millioner til investeringstilskudd til om lag 1500 heldøgns omsorgsplasser. I motsetning til tidligere år bruker kommunene tilnærmet hele potten.",
+  "kilde": "Regjeringen",
+  "kategori": "Regjering",
+  "type": "Nyhet",
+  "dato": "2026-12-28T06:00:33Z",
+  "viktig": false,
+  "funnet": "2026-12-28T06:17:48Z",
+  "temaer": [
+   "Offentlige finanser"
+  ],
+  "spor": "lopende"
+ },
+ {
   "id": "ba81ca7601281281",
   "tittel": "Fellesuttalelse fra lederne i de nordiske og baltiske landene",
   "lenke": "https://www.regjeringen.no/no/aktuelt/fellesuttalelse-fra-lederne-i-de-nordiske-og-baltiske-landene/id3198537/",

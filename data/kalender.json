@@ -51,12 +51,6 @@
  },
  {
   "dato": "2027-01-08",
-  "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
-  "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
-  "temaer": []
- },
- {
-  "dato": "2027-01-08",
   "tittel": "Omsetningsindeks for tjenester, Tall for november 2026",
   "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/omsetningsindeks-for-tjenester",
   "temaer": []
@@ -65,6 +59,12 @@
   "dato": "2027-01-08",
   "tittel": "Produksjonsindeks for tjenester, Tall for november 2026",
   "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/produksjonsindeks-for-tjenester",
+  "temaer": []
+ },
+ {
+  "dato": "2027-01-08",
+  "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
+  "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
   "temaer": []
  },
  {
@@ -319,6 +319,12 @@
  },
  {
   "dato": "2027-01-26",
+  "tittel": "Arbeidskraftundersøkelsen , Tall for desember 2026",
+  "lenke": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+  "temaer": []
+ },
+ {
+  "dato": "2027-01-26",
   "tittel": "Antall arbeidsforhold og lønn, Tall for desember 2026",
   "lenke": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/antall-arbeidsforhold-og-lonn",
   "temaer": [
@@ -327,14 +333,26 @@
  },
  {
   "dato": "2027-01-26",
-  "tittel": "Arbeidskraftundersøkelsen , Tall for desember 2026",
-  "lenke": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+  "tittel": "Byggeareal, Tall for 2026",
+  "lenke": "https://www.ssb.no/bygg-bolig-og-eiendom/bygg-og-anlegg/statistikk/byggeareal",
   "temaer": []
  },
  {
-  "dato": "2027-01-26",
-  "tittel": "Byggeareal, Tall for 2026",
-  "lenke": "https://www.ssb.no/bygg-bolig-og-eiendom/bygg-og-anlegg/statistikk/byggeareal",
+  "dato": "2027-01-27",
+  "tittel": "Eksport av laks, Tall for uke 3 2027",
+  "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
+  "temaer": []
+ },
+ {
+  "dato": "2027-01-27",
+  "tittel": "Administrative inndelingar, Tall for 2027",
+  "lenke": "https://www.ssb.no/befolkning/regioner/statistikk/regionale-inndelingar",
+  "temaer": []
+ },
+ {
+  "dato": "2027-01-27",
+  "tittel": "Barnevernsinstitusjoner, Tall for 2025",
+  "lenke": "https://www.ssb.no/sosiale-forhold-og-kriminalitet/barne-og-familievern/statistikk/barnevernsinstitusjoner",
   "temaer": []
  }
 ]

@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 28.12.2026 kl. 00:48. Viser de siste 14 dagene (374 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 28.12.2026 kl. 07:18. Viser de siste 14 dagene (375 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -27,6 +27,14 @@ _Sist oppdatert 28.12.2026 kl. 00:48. Viser de siste 14 dagene (374 saker). ★ 
 
 ## Alt nytt, dag for dag
 
+
+### Mandag 28. desember
+
+- [The Economics of Adolescence - A Changing Critical Period -- by Adriana Lleras-Muney, Tauhidur Rahman, Carson Zhang](https://www.nber.org/papers/w36181) — NBER working papers
+- [Production Networks as Risk-Allocation Technologies: Static Neutrality and Dynamic Non-Neutrality -- by Andre Victor D. Luduvice, Eugenio I. Rojas, Felipe Saffie](https://www.nber.org/papers/w36186) — NBER working papers
+- [The Spatial Distribution of Markups -- by Jonathan Becker, Chris Edmond, Virgiliu Midrigan, Daniel Xu](https://www.nber.org/papers/w36196) — NBER working papers · _Markedsmakt og konkurranse_
+- [Wealth Dynamics Without Stationarity: U.S. Inequality and the Racial Gap -- by Jess Benhabib, Alberto Bisin, Mi Luo](https://www.nber.org/papers/w36200) — NBER working papers · _Ulikhet og fordeling_
+- [Nær full uttelling av investeringstilskudd til heldøgns omsorgsplasser i 2026](https://www.regjeringen.no/no/aktuelt/ny-nar-full-uttelling-av-investeringstilskudd-til-heldogns-omsorgsplasser-i-2026side/id3198548/) — Regjeringen · _Offentlige finanser_
 
 ### Fredag 25. desember
 
@@ -427,10 +435,6 @@ _Sist oppdatert 28.12.2026 kl. 00:48. Viser de siste 14 dagene (374 saker). ★ 
 - [Konjunkturtendensene](https://www.ssb.no/nasjonalregnskap-og-konjunkturer/konjunkturer/statistikk/konjunkturtendensene) — SSB
 - [Offentlige foretak, regnskap](https://www.ssb.no/offentlig-sektor/statlige-finanser/statistikk/offentlige-foretak-regnskap) — SSB
 - [Byggekostnadsindeks for bustader](https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-bustader) — SSB
-- [Innleieforbudet fungerer etter hensikten](https://www.regjeringen.no/no/aktuelt/innleieforbudet-fungerer-etter-hensikten/id3196928/) — Regjeringen
-- [Norge deltar på G20-toppmøtet i USA](https://www.regjeringen.no/no/aktuelt/norge-deltar-pa-g20-toppmotet-i-usa/id3197007/) — Regjeringen
-- [Dokument 8:78 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-078s/) — Stortinget – representantforslag
-- [Dokument 8:77 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-077s/) — Stortinget – representantforslag
 
 ## Status for kildene
 
