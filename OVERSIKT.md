@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 28.12.2026 kl. 18:44. Viser de siste 14 dagene (353 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 29.12.2026 kl. 02:50. Viser de siste 14 dagene (324 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -30,6 +30,7 @@ _Sist oppdatert 28.12.2026 kl. 18:44. Viser de siste 14 dagene (353 saker). ★ 
 
 ### Mandag 28. desember
 
+- [Utenriksdepartementet innfører reiseadvarsel for Cuba](https://www.regjeringen.no/no/aktuelt/utenriksdepartementet-innforer-reiseadvarsel-for-cuba/id3198602/) — Regjeringen
 - [Uttalelse fra utenriksministeren om USAs angrep på Cuba](https://www.regjeringen.no/no/aktuelt/uttalelse-fra-utenriksministeren-om-usas-angrep-pa-cuba/id3198599/) — Regjeringen
 - [Reinkjøtt til nyttårsaften](https://www.regjeringen.no/no/aktuelt/reinkjott-til-nyttarsaften/id3198563/) — Regjeringen
 - [Nyttårsfeiring med omtanke for dyrene](https://www.regjeringen.no/no/aktuelt/nyttarsfeiring-med-omtanke-for-dyrene/id3198562/) — Regjeringen
@@ -380,39 +381,6 @@ _Sist oppdatert 28.12.2026 kl. 18:44. Viser de siste 14 dagene (353 saker). ★ 
 - [Utenrikshandel med varer](https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer) — SSB
 - [Etterlyser konkrete lovendringer](https://news.google.com/rss/articles/CBMia0FVX3lxTFA1TWVBRUJDYi04b3Z0WkllbWlMTFVoZmktZVlueTRlR2FXbWhZS0JyZ3Zpckg2aTdLbHFqV05fUjd0THRQZ0Y3ZWVLV1kzS0tnSFNQMy11c1RVQmFSblN4NHVoMTRsbkkwVjdz?oc=5) — FrP
 - [Vi må forsterke IT-sikkerhetssystemene våre – lanserer veikart for overgang til kvantesikker kryptografi](https://www.regjeringen.no/no/aktuelt/vi-ma-forsterke-it-sikkerhetssystemene-vare-lanserer-veikart-for-overgang-til-kvantesikker-kryptografi/id3197178/) — Regjeringen
-- [Representantforslag om å reversere teoretiseringa av norsk skole og kutte timetall](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-079s/) — Stortinget – representantforslag · Dokument 8:79 S
-- [Representantforslag om å stanse den varslede økningen i nettleien fra 1. januar 2027](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-080s/) — Stortinget – representantforslag · Dokument 8:80 S · _Energi og strøm_
-- [Innst. 123 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-123s/) — Stortinget – innstillinger
-- [Innst. 118 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-118s/) — Stortinget – innstillinger
-- [Innst. 120 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-120s/) — Stortinget – innstillinger · _Energi og strøm_
-- [Innst. 119 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-119s/) — Stortinget – innstillinger
-- [Innst. 121 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-121s/) — Stortinget – innstillinger · _Energi og strøm_
-- [Innst. 122 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-122s/) — Stortinget – innstillinger
-- [Innst. 113 L (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-113l/) — Stortinget – innstillinger · _Markedsmakt og konkurranse, Arbeid og trygd_
-- [Innst. 114 L (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-114l/) — Stortinget – innstillinger
-- [Innst. 115 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-115s/) — Stortinget – innstillinger · _EU og EØS_
-- [Innst. 112 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-112s/) — Stortinget – innstillinger · _Offentlige finanser_
-- [Innst. 5 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-005s/) — Stortinget – innstillinger · _Skatt, Offentlige finanser_
-- [Lovvedtak om endringer i rettsgebyrloven (nedjustering av gebyret for behandling av begjæringer om tvangssalg etter tvangsfullbyrdelsesloven)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-031/) — Stortinget – lovvedtak · Lovvedtak 31
-- [Lovvedtak om endringar i folketrygdloven og enkelte andre lover (oppfølging av tiltak i forslaget til statsbudsjett for 2027 m.m.)](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-030/) — Stortinget – lovvedtak · Lovvedtak 30 · _Offentlige finanser, Arbeid og trygd_
-- [Lovvedtak om endringer i særavgiftsloven](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-029/) — Stortinget – lovvedtak · Lovvedtak 29 · _Skatt_
-- [Lovvedtak om endringer i innkrevingsloven](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-028/) — Stortinget – lovvedtak · Lovvedtak 28
-- [Lovvedtak om endringer i suppleringsskatteloven](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-027/) — Stortinget – lovvedtak · Lovvedtak 27 · _Skatt_
-- [Lovvedtak om endringer i lov om oppheving av lov om avgift på utslipp av CO2 i petroleumsvirksomhet på kontinentalsokkelen](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-026/) — Stortinget – lovvedtak · Lovvedtak 26 · _Skatt_
-- [Lovvedtak om endringer i skatteforvaltningsloven](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-025/) — Stortinget – lovvedtak · Lovvedtak 25 · _Skatt_
-- [Lovvedtak om endringer i merverdiavgiftsloven](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-024/) — Stortinget – lovvedtak · Lovvedtak 24 · _Skatt_
-- [Lovvedtak om endringer i skattebetalingsloven](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-023/) — Stortinget – lovvedtak · Lovvedtak 23 · _Skatt_
-- [Lovvedtak om endringer i barnehageloven](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-022/) — Stortinget – lovvedtak · Lovvedtak 22 · _Velferd og privatisering_
-- [Lovvedtak om endringer i merverdiavgiftskompensasjonsloven](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-021/) — Stortinget – lovvedtak · Lovvedtak 21 · _Skatt_
-- [Lovvedtak om endringer i skatteloven](https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2026-2027/vedtak-202627-020/) — Stortinget – lovvedtak · Lovvedtak 20 · _Skatt_
-- [Innst. 117 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-117s/) — Stortinget – innstillinger · _Velferd og privatisering_
-- [Innst. 116 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-116s/) — Stortinget – innstillinger
-
-### Mandag 14. desember
-
-- [Representantforslag om trygge barneboliger](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200568) — Stortinget – høringer i komiteene · _Bolig_
-- [Foreslår å begrense sekundærflytting](https://www.regjeringen.no/no/aktuelt/regjeringen-sender-na-pa-horing-forslag-om-a-begrense-sekundarflytting-for-personer-med-flyktningbakgrunn-i-inntil-ti-ar/id3197167/) — Regjeringen
-- [Forslag til endringer i integreringsloven mv. (regulere sekundærflytting blant flyktninger)](https://www.regjeringen.no/no/dokumenter/ny-side2/id3196485/) — Regjeringen · Dokument
 
 ## Status for kildene
 

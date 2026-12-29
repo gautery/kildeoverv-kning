@@ -1,11 +1,5 @@
 [
  {
-  "dato": "2026-12-29",
-  "tittel": "Varehandelsindeksen, Tall for november 2026",
-  "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/varehandel/statistikk/varehandelsindeksen",
-  "temaer": []
- },
- {
   "dato": "2026-12-30",
   "tittel": "Eksport av laks, Tall for uke 52 2026",
   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
@@ -353,6 +347,36 @@
   "dato": "2027-01-27",
   "tittel": "Barnevernsinstitusjoner, Tall for 2025",
   "lenke": "https://www.ssb.no/sosiale-forhold-og-kriminalitet/barne-og-familievern/statistikk/barnevernsinstitusjoner",
+  "temaer": []
+ },
+ {
+  "dato": "2027-01-28",
+  "tittel": "Kredittindikator, Tall for desember 2026",
+  "lenke": "https://www.ssb.no/bank-og-finansmarked/finansielle-indikatorer/statistikk/kredittindikator",
+  "temaer": []
+ },
+ {
+  "dato": "2027-01-28",
+  "tittel": "Pengemengde, Tall for desember 2026",
+  "lenke": "https://www.ssb.no/bank-og-finansmarked/finansielle-indikatorer/statistikk/pengemengde",
+  "temaer": []
+ },
+ {
+  "dato": "2027-01-28",
+  "tittel": "Lufttransport, Tall for desember 2026",
+  "lenke": "https://www.ssb.no/transport-og-reiseliv/luftfart/statistikk/lufttransport",
+  "temaer": []
+ },
+ {
+  "dato": "2027-01-28",
+  "tittel": "Produksjonsindeks for bygge- og anleggsvirksomhet , Tall for desember 2026",
+  "lenke": "https://www.ssb.no/bygg-bolig-og-eiendom/bygg-og-anlegg/statistikk/produksjonsindeks-for-bygge-og-anleggsvirksomhet",
+  "temaer": []
+ },
+ {
+  "dato": "2027-01-28",
+  "tittel": "Eiendomsomsetning, Tall for 4. kvartal 2026",
+  "lenke": "https://www.ssb.no/bygg-bolig-og-eiendom/eiendom/statistikk/eiendomsomsetning",
   "temaer": []
  }
 ]
