@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 29.12.2026 kl. 10:29. Viser de siste 14 dagene (311 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 29.12.2026 kl. 18:57. Viser de siste 14 dagene (291 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -10,7 +10,6 @@ _Sist oppdatert 29.12.2026 kl. 10:29. Viser de siste 14 dagene (311 saker). ★ 
 - **[Prop. 43 S (2026–2027) - Samtykke til inngåelse av avtale om elektronisk handel fremforhandlet i Verdens handelsorganisasjon (WTO) av 28. mars 2026](https://www.regjeringen.no/no/dokumenter/prop.-43-s-20262027/id3197657/)** – Proposisjon, 18.12
 - **[Prop. 41 L (2026–2027) - Endringer i folketrygdloven (lovvalg og medlemskap i folketrygden for lokalt ansatte ved norske utenriksstasjoner)](https://www.regjeringen.no/no/dokumenter/prop.-41-l-20262027/id3197545/)** – Proposisjon, 18.12
 - **[NOU 2026: 16 - En mer treffsikker bostøtte](https://www.regjeringen.no/no/dokumenter/nou-2026-16/id3197323/)** – NOU, 16.12
-- **[25 milliarder til CO₂-fangst og -lagring: Arbeidet med å sikre gevinster bør styrkes](https://kommunikasjon.ntb.no/pressemelding/19177030/25-milliarder-til-co-fangst-og-lagring-arbeidet-med-a-sikre-gevinster-bor-styrkes?lang=no)** – Riksrevisjonen, 15.12
 
 ## Kommer fra SSB (relevant for temaene dine)
 
@@ -30,6 +29,9 @@ _Sist oppdatert 29.12.2026 kl. 10:29. Viser de siste 14 dagene (311 saker). ★ 
 
 ### Tirsdag 29. desember
 
+- [Fleire får rett til erstatning dersom dei skadar seg på jobb](https://www.regjeringen.no/no/aktuelt/fleire-far-rett-til-erstatning-dersom-dei-skadar-seg-pa-jobb/id3197868/) — Regjeringen
+- [Startlån skal gjøre det enklere å få tak i arbeidskraft](https://www.regjeringen.no/no/aktuelt/startlan-skal-gjore-det-enklere-a-fa-tak-i-arbeidskraft/id3198614/) — Regjeringen
+- [Norges ambassadører til faste delegasjoner](https://www.regjeringen.no/no/dep/ud/dep/diplomatiske-forbindelser-og-protokoll/amb_oversikt/id595207/) — Regjeringen
 - [Opptak av webinar om UDs profesjonsprogram for aspiranter og admiranter](https://www.regjeringen.no/no/aktuelt/opptak-av-webinar-om-uds-profesjonsprogram-for-aspiranter-og-admiranter/id3198591/) — Regjeringen
 - [Detaljhandelen opp i november](https://www.ssb.no/varehandel-og-tjenesteyting/varehandel/statistikk/varehandelsindeksen/artikler/detaljhandelen-opp-i-november) — SSB
 - [Regjeringen innfører strengere regulering av solarium](https://www.regjeringen.no/no/aktuelt/regjeringen-innforer-strengere-regulering-av-solarium/id3198558/) — Regjeringen
@@ -348,29 +350,6 @@ _Sist oppdatert 29.12.2026 kl. 10:29. Viser de siste 14 dagene (311 saker). ★ 
 ### Tirsdag 15. desember
 
 - [G20-toppmøtet: Viktig for å fremme norske interesser](https://www.regjeringen.no/no/aktuelt/g20-toppmotet-viktig-for-a-fremme-norske-interesser/id3197471/) — Regjeringen · _Energi og strøm_
-- [Oppdatert veiledning om vurdering av risiko og kapitalbehov (SREP)](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/oppdatert-veiledning-om-vurdering-av-risiko-og-kapitalbehov-srep/) — Finanstilsynet
-- [Representantforslag om ei styrking av praktisk-estetiske fag for at fleire elevar skal kunna oppleva meistring](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200578) — Stortinget – høringer i komiteene
-- [Representantforslag om lovfestet rett til barnehageplass for barn født i desember](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200575) — Stortinget – høringer i komiteene · _Velferd og privatisering_
-- [Representantforslag om tid og omsorg til barselkvinnene](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200581) — Stortinget – høringer i komiteene
-- [Representantforslag om et nasjonalt tilsyn av eldreomsorgen](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200567) — Stortinget – høringer i komiteene · _Velferd og privatisering_
-- [Representantforslag om å oppheve aldersgrense for kjøreseddel](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200577) — Stortinget – høringer i komiteene
-- [Programkomiteens endelige forslag til valgprogram 2027-2031](https://news.google.com/rss/articles/CBMifkFVX3lxTE5HSTd4Z3FTR0w4N1gydGM4UFBjZWJhWHdQRl9NOEJjM2ZOYnR3ekhvLVNTYS1kdkZjTGhsUlh6OHVYTEozX0ZVUFdUeHMyVnZxbFhMRnJQcW1TYk5Wc2w0TzFEcUgzMXFyUU1xSEZjTDRoX091U1ZBZ3Q5c3BaQQ?oc=5) — FrP
-- [Merarbeid og overtidsbetaling for deltidsansatte](https://www.regjeringen.no/no/dokumenter/merarbeid-og-overtidsbetaling-for-deltidsansatte/id3197457/) — Regjeringen · Dokument
-- [Tildelingsbrev, årsrapporter og instrukser - Finansdepartementet](https://www.regjeringen.no/no/dokument/dep/fin/tildelingsbrev/id499309/) — Regjeringen
-- [Strengare krav for offentleg sektor ved bruk av tolk frå nyttår](https://www.regjeringen.no/no/aktuelt/strengare-krav-for-offentleg-sektor-ved-bruk-av-tolk-fra-nyttar/id3197449/) — Regjeringen
-- [Mulige beredskapsløsninger for kvalifisering av flyktninger ved fremtidige høye ankomster](https://www.regjeringen.no/no/dokumenter/mulige-beredskapslosninger-for-kvalifisering-av-flyktninger-ved-fremtidige-hoye-ankomster/id3197049/) — Regjeringen · Dokument
-- [Endringar i lovar og reglar frå 1. januar 2027 frå Kultur- og likestillingsdepartementet](https://www.regjeringen.no/no/aktuelt/endringar-i-lovar-og-reglar-fra-1.-januar-2027-fra-kultur-og-likestillingsdepartementet/id3196243/) — Regjeringen
-- [Høyeste jordbruksinntekt på ti år i 2025](https://www.regjeringen.no/no/aktuelt/hoyeste-jordbruksinntekt-pa-ti-ar-i-2025/id3197416/) — Regjeringen
-- [Norge og Storbritannia har inngått kyststatsavtale om norsk vårgytende sild](https://www.regjeringen.no/no/aktuelt/kyststatsavtale/id3197415/) — Regjeringen
-- [Begrenser energileddet i nettleien](https://www.regjeringen.no/no/aktuelt/begrenser-energileddet-i-nettleien/id3197320/) — Regjeringen · _Energi og strøm_
-- [Enighet mellom Norge og Storbritannia om bilateral fiskeriavtale for 2027](https://www.regjeringen.no/no/aktuelt/bilateral-avtale-mellom-norge-og-uk/id3197314/) — Regjeringen
-- ★ [25 milliarder til CO₂-fangst og -lagring: Arbeidet med å sikre gevinster bør styrkes](https://kommunikasjon.ntb.no/pressemelding/19177030/25-milliarder-til-co-fangst-og-lagring-arbeidet-med-a-sikre-gevinster-bor-styrkes?lang=no) — Riksrevisjonen · Riksrevisjonen
-- [Rammevilkår for meierisektoren framover](https://www.regjeringen.no/no/aktuelt/rammevilkar-for-meierisektoren-framover/id3197317/) — Regjeringen · _Markedsmakt og konkurranse_
-- [§ 12- 8 – Varsel om oppstart av planarbeid ved endringer underveis i planarbeidet](https://www.regjeringen.no/no/dokumenter/-12-8-varsel-om-oppstart-av-planarbeid-ved-endringer-underveis-i-planarbeidet/id3197319/) — Regjeringen · Dokument
-- [Sp vil stanse økning av nettleie på strøm](https://www.senterpartiet.no/aktuelt/sp-vil-fryse-okning-av-nettleie-pa-strom) — Senterpartiet · _Energi og strøm_
-- [Statement from Minister Eide on conversation with Foreign Minister Yair Lapid](https://www.regjeringen.no/no/aktuelt/statement-from-minister-eide-on-conversation-with-foreign-minister-yair-lapid/id3197316/) — Regjeringen
-- [Norge gir 800 millioner kroner til høyere utdanning og forskning i Afrika](https://www.regjeringen.no/no/aktuelt/norge-gir-800-millioner-kroner-til-hoyere-utdanning-og-forskning-i-afrika/id3197274/) — Regjeringen
-- [Eksperter leverer sin utredning om kompensasjon for merarbeid](https://www.regjeringen.no/no/aktuelt/eksperter-leverer-sin-utredning-om-kompensasjon-for-merarbeid/id3197263/) — Regjeringen · _Arbeid og trygd_
 
 ## Status for kildene
 

@@ -1,7 +1,49 @@
 {
- "oppdatert": "2026-12-29T09:28:39Z",
+ "oppdatert": "2026-12-29T17:56:47Z",
  "utvalgt": [],
  "saker": [
+  {
+   "id": "991873b1afded086",
+   "tittel": "Fleire får rett til erstatning dersom dei skadar seg på jobb",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/fleire-far-rett-til-erstatning-dersom-dei-skadar-seg-pa-jobb/id3197868/",
+   "ingress": "Frå 1. januar 2027 gjeld eit nytt og breiare arbeidsulukkesomgrep. Det betyr at fleire får rett til yrkesskadeerstatning, særleg dei som jobbar i helse og omsorg og i yrke med mykje trening og øving.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-29T11:18:36Z",
+   "viktig": false,
+   "funnet": "2026-12-29T17:56:47Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "565059ada294e8a0",
+   "tittel": "Startlån skal gjøre det enklere å få tak i arbeidskraft",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/startlan-skal-gjore-det-enklere-a-fa-tak-i-arbeidskraft/id3198614/",
+   "ingress": "Startlån kan brukes til å rekruttere og beholde arbeidskraft. Nå tydeliggjør regjeringen denne muligheten i startlånsforskriften, samt at alle søknader om startlån skal behandles individuelt.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-29T10:21:28Z",
+   "viktig": false,
+   "funnet": "2026-12-29T17:56:47Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "e6cff96ffaa068e2",
+   "tittel": "Norges ambassadører til faste delegasjoner",
+   "lenke": "https://www.regjeringen.no/no/dep/ud/dep/diplomatiske-forbindelser-og-protokoll/amb_oversikt/id595207/",
+   "ingress": "Her er en oversikt over Norges ambassadører til faste delegasjoner.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-29T09:48:11Z",
+   "viktig": false,
+   "funnet": "2026-12-29T17:56:47Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
   {
    "id": "bc68bdd3085a2a19",
    "tittel": "Opptak av webinar om UDs profesjonsprogram for aspiranter og admiranter",
@@ -5314,6 +5356,22 @@
    "funnet": "2026-12-14T22:30:15Z",
    "temaer": [
     "EU og EØS"
+   ],
+   "spor": "lopende"
+  },
+  {
+   "id": "df51a530554d2188",
+   "tittel": "Gruppeleders budsjettinnlegg",
+   "lenke": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JaXl4UWJVYkRfUHBweTE0S1IwVU1fbnZqR000ZS1jNFQ3bi1SVnNGaUw5SDlOSDVyUE1keDQ2clhpR2dVUFhxMTBybmctZzlrNWQwcE9BRmFQUFlSMi1scUhMS2tKZE9OTi15QjdIWQ?oc=5",
+   "ingress": "",
+   "kilde": "FrP",
+   "kategori": "Parti",
+   "type": "",
+   "dato": "2026-12-14T11:31:00Z",
+   "viktig": false,
+   "funnet": "2026-12-29T17:56:47Z",
+   "temaer": [
+    "Offentlige finanser"
    ],
    "spor": "lopende"
   },
