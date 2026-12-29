@@ -1,7 +1,49 @@
 {
- "oppdatert": "2026-12-29T01:50:09Z",
+ "oppdatert": "2026-12-29T09:28:39Z",
  "utvalgt": [],
  "saker": [
+  {
+   "id": "bc68bdd3085a2a19",
+   "tittel": "Opptak av webinar om UDs profesjonsprogram for aspiranter og admiranter",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/opptak-av-webinar-om-uds-profesjonsprogram-for-aspiranter-og-admiranter/id3198591/",
+   "ingress": "Utenriksdepartementet arrangerte et webinar mandag 7. desember med informasjon om gruppeopptaket til profesjonsprogrammene for aspiranter og admiranter.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-29T08:20:53Z",
+   "viktig": false,
+   "funnet": "2026-12-29T09:28:39Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "5436fc1af8b4a512",
+   "tittel": "Detaljhandelen opp i november",
+   "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/varehandel/statistikk/varehandelsindeksen/artikler/detaljhandelen-opp-i-november",
+   "ingress": "Omsetningsvolumet i detaljhandelen økte med 1,5 prosent fra oktober til november, viser sesongjusterte tall. Elektronikk- og drivstoffsalget bidro mest til oppgangen.",
+   "kilde": "SSB",
+   "kategori": "Statistikk",
+   "type": "",
+   "dato": "2026-12-29T07:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-29T09:28:39Z",
+   "temaer": [],
+   "spor": "tall"
+  },
+  {
+   "id": "f83670fe37dd6dc4",
+   "tittel": "Regjeringen innfører strengere regulering av solarium",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/regjeringen-innforer-strengere-regulering-av-solarium/id3198558/",
+   "ingress": "I 2027 blir det strengere krav til alderskontroll og informasjon om risiko hos virksomheter som tilbyr solarium. Fra 1. januar vil også kommunene kunne kreve tilsynsgebyr fra virksomhetene.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-29T06:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-29T09:28:39Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
   {
    "id": "774f3613846b0a20",
    "tittel": "Utenriksdepartementet innfører reiseadvarsel for Cuba",
@@ -20567,12 +20609,6 @@
   },
   {
    "dato": "2027-01-08",
-   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
-   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
-   "temaer": []
-  },
-  {
-   "dato": "2027-01-08",
    "tittel": "Omsetningsindeks for tjenester, Tall for november 2026",
    "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/omsetningsindeks-for-tjenester",
    "temaer": []
@@ -20581,6 +20617,12 @@
    "dato": "2027-01-08",
    "tittel": "Produksjonsindeks for tjenester, Tall for november 2026",
    "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/produksjonsindeks-for-tjenester",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-08",
+   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
+   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
    "temaer": []
   },
   {
@@ -20835,17 +20877,17 @@
   },
   {
    "dato": "2027-01-26",
+   "tittel": "Arbeidskraftundersøkelsen , Tall for desember 2026",
+   "lenke": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-26",
    "tittel": "Antall arbeidsforhold og lønn, Tall for desember 2026",
    "lenke": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/antall-arbeidsforhold-og-lonn",
    "temaer": [
     "Arbeid og trygd"
    ]
-  },
-  {
-   "dato": "2027-01-26",
-   "tittel": "Arbeidskraftundersøkelsen , Tall for desember 2026",
-   "lenke": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
-   "temaer": []
   },
   {
    "dato": "2027-01-26",

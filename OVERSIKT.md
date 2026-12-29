@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 29.12.2026 kl. 02:50. Viser de siste 14 dagene (324 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 29.12.2026 kl. 10:29. Viser de siste 14 dagene (311 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -27,6 +27,12 @@ _Sist oppdatert 29.12.2026 kl. 02:50. Viser de siste 14 dagene (324 saker). ★ 
 
 ## Alt nytt, dag for dag
 
+
+### Tirsdag 29. desember
+
+- [Opptak av webinar om UDs profesjonsprogram for aspiranter og admiranter](https://www.regjeringen.no/no/aktuelt/opptak-av-webinar-om-uds-profesjonsprogram-for-aspiranter-og-admiranter/id3198591/) — Regjeringen
+- [Detaljhandelen opp i november](https://www.ssb.no/varehandel-og-tjenesteyting/varehandel/statistikk/varehandelsindeksen/artikler/detaljhandelen-opp-i-november) — SSB
+- [Regjeringen innfører strengere regulering av solarium](https://www.regjeringen.no/no/aktuelt/regjeringen-innforer-strengere-regulering-av-solarium/id3198558/) — Regjeringen
 
 ### Mandag 28. desember
 
@@ -365,22 +371,6 @@ _Sist oppdatert 29.12.2026 kl. 02:50. Viser de siste 14 dagene (324 saker). ★ 
 - [Statement from Minister Eide on conversation with Foreign Minister Yair Lapid](https://www.regjeringen.no/no/aktuelt/statement-from-minister-eide-on-conversation-with-foreign-minister-yair-lapid/id3197316/) — Regjeringen
 - [Norge gir 800 millioner kroner til høyere utdanning og forskning i Afrika](https://www.regjeringen.no/no/aktuelt/norge-gir-800-millioner-kroner-til-hoyere-utdanning-og-forskning-i-afrika/id3197274/) — Regjeringen
 - [Eksperter leverer sin utredning om kompensasjon for merarbeid](https://www.regjeringen.no/no/aktuelt/eksperter-leverer-sin-utredning-om-kompensasjon-for-merarbeid/id3197263/) — Regjeringen · _Arbeid og trygd_
-- [Høring - Forslag om endringer i havenergilova - kraftforsyningssikkerhet- og beredskap](https://www.regjeringen.no/no/dokumenter/horing-forslag-om-endringer-i-havenergilova-kraftforsyningssikkerhet-og-beredskap/id3197111/) — Regjeringen · Høring · _Energi og strøm_
-- [Redningsmann Adrian Willyson Brask hedres for sin tapperhet til sjøs](https://www.regjeringen.no/no/aktuelt/redningsmann-adrian-willyson-brask-hedres-for-sin-tapperhet-til-sjos/id3197223/) — Regjeringen
-- [Norge gir 200 millioner kroner for å styrke atomsikkerheten i Ukraina](https://www.regjeringen.no/no/aktuelt/norge-gir-200-millioner-kroner-for-a-styrke-atomsikkerheten-i-ukraina/id3197212/) — Regjeringen · _Energi og strøm_
-- [Høring av rapporten Med andre ord Videreutvikling av Nasjonalt kvalifikasjonsrammeverk for livslang læring](https://www.regjeringen.no/no/dokumenter/med-andre-ord-videreutvikling-av-nasjonalt-kvalifikasjonsrammeverk-for-livslang-laring/id3196018/) — Regjeringen · Høring
-- [Regjeringen utvider påmeldingsfristen for Norgespris](https://www.regjeringen.no/no/aktuelt/regjeringen-utvider-pameldingsfristen-for-norgespris/id3197219/) — Regjeringen
-- [Høyring: Forslag til endringar for fagskular, høgskular og universitet i Nasjonalt kvalifikasjonsrammeverk](https://www.regjeringen.no/no/aktuelt/hoyring-forslag-til-endringar-for-fagskular-hogskular-og-universitet-i-nasjonalt-kvalifikasjonsrammeverk/id3197195/) — Regjeringen
-- [Næringstilhørighet påvirker deltakelse i videreutdanning](https://www.ssb.no/utdanning/voksenopplaering/statistikk/formell-videreutdanning/artikler/naeringstilhorighet-pavirker-deltakelse-i-videreutdanning) — SSB
-- [Nok et høyt handelsoverskudd](https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer/artikler/nok-et-hoyt-handelsoverskudd) — SSB · _Energi og strøm_
-- [Døde](https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode) — SSB
-- [Elektrisitet](https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet) — SSB · _Energi og strøm_
-- [Byggekostnadsindeks for røyrleggjararbeid i kontor- og forretningsbygg](https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-royrleggjararbeid-i-kontor-og-forretningsbygg) — SSB
-- [Kollektivtransport](https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/kollektivtransport) — SSB
-- [Jernbanetransport](https://www.ssb.no/transport-og-reiseliv/landtransport/statistikk/jernbanetransport) — SSB
-- [Utenrikshandel med varer](https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer) — SSB
-- [Etterlyser konkrete lovendringer](https://news.google.com/rss/articles/CBMia0FVX3lxTFA1TWVBRUJDYi04b3Z0WkllbWlMTFVoZmktZVlueTRlR2FXbWhZS0JyZ3Zpckg2aTdLbHFqV05fUjd0THRQZ0Y3ZWVLV1kzS0tnSFNQMy11c1RVQmFSblN4NHVoMTRsbkkwVjdz?oc=5) — FrP
-- [Vi må forsterke IT-sikkerhetssystemene våre – lanserer veikart for overgang til kvantesikker kryptografi](https://www.regjeringen.no/no/aktuelt/vi-ma-forsterke-it-sikkerhetssystemene-vare-lanserer-veikart-for-overgang-til-kvantesikker-kryptografi/id3197178/) — Regjeringen
 
 ## Status for kildene
 
