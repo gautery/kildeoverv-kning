@@ -1,7 +1,21 @@
 {
- "oppdatert": "2026-12-29T17:56:47Z",
+ "oppdatert": "2026-12-30T06:13:10Z",
  "utvalgt": [],
  "saker": [
+  {
+   "id": "d1bd60ad543d4b72",
+   "tittel": "Nå kan du stå på flere fastlege-ventelister samtidig",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/na-kan-du-sta-pa-flere-fastlege-ventelister-samtidig2/id3198611/",
+   "ingress": "Fremover blir det mulig å stå på venteliste hos opptil fem fastleger samtidig, om du har behov for å bytte. – Et nytt grep i arbeidet med å sikre alle innbyggere en fastlege, sier helse- og omsorgsminister Jan Christian Vestre.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-30T06:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-30T06:13:10Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
   {
    "id": "991873b1afded086",
    "tittel": "Fleire får rett til erstatning dersom dei skadar seg på jobb",
@@ -20622,18 +20636,6 @@
  ],
  "kalender": [
   {
-   "dato": "2026-12-30",
-   "tittel": "Eksport av laks, Tall for uke 52 2026",
-   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
-   "temaer": []
-  },
-  {
-   "dato": "2027-01-06",
-   "tittel": "Eksport av laks, Tall for uke 53 2026",
-   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
-   "temaer": []
-  },
-  {
    "dato": "2027-01-06",
    "tittel": "Digitalisering og IKT i offentlig sektor, Tall for 2026",
    "lenke": "https://www.ssb.no/teknologi-og-innovasjon/informasjons-og-kommunikasjonsteknologi-ikt/statistikk/digitalisering-og-ikt-i-offentlig-sektor",
@@ -20741,12 +20743,6 @@
   },
   {
    "dato": "2027-01-13",
-   "tittel": "Eksport av laks, Tall for uke 1 2027",
-   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
-   "temaer": []
-  },
-  {
-   "dato": "2027-01-13",
    "tittel": "Byggekostnadsindeks for røyrleggjararbeid i kontor- og forretningsbygg, Tall for desember 2026",
    "lenke": "https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-royrleggjararbeid-i-kontor-og-forretningsbygg",
    "temaer": []
@@ -20836,12 +20832,6 @@
    "temaer": [
     "Velferd og privatisering"
    ]
-  },
-  {
-   "dato": "2027-01-20",
-   "tittel": "Eksport av laks, Tall for uke 2 2027",
-   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
-   "temaer": []
   },
   {
    "dato": "2027-01-20",
@@ -20955,12 +20945,6 @@
   },
   {
    "dato": "2027-01-27",
-   "tittel": "Eksport av laks, Tall for uke 3 2027",
-   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
-   "temaer": []
-  },
-  {
-   "dato": "2027-01-27",
    "tittel": "Administrative inndelingar, Tall for 2027",
    "lenke": "https://www.ssb.no/befolkning/regioner/statistikk/regionale-inndelingar",
    "temaer": []
@@ -21000,6 +20984,32 @@
    "tittel": "Eiendomsomsetning, Tall for 4. kvartal 2026",
    "lenke": "https://www.ssb.no/bygg-bolig-og-eiendom/eiendom/statistikk/eiendomsomsetning",
    "temaer": []
+  },
+  {
+   "dato": "2027-01-29",
+   "tittel": "Varehandelsindeksen, Tall for desember 2026",
+   "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/varehandel/statistikk/varehandelsindeksen",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-29",
+   "tittel": "Renter i banker og kredittforetak, Tall for desember 2026",
+   "lenke": "https://www.ssb.no/bank-og-finansmarked/finansinstitusjoner-og-andre-finansielle-foretak/statistikk/renter-i-banker-og-kredittforetak",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-29",
+   "tittel": "Areal av land og ferskvatn, Tall for 2027",
+   "lenke": "https://www.ssb.no/natur-og-miljo/areal/statistikk/areal-av-land-og-ferskvatn",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-29",
+   "tittel": "Skatt for selskap, Tall for 2025",
+   "lenke": "https://www.ssb.no/virksomheter-foretak-og-regnskap/skatt-for-naeringsvirksomhet/statistikk/skatt-for-selskaper",
+   "temaer": [
+    "Skatt"
+   ]
   }
  ],
  "status": [

@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 29.12.2026 kl. 18:57. Viser de siste 14 dagene (291 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 30.12.2026 kl. 07:13. Viser de siste 14 dagene (284 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -23,9 +23,14 @@ _Sist oppdatert 29.12.2026 kl. 18:57. Viser de siste 14 dagene (291 saker). ★ 
 - **21.01** – [Grunnlag for arbeidsgiveravgift, Tall for desember 2026](https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/grunnlag-for-arbeidsgiveravgift) · _Skatt_
 - **22.01** – [Prisindeks for utleie av næringseiendom, Tall for 2025](https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-utleie-av-naeringseiendom) · _Bolig_
 - **26.01** – [Antall arbeidsforhold og lønn, Tall for desember 2026](https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/antall-arbeidsforhold-og-lonn) · _Arbeid og trygd_
+- **29.01** – [Skatt for selskap, Tall for 2025](https://www.ssb.no/virksomheter-foretak-og-regnskap/skatt-for-naeringsvirksomhet/statistikk/skatt-for-selskaper) · _Skatt_
 
 ## Alt nytt, dag for dag
 
+
+### Onsdag 30. desember
+
+- [Nå kan du stå på flere fastlege-ventelister samtidig](https://www.regjeringen.no/no/aktuelt/na-kan-du-sta-pa-flere-fastlege-ventelister-samtidig2/id3198611/) — Regjeringen
 
 ### Tirsdag 29. desember
 
@@ -339,17 +344,6 @@ _Sist oppdatert 29.12.2026 kl. 18:57. Viser de siste 14 dagene (291 saker). ★ 
 - [Energibruk i transport: målsetninger, utvikling og ladebehov](https://www.ssb.no/transport-og-reiseliv/landtransport/artikler/energibruk-i-transport-malsetninger-utvikling-og-ladebehov) — SSB · _Energi og strøm_
 - [Aktivitet i sentrumssoner](https://www.ssb.no/natur-og-miljo/areal/statistikk/aktivitet-i-sentrumssoner) — SSB
 - [Vil undersøke korrupsjonsrisikoen i offentlege anskaffingar](https://www.regjeringen.no/no/aktuelt/vil-undersoke-korrupsjonsrisikoen-i-offentlege-anskaffingar/id3197484/) — Regjeringen
-- [Regjeringen gir 103 millioner kroner til syv forskningsprosjekter om kvinnehelse](https://www.regjeringen.no/no/aktuelt/regjeringen-gir-103-millioner-kroner-til-syv-forskningsprosjekter-om-kvinnehelse/id3196592/) — Regjeringen
-- [Regjeringen gir 103 millioner kroner til sju forskningsprosjekter om kvinnehelse](https://www.regjeringen.no/no/aktuelt/regjeringen-gir-103-millioner-kroner-til-sju-forskningsprosjekter-om-kvinnehelse/id3196592/) — Regjeringen
-- [Dokument 8:82 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-082s/) — Stortinget – representantforslag
-- [Dokument 8:81 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-081s/) — Stortinget – representantforslag
-- [Dokument 8:85 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-085s/) — Stortinget – representantforslag
-- [Dokument 8:84 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-084s/) — Stortinget – representantforslag
-- [Dokument 8:83 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-083s/) — Stortinget – representantforslag
-
-### Tirsdag 15. desember
-
-- [G20-toppmøtet: Viktig for å fremme norske interesser](https://www.regjeringen.no/no/aktuelt/g20-toppmotet-viktig-for-a-fremme-norske-interesser/id3197471/) — Regjeringen · _Energi og strøm_
 
 ## Status for kildene
 
