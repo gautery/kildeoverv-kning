@@ -1,5 +1,47 @@
 [
  {
+  "id": "929e8ca25e21d827",
+  "tittel": "Desentralisert ordning for tilskudd til kulturarenaer",
+  "lenke": "https://www.regjeringen.no/no/dep/kud/tilskudd/desentralisert-ordning-for-tilskudd-til-kulturarenaer/id86016/",
+  "ingress": "Tilskuddsordningen \"Desentralisert ordning for tilskudd til kulturarenaer\" forvaltes av fylkeskommunene. Tilskuddene er finansiert av spillemidler til kulturformål.",
+  "kilde": "Regjeringen",
+  "kategori": "Regjering",
+  "type": "Nyhet",
+  "dato": "2026-12-30T09:52:59Z",
+  "viktig": false,
+  "funnet": "2026-12-30T14:16:41Z",
+  "temaer": [],
+  "spor": "lopende"
+ },
+ {
+  "id": "cfefe07a6170e301",
+  "tittel": "Valutatransaksjonar i januar 2027",
+  "lenke": "https://www.norges-bank.no/aktuelt/nyheter/Pressemeldinger/2026/2026-12-30-valuta/",
+  "ingress": "Noregs Bank gjennomfører valutatransaksjonar på vegner av staten og for å finansiere Noregs Banks overføring av utbyte til staten. I januar 2027 vil Noregs Bank netto selje valuta tilsvarande 324 millionar kroner kvar dag til desse formåla. Nettobeløpet kjem frå at Noregs Bank har behov for å selje …",
+  "kilde": "Norges Bank – pressemeldinger",
+  "kategori": "Norges Bank",
+  "type": "",
+  "dato": "2026-12-30T09:00:00Z",
+  "viktig": false,
+  "funnet": "2026-12-30T14:16:41Z",
+  "temaer": [],
+  "spor": "tall"
+ },
+ {
+  "id": "0293b74f566efe08",
+  "tittel": "Lovfester generell bevæpning av politiet",
+  "lenke": "https://www.regjeringen.no/no/aktuelt/lovfester-generell-bevapning-av-politiet/id3198626/",
+  "ingress": "Etter forslag fra Ap-regjeringen lovfestes nå ordningen om generell bevæpning av politiet fra nyttår. Endringen gjør politiet i bedre stand til å respondere raskere på alvorlig og uventede hendelser. Politiet skal fortsatt kunne utføre oppdrag ubevæpnet.",
+  "kilde": "Regjeringen",
+  "kategori": "Regjering",
+  "type": "Nyhet",
+  "dato": "2026-12-30T07:43:16Z",
+  "viktig": false,
+  "funnet": "2026-12-30T14:16:41Z",
+  "temaer": [],
+  "spor": "lopende"
+ },
+ {
   "id": "d1bd60ad543d4b72",
   "tittel": "Nå kan du stå på flere fastlege-ventelister samtidig",
   "lenke": "https://www.regjeringen.no/no/aktuelt/na-kan-du-sta-pa-flere-fastlege-ventelister-samtidig2/id3198611/",

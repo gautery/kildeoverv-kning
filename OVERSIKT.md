@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 30.12.2026 kl. 07:13. Viser de siste 14 dagene (284 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 30.12.2026 kl. 15:17. Viser de siste 14 dagene (260 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -9,7 +9,6 @@ _Sist oppdatert 30.12.2026 kl. 07:13. Viser de siste 14 dagene (284 saker). ★ 
 - **[Prop. 44 LS (2026–2027) - Endringer i verdipapirsentralloven og verdipapirhandelloven (gjennomføring av endringer i verdipapirsentralforordningen) og samtykke til godkjenning av EØS-komiteens beslutninger nr. 341/2026 og nr. 312/2026](https://www.regjeringen.no/no/dokumenter/prop.-44-ls-20262027/id3197672/)** – Proposisjon, 18.12
 - **[Prop. 43 S (2026–2027) - Samtykke til inngåelse av avtale om elektronisk handel fremforhandlet i Verdens handelsorganisasjon (WTO) av 28. mars 2026](https://www.regjeringen.no/no/dokumenter/prop.-43-s-20262027/id3197657/)** – Proposisjon, 18.12
 - **[Prop. 41 L (2026–2027) - Endringer i folketrygdloven (lovvalg og medlemskap i folketrygden for lokalt ansatte ved norske utenriksstasjoner)](https://www.regjeringen.no/no/dokumenter/prop.-41-l-20262027/id3197545/)** – Proposisjon, 18.12
-- **[NOU 2026: 16 - En mer treffsikker bostøtte](https://www.regjeringen.no/no/dokumenter/nou-2026-16/id3197323/)** – NOU, 16.12
 
 ## Kommer fra SSB (relevant for temaene dine)
 
@@ -30,6 +29,9 @@ _Sist oppdatert 30.12.2026 kl. 07:13. Viser de siste 14 dagene (284 saker). ★ 
 
 ### Onsdag 30. desember
 
+- [Desentralisert ordning for tilskudd til kulturarenaer](https://www.regjeringen.no/no/dep/kud/tilskudd/desentralisert-ordning-for-tilskudd-til-kulturarenaer/id86016/) — Regjeringen
+- [Valutatransaksjonar i januar 2027](https://www.norges-bank.no/aktuelt/nyheter/Pressemeldinger/2026/2026-12-30-valuta/) — Norges Bank – pressemeldinger
+- [Lovfester generell bevæpning av politiet](https://www.regjeringen.no/no/aktuelt/lovfester-generell-bevapning-av-politiet/id3198626/) — Regjeringen
 - [Nå kan du stå på flere fastlege-ventelister samtidig](https://www.regjeringen.no/no/aktuelt/na-kan-du-sta-pa-flere-fastlege-ventelister-samtidig2/id3198611/) — Regjeringen
 
 ### Tirsdag 29. desember
@@ -317,33 +319,6 @@ _Sist oppdatert 30.12.2026 kl. 07:13. Viser de siste 14 dagene (284 saker). ★ 
 - [Oppfølging av Sparebankutvalget: Regjeringen vil bevare sparebanktradisjonen](https://www.regjeringen.no/no/aktuelt/regjeringen-vil-bevare-sparebanktradisjonen/id3197588/) — Regjeringen · _EU og EØS_
 - [Digitaliseringen av politiet er på overtid](https://www.regjeringen.no/no/aktuelt/digitaliseringen-av-politiet-er-pa-overtid/id3197698/) — Regjeringen
 - [Pressetilgjengelighet: Finansministeren vil redegjøre for det videre arbeidet med oppfølgingen av Sparebankutvalgets utredning](https://www.regjeringen.no/no/aktuelt/finansministeren-vil-redegjore-for-det-videre-arbeidet-med-oppfolgingen-av-sparebankutvalgets-utredning/id3197569/) — Regjeringen
-- [Rekordstor auke i fangvekstar](https://www.regjeringen.no/no/aktuelt/rekordstor-auke-i-fangvekstar/id3196634/) — Regjeringen
-- [Finanstilsynet advarer mot tjenester fra Christiania Bank og Kreditkasse ASA](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/finanstilsynet-advarer-mot-tjenester-fra-christiania-bank-og-kreditkasse-asa/) — Finanstilsynet
-- [Vil sette tak på stønader for å få flere i jobb](https://hoyre.no/2026/12/16/vil-sette-tak-pa-stonader-for-a-fa-flere-i-jobb/) — Høyre · _Velferd og privatisering_
-- [ESMA advarer mot å bruke kryptotilbydere uten tillatelse](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/esma-advarer-mot-a-bruke-kryptotilbydere-uten-tillatelse/) — Finanstilsynet · _EU og EØS_
-- [Forslag til endring av forskrift om sikring av havner og forskrift om sikring av havneanlegg – høring](https://www.regjeringen.no/no/dokumenter/forslag-til-endring-av-forskrift-om-sikring-av-havner-og-forskrift-om-sikring-av-havneanlegg-horing/id3196565/) — Regjeringen · Dokument
-- [Regjeringen foreslår ny lov om investeringskontroll](https://www.regjeringen.no/no/aktuelt/regjeringen-foreslar-ny-lov-om-investeringskontroll/id3197559/) — Regjeringen
-- [Høring av lov om kontroll med utenlandske investeringer](https://www.regjeringen.no/no/dokumenter/horing-av-lov-om-kontroll-med-utenlandske-investeringer/id3197313/) — Regjeringen · Høring
-- [Høring – NOU 2026: 16 En mer treffsikker bostøtte](https://www.regjeringen.no/no/dokumenter/horing-nou-bostotte/id3197264/) — Regjeringen · Høring · _Bolig_
-- [Fiskeri- og havministeren deler ut Ingrid Espelid Hovigs Matkulturpris 2026](https://www.regjeringen.no/no/aktuelt/fiskeri-og-havminister-marianne-sivertsen-nass-deler-ut-ingrid-espelid-hovigs-matkulturpris-2026/id3197490/) — Regjeringen
-- [Kontaktinformasjon til herværende utenlandske ambassader](https://www.regjeringen.no/no/dep/ud/dep/diplomatiske-forbindelser-og-protokoll/kontaktinformasjon-til-hervarende-utenlandske-ambassader/id2992382/) — Regjeringen
-- [Kontaktinformasjon til alle utenlandske ambassader](https://www.regjeringen.no/no/dep/ud/dep/diplomatiske-forbindelser-og-protokoll/kontaktinformasjon-til-alle-utenlandske-ambassader/id2992381/) — Regjeringen
-- ★ [NOU 2026: 16 - En mer treffsikker bostøtte](https://www.regjeringen.no/no/dokumenter/nou-2026-16/id3197323/) — Regjeringen · NOU · _Ulikhet og fordeling, Bolig_
-- [Utval foreslår ei meir treffsikker bustøtte](https://www.regjeringen.no/no/aktuelt/utval-foreslar-ei-meir-treffsikker-bustotte/id3197443/) — Regjeringen · _Arbeid og trygd_
-- [Ny barneomsorgsattest skal gi bedre beskyttelse av barn og unge](https://www.regjeringen.no/no/aktuelt/ny-barneomsorgsattest-skal-gi-bedre-beskyttelse-av-barn-og-unge/id3197497/) — Regjeringen
-- [Forenkler og moderniserer byggereglene](https://www.regjeringen.no/no/aktuelt/forenkler-og-moderniserer-byggereglene/id3197425/) — Regjeringen · _Bolig_
-- [Høring – Utvidelse av innholdet i barneomsorgsattesten etter politiregisterloven § 39 og politiattester etter helse- og omsorgstjenesteloven § 5-4 m.m.](https://www.regjeringen.no/no/dokumenter/horing-utvidelse-av-innholdet-i-barneomsorgsattesten-etter-politiregisterloven-39-og-politiattester-etter-helse-og-omsorgstjenesteloven-5-4-m.m/id3197485/) — Regjeringen · Høring
-- [Regjeringen mottok BPA-innstilling fra ekspertutvalg](https://www.regjeringen.no/no/aktuelt/regjeringen-mottok-bpa-innstilling-fra-ekspertutvalg/id3197488/) — Regjeringen
-- [BPA – et likestillingsverktøy](https://www.regjeringen.no/no/dokumenter/bpa/id3197224/) — Regjeringen · Dokument
-- [BPA-ekspertutvalet overleverte sin rapport](https://www.regjeringen.no/no/aktuelt/bpa-ekspertutvalet-overleverte-sin-rapport/id3196021/) — Regjeringen
-- [Nå innføres kjønnsnøytrale kvoter i høyere utdanning](https://www.regjeringen.no/no/aktuelt/na-innfores-kjonnsnoytrale-kvoter-i-hoyere-utdanning/id3197437/) — Regjeringen
-- [Ukrainske flyktninger i jobb etter endt introduksjonsprogram: Halvparten jobber fulltid](https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/arbeidsmarkedsstatus-for-ukrainske-flyktninger-etter-endt-introduksjonsprogram) — SSB · _Arbeid og trygd_
-- [Stadig økende bruk av ulike kulturtilbud i 2025](https://www.ssb.no/kultur-og-fritid/kultur/artikler/stadig-okende-bruk-av-ulike-kulturtilbud-i-2025) — SSB
-- [MALT. Teknisk dokumentasjon](https://www.ssb.no/offentlig-sektor/offentlig-forvaltning/artikler/malt.teknisk-dokumentasjon) — SSB
-- [Et nytt rammeverk for strukturell analyse av kointegrerte systemer med en anvendelse på inflasjonsdynamikk](https://www.ssb.no/priser-og-prisindekser/konsumpriser/artikler/et-nytt-rammeverk-for-strukturell-analyse-av-kointegrerte-systemer-med-en-anvendelse-pa-inflasjonsdynamikk) — SSB
-- [Energibruk i transport: målsetninger, utvikling og ladebehov](https://www.ssb.no/transport-og-reiseliv/landtransport/artikler/energibruk-i-transport-malsetninger-utvikling-og-ladebehov) — SSB · _Energi og strøm_
-- [Aktivitet i sentrumssoner](https://www.ssb.no/natur-og-miljo/areal/statistikk/aktivitet-i-sentrumssoner) — SSB
-- [Vil undersøke korrupsjonsrisikoen i offentlege anskaffingar](https://www.regjeringen.no/no/aktuelt/vil-undersoke-korrupsjonsrisikoen-i-offentlege-anskaffingar/id3197484/) — Regjeringen
 
 ## Status for kildene
 

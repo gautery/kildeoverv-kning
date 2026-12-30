@@ -1,7 +1,49 @@
 {
- "oppdatert": "2026-12-30T06:13:10Z",
+ "oppdatert": "2026-12-30T14:16:41Z",
  "utvalgt": [],
  "saker": [
+  {
+   "id": "929e8ca25e21d827",
+   "tittel": "Desentralisert ordning for tilskudd til kulturarenaer",
+   "lenke": "https://www.regjeringen.no/no/dep/kud/tilskudd/desentralisert-ordning-for-tilskudd-til-kulturarenaer/id86016/",
+   "ingress": "Tilskuddsordningen \"Desentralisert ordning for tilskudd til kulturarenaer\" forvaltes av fylkeskommunene. Tilskuddene er finansiert av spillemidler til kulturformål.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-30T09:52:59Z",
+   "viktig": false,
+   "funnet": "2026-12-30T14:16:41Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "cfefe07a6170e301",
+   "tittel": "Valutatransaksjonar i januar 2027",
+   "lenke": "https://www.norges-bank.no/aktuelt/nyheter/Pressemeldinger/2026/2026-12-30-valuta/",
+   "ingress": "Noregs Bank gjennomfører valutatransaksjonar på vegner av staten og for å finansiere Noregs Banks overføring av utbyte til staten. I januar 2027 vil Noregs Bank netto selje valuta tilsvarande 324 millionar kroner kvar dag til desse formåla. Nettobeløpet kjem frå at Noregs Bank har behov for å selje …",
+   "kilde": "Norges Bank – pressemeldinger",
+   "kategori": "Norges Bank",
+   "type": "",
+   "dato": "2026-12-30T09:00:00Z",
+   "viktig": false,
+   "funnet": "2026-12-30T14:16:41Z",
+   "temaer": [],
+   "spor": "tall"
+  },
+  {
+   "id": "0293b74f566efe08",
+   "tittel": "Lovfester generell bevæpning av politiet",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/lovfester-generell-bevapning-av-politiet/id3198626/",
+   "ingress": "Etter forslag fra Ap-regjeringen lovfestes nå ordningen om generell bevæpning av politiet fra nyttår. Endringen gjør politiet i bedre stand til å respondere raskere på alvorlig og uventede hendelser. Politiet skal fortsatt kunne utføre oppdrag ubevæpnet.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-30T07:43:16Z",
+   "viktig": false,
+   "funnet": "2026-12-30T14:16:41Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
   {
    "id": "d1bd60ad543d4b72",
    "tittel": "Nå kan du stå på flere fastlege-ventelister samtidig",
@@ -20637,6 +20679,12 @@
  "kalender": [
   {
    "dato": "2027-01-06",
+   "tittel": "Eksport av laks, Tall for uke 53 2026",
+   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-06",
    "tittel": "Digitalisering og IKT i offentlig sektor, Tall for 2026",
    "lenke": "https://www.ssb.no/teknologi-og-innovasjon/informasjons-og-kommunikasjonsteknologi-ikt/statistikk/digitalisering-og-ikt-i-offentlig-sektor",
    "temaer": [
@@ -20743,6 +20791,12 @@
   },
   {
    "dato": "2027-01-13",
+   "tittel": "Eksport av laks, Tall for uke 1 2027",
+   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-13",
    "tittel": "Byggekostnadsindeks for røyrleggjararbeid i kontor- og forretningsbygg, Tall for desember 2026",
    "lenke": "https://www.ssb.no/priser-og-prisindekser/byggekostnadsindekser/statistikk/byggjekostnadsindeks-for-royrleggjararbeid-i-kontor-og-forretningsbygg",
    "temaer": []
@@ -20832,6 +20886,12 @@
    "temaer": [
     "Velferd og privatisering"
    ]
+  },
+  {
+   "dato": "2027-01-20",
+   "tittel": "Eksport av laks, Tall for uke 2 2027",
+   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
+   "temaer": []
   },
   {
    "dato": "2027-01-20",
@@ -20941,6 +21001,12 @@
    "dato": "2027-01-26",
    "tittel": "Byggeareal, Tall for 2026",
    "lenke": "https://www.ssb.no/bygg-bolig-og-eiendom/bygg-og-anlegg/statistikk/byggeareal",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-27",
+   "tittel": "Eksport av laks, Tall for uke 3 2027",
+   "lenke": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks",
    "temaer": []
   },
   {
