@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 31.12.2026 kl. 02:42. Viser de siste 14 dagene (250 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 31.12.2026 kl. 10:22. Viser de siste 14 dagene (229 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -26,6 +26,10 @@ _Sist oppdatert 31.12.2026 kl. 02:42. Viser de siste 14 dagene (250 saker). ★ 
 
 ## Alt nytt, dag for dag
 
+
+### Torsdag 31. desember
+
+- [Uføre slipper å betale egenandel for legemidler på blå resept](https://www.regjeringen.no/no/aktuelt/ufore-slipper-a-betale-egenandel-for-legemidler-pa-bla-resept/id3198630/) — Regjeringen · _Offentlige finanser, Arbeid og trygd, Velferd og privatisering_
 
 ### Onsdag 30. desember
 
@@ -284,28 +288,6 @@ _Sist oppdatert 31.12.2026 kl. 02:42. Viser de siste 14 dagene (250 saker). ★ 
 - [Regjeringen legger frem Demensplan 2035](https://www.regjeringen.no/no/aktuelt/regjeringen-legger-frem-demensplan-2035/id3197686/) — Regjeringen
 - [Europakommisjonen har vedteke ei ny gruppeunntaksforordning om offentleg støtte (GBER)](https://www.regjeringen.no/no/aktuelt/europakommisjonen-har-vedteke-ei-ny-gruppeunntaksforordning-om-offentleg-stotte-gber/id3197719/) — Regjeringen · _EU og EØS_
 - [Endringer i lover og regler fra 1. januar 2027 fra Forsvarsdepartementet](https://www.regjeringen.no/no/aktuelt/endringer-i-lover-og-regler-fra-forsvarsdepartementet-1.-januar-2027-fra/id3197715/) — Regjeringen
-- [For noen er jula den mest utrygge tiden hjemme](https://hoyre.no/2026/12/17/for-noen-er-jula-den-mest-utrygge-tiden-hjemme/) — Høyre
-- [Møt våre medarbeidarar](https://www.regjeringen.no/no/dep/hod/jobb-i-hod/mot-vare-medarbeidarar/id2411878/) — Regjeringen
-- [Ola Krogh Halvorsen](https://www.regjeringen.no/no/dep/hod/jobb-i-hod/ansatteintervju/ola-krogh-halvorsen/id3082452/) — Regjeringen
-- [Høring - Forslag til endringer i karanteneloven](https://www.regjeringen.no/no/dokumenter/forslag-til-endringer-i-karanteneloven/id3195313/) — Regjeringen · Høring
-- [Utviklingsavtaler for universiteter og høyskoler](https://www.regjeringen.no/no/dokumenter/utviklingsavtaler-fra-mars-2023/id2964165/) — Regjeringen · Dokument
-- [Fiskeri- og havministeren har konsultasjoner med Sametinget](https://www.regjeringen.no/no/aktuelt/konsultasjoner-sametinget/id3197652/) — Regjeringen
-- [Styringsrenten holdes uendret på 4,5 prosent](https://www.norges-bank.no/aktuelt/nyheter/Pressemeldinger/2026/2026-12-17-rente/) — Norges Bank – pressemeldinger
-- [Pengepolitisk rapport 4/2026](https://www.norges-bank.no/aktuelt/publikasjoner/Pengepolitisk-rapport/2026/ppr-42026/) — Norges Bank – Pengepolitisk rapport
-- [Nettrapport PPR 4/2026](https://www.norges-bank.no/aktuelt/publikasjoner/Pengepolitisk-rapport/2026/ppr-42026/nettrapport-ppr-42026/) — Norges Bank – Pengepolitisk rapport
-- [Stadig færre førsteklassingar får si eiga digitale eining](https://www.regjeringen.no/no/aktuelt/stadig-farre-forsteklassingar-far-si-eiga-digitale-eining/id3197499/) — Regjeringen
-- [Lønnsgapet mellom kvinner og menn](https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/lonnsgapet-mellom-kvinner-og-menn) — SSB · _Arbeid og trygd_
-- [Mellomframskriving av tilbud av og etterspørsel etter utdanning mot 2050](https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/mellomframskriving-av-tilbud-av-og-ettersporsel-etter-utdanning-mot-2050) — SSB
-- [Modell for beregning av boligformue](https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/artikler/modell-for-beregning-av-boligformue2026) — SSB · _Ulikhet og fordeling, Bolig_
-- [Slik beregnes markedsverdien på boligen din](https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/artikler/slik-beregnes-markedsverdien-pa-boligen-din) — SSB · _Bolig_
-- [Pensjonsytelser i framtiden](https://www.ssb.no/sosiale-forhold-og-kriminalitet/trygd-og-stonad/artikler/pensjonsytelser-i-framtiden) — SSB · _Arbeid og trygd_
-- [Skatterekneskap](https://www.ssb.no/offentlig-sektor/skatteregnskap/statistikk/skatterekneskap) — SSB · _Skatt_
-- [Forskerpersonale](https://www.ssb.no/teknologi-og-innovasjon/forskning-og-innovasjon-i-naeringslivet/statistikk/forskerpersonale) — SSB
-- [Kostnadsindeks for innenriks sjøfart](https://www.ssb.no/transport-og-reiseliv/sjotransport/statistikk/kostnadsindeks-for-innenriks-sjofart) — SSB
-- [Elevar i grunnskolen](https://www.ssb.no/utdanning/grunnskoler/statistikk/elevar-i-grunnskolen) — SSB
-- [Ny tilskuddsordning for økt produksjonskapasitet i norsk forsvarsindustri](https://www.regjeringen.no/no/aktuelt/ny-tilskuddsordning-for-okt-produksjonskapasitet-i-norsk-forsvarsindustri/id3197643/) — Regjeringen
-- [150 millionar kroner til forsking på inkludering av barn og unge](https://www.regjeringen.no/no/aktuelt/150-millionar-kroner-til-forsking-pa-inkludering-av-barn-og-unge/id3197607/) — Regjeringen
-- [Regjeringen styrker arbeidet med sensitive teknologier og forskningssikkerhet](https://www.regjeringen.no/no/aktuelt/regjeringen-styrker-arbeidet-med-sensitive-teknologier-og-forskningssikkerhet/id3197618/) — Regjeringen
 
 ## Status for kildene
 
