@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 30.12.2026 kl. 21:47. Viser de siste 14 dagene (252 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 31.12.2026 kl. 02:42. Viser de siste 14 dagene (250 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -306,8 +306,6 @@ _Sist oppdatert 30.12.2026 kl. 21:47. Viser de siste 14 dagene (252 saker). ★ 
 - [Ny tilskuddsordning for økt produksjonskapasitet i norsk forsvarsindustri](https://www.regjeringen.no/no/aktuelt/ny-tilskuddsordning-for-okt-produksjonskapasitet-i-norsk-forsvarsindustri/id3197643/) — Regjeringen
 - [150 millionar kroner til forsking på inkludering av barn og unge](https://www.regjeringen.no/no/aktuelt/150-millionar-kroner-til-forsking-pa-inkludering-av-barn-og-unge/id3197607/) — Regjeringen
 - [Regjeringen styrker arbeidet med sensitive teknologier og forskningssikkerhet](https://www.regjeringen.no/no/aktuelt/regjeringen-styrker-arbeidet-med-sensitive-teknologier-og-forskningssikkerhet/id3197618/) — Regjeringen
-- [Representantforslag om å gi alle husholdninger i områder med dyr strøm Norgespris automatisk uten å måtte søke](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-087s/) — Stortinget – representantforslag · Dokument 8:87 S · _Energi og strøm_
-- [Representantforslag om å frita husholdningene fra nettleie](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-086s/) — Stortinget – representantforslag · Dokument 8:86 S · _Energi og strøm_
 
 ## Status for kildene
 
