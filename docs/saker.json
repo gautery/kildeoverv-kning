@@ -1,7 +1,35 @@
 {
- "oppdatert": "2026-12-31T09:21:51Z",
+ "oppdatert": "2026-12-31T17:52:14Z",
  "utvalgt": [],
  "saker": [
+  {
+   "id": "7112a16c04522957",
+   "tittel": "Norge overtar lederskapet i OSSE i 2027",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/norge-overtar-lederskapet-i-osse-i-2027/id3198642/",
+   "ingress": "De 57 deltakerstatene i Organisasjonen for sikkerhet og samarbeid i Europa (OSSE) ble i dag enige om at Norge skal lede organisasjonen i 2027.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-31T16:04:59Z",
+   "viktig": false,
+   "funnet": "2026-12-31T17:52:14Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
+  {
+   "id": "56c9705bd5cab410",
+   "tittel": "Stadig flere ukrainere i jobb – kommunene i nord leder an",
+   "lenke": "https://www.regjeringen.no/no/aktuelt/stadig-flere-ukrainere-i-jobb-kommunene-i-nord-leder-an/id3198647/",
+   "ingress": "Nesten halvparten av ukrainerne som har kommet til Norge er i arbeid. Nye tall fra SSB viser at om lag 26 200 ukrainere mellom 20 og 66 år var i jobb i oktober 2026. Det er 5 600 flere enn samme måned i fjor.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-31T14:00:22Z",
+   "viktig": false,
+   "funnet": "2026-12-31T17:52:14Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
   {
    "id": "d820fc00d7ce49da",
    "tittel": "Uføre slipper å betale egenandel for legemidler på blå resept",

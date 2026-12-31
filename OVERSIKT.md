@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 31.12.2026 kl. 10:22. Viser de siste 14 dagene (229 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 31.12.2026 kl. 18:52. Viser de siste 14 dagene (204 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -29,6 +29,8 @@ _Sist oppdatert 31.12.2026 kl. 10:22. Viser de siste 14 dagene (229 saker). ★ 
 
 ### Torsdag 31. desember
 
+- [Norge overtar lederskapet i OSSE i 2027](https://www.regjeringen.no/no/aktuelt/norge-overtar-lederskapet-i-osse-i-2027/id3198642/) — Regjeringen
+- [Stadig flere ukrainere i jobb – kommunene i nord leder an](https://www.regjeringen.no/no/aktuelt/stadig-flere-ukrainere-i-jobb-kommunene-i-nord-leder-an/id3198647/) — Regjeringen
 - [Uføre slipper å betale egenandel for legemidler på blå resept](https://www.regjeringen.no/no/aktuelt/ufore-slipper-a-betale-egenandel-for-legemidler-pa-bla-resept/id3198630/) — Regjeringen · _Offentlige finanser, Arbeid og trygd, Velferd og privatisering_
 
 ### Onsdag 30. desember
@@ -261,33 +263,6 @@ _Sist oppdatert 31.12.2026 kl. 10:22. Viser de siste 14 dagene (229 saker). ★ 
 ### Torsdag 17. desember
 
 - [Null nye bosettinger i 2027](https://news.google.com/rss/articles/CBMibkFVX3lxTE5DM1Jyelg5aWZRbG96Ym5kcXg1SFNmU28zaHVlM2tYOUlNOFh4VXdIRW85VUhtczNzQUVuTU1ZTlp5MnZkbzhLdjJJSkxTZ0FJUFNMa3RfOXZwOV9XbFQ0UEJPY1JIeUc4cW1LUEJB?oc=5) — FrP
-- [Norden styrker samarbeidet for å bistå borgere i kriser i utlandet](https://www.regjeringen.no/no/aktuelt/norden-styrker-samarbeidet-for-a-bista-borgere-i-kriser-i-utlandet/id3197893/) — Regjeringen
-- [Midlertidige lettelser i kapitalkravene for markedsrisiko gjennomført i norsk rett](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/midlertidige-lettelser-i-kapitalkravene-for-markedsrisiko-gjennomfort-i-norsk-rett/) — Finanstilsynet · _EU og EØS_
-- [Ines jul og de hellige sjakksendingene](https://hoyre.no/2026/12/17/ines-jul-og-de-hellige-sjakksendingene/) — Høyre
-- [Justeringer i stønadsforskriften](https://www.regjeringen.no/no/aktuelt/justeringer-i-stonadsforskriften/id3197864/) — Regjeringen
-- [Endringer i årsregnskapsforskrifter for finansforetak – tilpasning til IFRS 18 med videre](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/endringer-i-arsregnskapsforskrifter-for-finansforetak--tilpasning-til-ifrs-18-med-videre/) — Finanstilsynet
-- [Representantforslag om å sikre at integrering fører til arbeid, ikke stønadsavhengighet](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200595) — Stortinget – høringer i komiteene
-- [Representantforslag om å sikre togpendlerne tog fremfor buss for tog](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200593) — Stortinget – høringer i komiteene
-- [Representantforslag om hastetiltak for togkapasiteten](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200594) — Stortinget – høringer i komiteene
-- [Departementet anker dommen om Norsk vegansamfunn til Høyesterett](https://www.regjeringen.no/no/aktuelt/departementet-anker-dommen-om-norsk-vegansamfunn-til-hoyesterett/id3197867/) — Regjeringen
-- [Utredning om operapensjonsordningen sendes på høring](https://www.regjeringen.no/no/aktuelt/utredning-om-operapensjonsordningen-sendes-pa-horing/id3197799/) — Regjeringen · _Arbeid og trygd_
-- [Høring av utredningen av operapensjonsordningen](https://www.regjeringen.no/no/dokumenter/horing-av-utredningen-av-operapensjonsordningen/id3197711/) — Regjeringen · Høring · _Ulikhet og fordeling, Arbeid og trygd_
-- [Utredning av operapensjonsordningen](https://www.regjeringen.no/no/dokumenter/utredning-av-operapensjonsordningen/id3197764/) — Regjeringen · Dokument · _Arbeid og trygd_
-- [Nye regler om oppgjørsdisiplin i verdipapirmarkedet](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/nye-regler-om-oppgjorsdisiplin-i-verdipapirmarkedet/) — Finanstilsynet · _EU og EØS_
-- [Nytt styre i Fond for lyd og bilde 2027–2029](https://www.regjeringen.no/no/aktuelt/nytt-styre-i-fond-for-lyd-og-bilde-20272029/id3197808/) — Regjeringen
-- [Evaluering av Utenriksdepartement (UD) sin konsulære krisehåndtering](https://www.regjeringen.no/no/dokumenter/evaluering-av-utenriksdepartement-ud-sin-konsulare-krisehandtering-midtosten-krisen-februar-og-mars-2026/id3197846/) — Regjeringen · Dokument
-- [Beskyttet: Budsjettenighet i de største byene](https://hoyre.no/2026/12/17/budsjettenighet-i-de-storste-byene/) — Høyre · _Offentlige finanser_
-- [Sp vil skjerpe reglene for narkotikaforsendelser](https://www.senterpartiet.no/aktuelt/sp-vil-skjerpe-reglene-for-narkotikaforsendelser) — Senterpartiet
-- [Masterprisar til forsking på prisalgoritmar og konkurransereglar](https://konkurransetilsynet.no/masterprisar-til-forsking-pa-prisalgoritmar-og-konkurransereglar/) — Konkurransetilsynet · _Markedsmakt og konkurranse_
-- [Tale ved juleandakt i regjeringskvartalet](https://www.regjeringen.no/no/aktuelt/tale-ved-juleandakt-i-regjeringskvartalet/id3197806/) — Regjeringen
-- [Statsministerens innledning på halvårlig oppsummerende pressekonferanse](https://www.regjeringen.no/no/aktuelt/statsministerens-innledning-pa-halvarlig-pressekonferanse/id3197800/) — Regjeringen
-- [Følgeforskning av Heltidspotten](https://www.regjeringen.no/no/dokumenter/folgeforskning-av-heltidspotten/id3197787/) — Regjeringen · Dokument
-- [Klimaendringer som arbeidslivsspørsmål](https://www.fafo.no/publikasjoner/fafo-rapporter/klimaendringer-som-arbeidslivssporsmal) — Fafo · _Arbeid og trygd_
-- [Førebels kvote på makrell på 83 858 tonn i 2027](https://www.regjeringen.no/no/aktuelt/forebels-kvote-pa-makrell-pa-83858-tonn-i-2027/id3197786/) — Regjeringen
-- [Demensplan 2035](https://www.regjeringen.no/no/dokumenter/demensplan-2035/id3197726/) — Regjeringen · Dokument
-- [Regjeringen legger frem Demensplan 2035](https://www.regjeringen.no/no/aktuelt/regjeringen-legger-frem-demensplan-2035/id3197686/) — Regjeringen
-- [Europakommisjonen har vedteke ei ny gruppeunntaksforordning om offentleg støtte (GBER)](https://www.regjeringen.no/no/aktuelt/europakommisjonen-har-vedteke-ei-ny-gruppeunntaksforordning-om-offentleg-stotte-gber/id3197719/) — Regjeringen · _EU og EØS_
-- [Endringer i lover og regler fra 1. januar 2027 fra Forsvarsdepartementet](https://www.regjeringen.no/no/aktuelt/endringer-i-lover-og-regler-fra-forsvarsdepartementet-1.-januar-2027-fra/id3197715/) — Regjeringen
 
 ## Status for kildene
 
