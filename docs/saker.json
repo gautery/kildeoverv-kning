@@ -1,7 +1,21 @@
 {
- "oppdatert": "2026-12-31T17:52:14Z",
+ "oppdatert": "2026-12-31T23:31:44Z",
  "utvalgt": [],
  "saker": [
+  {
+   "id": "eb0e6b4f5085e43c",
+   "tittel": "Norges flagg",
+   "lenke": "https://www.regjeringen.no/no/dep/ud/dep/diplomatiske-forbindelser-og-protokoll/norges-flagg-forskrift/id449230/",
+   "ingress": "Oversikt over offisielle flaggdager i Norge, hvem som kan benytte splittflagg, tidspunkt for heising og firing av flagg, og når man ellers kan flagge ved statlige virksomheter.",
+   "kilde": "Regjeringen",
+   "kategori": "Regjering",
+   "type": "Nyhet",
+   "dato": "2026-12-31T23:00:21Z",
+   "viktig": false,
+   "funnet": "2026-12-31T23:31:44Z",
+   "temaer": [],
+   "spor": "lopende"
+  },
   {
    "id": "7112a16c04522957",
    "tittel": "Norge overtar lederskapet i OSSE i 2027",
@@ -20763,12 +20777,6 @@
   },
   {
    "dato": "2027-01-08",
-   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
-   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
-   "temaer": []
-  },
-  {
-   "dato": "2027-01-08",
    "tittel": "Omsetningsindeks for tjenester, Tall for november 2026",
    "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/omsetningsindeks-for-tjenester",
    "temaer": []
@@ -20777,6 +20785,12 @@
    "dato": "2027-01-08",
    "tittel": "Produksjonsindeks for tjenester, Tall for november 2026",
    "lenke": "https://www.ssb.no/varehandel-og-tjenesteyting/tjenesteyting/statistikk/produksjonsindeks-for-tjenester",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-08",
+   "tittel": "Produksjonsindeks for olje og gass, industri, bergverk og kraftforsyning, Tall for november 2026",
+   "lenke": "https://www.ssb.no/energi-og-industri/industri-og-bergverksdrift/statistikk/produksjonsindeks-for-olje-og-gass-industri-bergverk-og-kraftforsyning",
    "temaer": []
   },
   {
@@ -21031,17 +21045,17 @@
   },
   {
    "dato": "2027-01-26",
+   "tittel": "Arbeidskraftundersøkelsen , Tall for desember 2026",
+   "lenke": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+   "temaer": []
+  },
+  {
+   "dato": "2027-01-26",
    "tittel": "Antall arbeidsforhold og lønn, Tall for desember 2026",
    "lenke": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/antall-arbeidsforhold-og-lonn",
    "temaer": [
     "Arbeid og trygd"
    ]
-  },
-  {
-   "dato": "2027-01-26",
-   "tittel": "Arbeidskraftundersøkelsen , Tall for desember 2026",
-   "lenke": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
-   "temaer": []
   },
   {
    "dato": "2027-01-26",

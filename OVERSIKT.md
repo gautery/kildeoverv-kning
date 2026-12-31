@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 31.12.2026 kl. 18:52. Viser de siste 14 dagene (204 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 01.01.2027 kl. 00:32. Viser de siste 14 dagene (203 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -26,6 +26,10 @@ _Sist oppdatert 31.12.2026 kl. 18:52. Viser de siste 14 dagene (204 saker). ★ 
 
 ## Alt nytt, dag for dag
 
+
+### Fredag 1. januar
+
+- [Norges flagg](https://www.regjeringen.no/no/dep/ud/dep/diplomatiske-forbindelser-og-protokoll/norges-flagg-forskrift/id449230/) — Regjeringen
 
 ### Torsdag 31. desember
 
@@ -258,11 +262,6 @@ _Sist oppdatert 31.12.2026 kl. 18:52. Viser de siste 14 dagene (204 saker). ★ 
 - [Representantforslag om å la Nav bruke skjønn ved stønad til spesialutstyr til bil](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-089s/) — Stortinget – representantforslag · Dokument 8:89 S · _Arbeid og trygd_
 - [Dokument 8:91 L (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-091l/) — Stortinget – representantforslag
 - [Representantforslag om å avlyse Forsvarsmateriells pågående matanbud](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-096s/) — Stortinget – representantforslag · Dokument 8:96 S · _Velferd og privatisering_
-- [Unemployment by sex and age - monthly data (UNE_RT_M)](https://ec.europa.eu/eurostat/databrowser/product/page/UNE_RT_M) — Eurostat · Oppdaterte data · _Arbeid og trygd_
-
-### Torsdag 17. desember
-
-- [Null nye bosettinger i 2027](https://news.google.com/rss/articles/CBMibkFVX3lxTE5DM1Jyelg5aWZRbG96Ym5kcXg1SFNmU28zaHVlM2tYOUlNOFh4VXdIRW85VUhtczNzQUVuTU1ZTlp5MnZkbzhLdjJJSkxTZ0FJUFNMa3RfOXZwOV9XbFQ0UEJPY1JIeUc4cW1LUEJB?oc=5) — FrP
 
 ## Status for kildene
 
