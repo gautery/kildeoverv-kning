@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 01.01.2027 kl. 00:32. Viser de siste 14 dagene (203 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 01.01.2027 kl. 07:47. Viser de siste 14 dagene (194 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## ★ Viktigst
 
@@ -29,6 +29,8 @@ _Sist oppdatert 01.01.2027 kl. 00:32. Viser de siste 14 dagene (203 saker). ★ 
 
 ### Fredag 1. januar
 
+- [109 personer mistet livet i trafikken i 2026](https://www.regjeringen.no/no/aktuelt/ulykkestall-2026/id3198659/) — Regjeringen
+- [Frihandelsavtalen med Thailand har trådt i kraft](https://www.regjeringen.no/no/aktuelt/frihandelsavtalen-med-thailand-har-tradt-i-kraft/id3198658/) — Regjeringen · _EU og EØS_
 - [Norges flagg](https://www.regjeringen.no/no/dep/ud/dep/diplomatiske-forbindelser-og-protokoll/norges-flagg-forskrift/id449230/) — Regjeringen
 
 ### Torsdag 31. desember
@@ -251,17 +253,6 @@ _Sist oppdatert 01.01.2027 kl. 00:32. Viser de siste 14 dagene (203 saker). ★ 
 - [Føretak](https://www.ssb.no/virksomheter-foretak-og-regnskap/virksomheter-og-foretak/statistikk/foretak) — SSB
 - [Byggeaktivitet i strandsonen](https://www.ssb.no/natur-og-miljo/areal/statistikk/byggeaktivitet-i-strandsonen) — SSB
 - [Sammenlikning av prisnivå i Europa](https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/sammenlikning-av-prisniva-i-europa) — SSB
-- [Regjeringen ønsker aktivitet i Sydvaranger gruve](https://www.regjeringen.no/no/aktuelt/regjeringen-onsker-aktivitet-i-sydvaranger-gruve/id3197945/) — Regjeringen
-- [Innsynskrav om vannverk i flere kommuner](https://www.regjeringen.no/no/aktuelt/innsynskrav-om-vannverk-i-flere-kommuner/id3197938/) — Regjeringen
-- [Anmodning om å avvente behandlingen av innsynskrav som gjelder vannverk](https://www.regjeringen.no/no/dokumenter/postadresse-postboks-8011-dep-0030-oslo-postmottakhod.dep.no-kontoradresse-teatergt.-9-www.hod.dep.no-telefon-22-24-90-90-org.nr.-983-887-406-avdeling-folkehelseavdelingen-saksbehandler-line-vold-22-24/id3197937/) — Regjeringen · Dokument
-- [Dokument 8:95 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-095s/) — Stortinget – representantforslag
-- [Representantforslag om å fjerne særnorske klimakrav for offshoreskip](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-094s/) — Stortinget – representantforslag · Dokument 8:94 S
-- [Dokument 8:93 S (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-093s/) — Stortinget – representantforslag
-- [Representantforslag om byggestart for E39 Figgjo–Ålgård i 2027](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-092s/) — Stortinget – representantforslag · Dokument 8:92 S
-- [Representantforslag om arbeid mot sosial dumping, fagforeningsknusing og hemmelighold i datasenternæringa](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-088s/) — Stortinget – representantforslag · Dokument 8:88 S
-- [Representantforslag om å la Nav bruke skjønn ved stønad til spesialutstyr til bil](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-089s/) — Stortinget – representantforslag · Dokument 8:89 S · _Arbeid og trygd_
-- [Dokument 8:91 L (2026-2027) (Midlertidig)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-091l/) — Stortinget – representantforslag
-- [Representantforslag om å avlyse Forsvarsmateriells pågående matanbud](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Representantforslag/2026-2027/dok8-202627-096s/) — Stortinget – representantforslag · Dokument 8:96 S · _Velferd og privatisering_
 
 ## Status for kildene
 

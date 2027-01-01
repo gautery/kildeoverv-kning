@@ -1,5 +1,35 @@
 [
  {
+  "id": "1875e6aff2f6502a",
+  "tittel": "109 personer mistet livet i trafikken i 2026",
+  "lenke": "https://www.regjeringen.no/no/aktuelt/ulykkestall-2026/id3198659/",
+  "ingress": "Den negative trenden fra 2025 har dessverre fortsatt i 2026. Om lag halvparten av de omkomne i trafikken var ubeskyttede trafikanter, som fotgjengere, syklende og motorsyklister.",
+  "kilde": "Regjeringen",
+  "kategori": "Regjering",
+  "type": "Nyhet",
+  "dato": "2027-01-01T06:00:32Z",
+  "viktig": false,
+  "funnet": "2027-01-01T06:46:33Z",
+  "temaer": [],
+  "spor": "lopende"
+ },
+ {
+  "id": "29f4403320d50f04",
+  "tittel": "Frihandelsavtalen med Thailand har trådt i kraft",
+  "lenke": "https://www.regjeringen.no/no/aktuelt/frihandelsavtalen-med-thailand-har-tradt-i-kraft/id3198658/",
+  "ingress": "Frihandelsavtalen mellom EFTA-landene – Norge, Island, Liechtenstein og Sveits – og Thailand trådte i kraft 1. januar 2027.",
+  "kilde": "Regjeringen",
+  "kategori": "Regjering",
+  "type": "Nyhet",
+  "dato": "2027-01-01T05:00:00Z",
+  "viktig": false,
+  "funnet": "2027-01-01T06:46:33Z",
+  "temaer": [
+   "EU og EØS"
+  ],
+  "spor": "lopende"
+ },
+ {
   "id": "eb0e6b4f5085e43c",
   "tittel": "Norges flagg",
   "lenke": "https://www.regjeringen.no/no/dep/ud/dep/diplomatiske-forbindelser-og-protokoll/norges-flagg-forskrift/id449230/",
