@@ -1,5 +1,19 @@
 [
  {
+  "id": "8b2dec81fd4f232c",
+  "tittel": "Statsministerens nyttårstale 2027",
+  "lenke": "https://www.regjeringen.no/no/aktuelt/statsministerens-nyttarstale-2027/id3198616/",
+  "ingress": "– Derfor vil jeg starte året med å invitere alle partiene på Stortinget til samarbeid om en ny, stor helsereform. Målet må være en helsetjeneste som henger bedre sammen, hvor du får raskere behandling og har flere valgmuligheter, sa statsminister Jonas Gahr Støre.",
+  "kilde": "Regjeringen",
+  "kategori": "Regjering",
+  "type": "Nyhet",
+  "dato": "2027-01-01T18:40:00Z",
+  "viktig": false,
+  "funnet": "2027-01-01T22:14:50Z",
+  "temaer": [],
+  "spor": "lopende"
+ },
+ {
   "id": "ed3f6552a8a0295f",
   "tittel": "Vinterturismen er i full gang: Nå kan flere kommuner begynne å kreve inn besøksbidrag",
   "lenke": "https://www.regjeringen.no/no/aktuelt/ny-side14/id3198662/",
@@ -12,6 +26,22 @@
   "funnet": "2027-01-01T15:47:55Z",
   "temaer": [
    "Skatt"
+  ],
+  "spor": "lopende"
+ },
+ {
+  "id": "ba6b699745fb5754",
+  "tittel": "Nå økes nettleien: – En dobbel regningssmell fra regjeringen",
+  "lenke": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ0t0Z0I4UDcwTGVjOWVWZ3hCR1NqMVVleDl0Q2llWko5YUltOVNDTktDWXJxSFdLUDJlekpJb182dHdlSHlKUGcwRzBhRi1rNnl0MlpfdDVSQ2g3NFRoZ3NwZkZpSzRxVDUxaHpfQTBkblE0emRMZWFKY2FQNnNwRkxHN0xnOXZER3ZMQQ?oc=5",
+  "ingress": "",
+  "kilde": "FrP",
+  "kategori": "Parti",
+  "type": "",
+  "dato": "2027-01-01T07:00:00Z",
+  "viktig": false,
+  "funnet": "2027-01-01T22:14:50Z",
+  "temaer": [
+   "Energi og strøm"
   ],
   "spor": "lopende"
  },

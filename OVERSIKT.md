@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 01.01.2027 kl. 16:48. Viser de siste 14 dagene (113 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 01.01.2027 kl. 23:15. Viser de siste 14 dagene (111 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## Kommer fra SSB (relevant for temaene dine)
 
@@ -21,7 +21,9 @@ _Sist oppdatert 01.01.2027 kl. 16:48. Viser de siste 14 dagene (113 saker). ★ 
 
 ### Fredag 1. januar
 
+- [Statsministerens nyttårstale 2027](https://www.regjeringen.no/no/aktuelt/statsministerens-nyttarstale-2027/id3198616/) — Regjeringen
 - [Vinterturismen er i full gang: Nå kan flere kommuner begynne å kreve inn besøksbidrag](https://www.regjeringen.no/no/aktuelt/ny-side14/id3198662/) — Regjeringen · _Skatt_
+- [Nå økes nettleien: – En dobbel regningssmell fra regjeringen](https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ0t0Z0I4UDcwTGVjOWVWZ3hCR1NqMVVleDl0Q2llWko5YUltOVNDTktDWXJxSFdLUDJlekpJb182dHdlSHlKUGcwRzBhRi1rNnl0MlpfdDVSQ2g3NFRoZ3NwZkZpSzRxVDUxaHpfQTBkblE0emRMZWFKY2FQNnNwRkxHN0xnOXZER3ZMQQ?oc=5) — FrP · _Energi og strøm_
 - [109 personer mistet livet i trafikken i 2026](https://www.regjeringen.no/no/aktuelt/ulykkestall-2026/id3198659/) — Regjeringen
 - [Frihandelsavtalen med Thailand har trådt i kraft](https://www.regjeringen.no/no/aktuelt/frihandelsavtalen-med-thailand-har-tradt-i-kraft/id3198658/) — Regjeringen · _EU og EØS_
 - [Norges flagg](https://www.regjeringen.no/no/dep/ud/dep/diplomatiske-forbindelser-og-protokoll/norges-flagg-forskrift/id449230/) — Regjeringen
@@ -157,13 +159,6 @@ _Sist oppdatert 01.01.2027 kl. 16:48. Viser de siste 14 dagene (113 saker). ★ 
 
 - [Næringsministeren ber bedriftene ta en digital sikkerhetsvask før jul](https://www.regjeringen.no/no/aktuelt/naringsministeren-ber-bedriftene-ta-en-digital-sikkerhetsvask-for-jul/id3198210/) — Regjeringen
 - [Unemployment by sex and age - monthly data (UNE_RT_M)](https://ec.europa.eu/eurostat/databrowser/product/page/UNE_RT_M) — Eurostat · Oppdaterte data · _Arbeid og trygd_
-
-### Fredag 18. desember
-
-- [Garanterte pensjonsprodukter: Utsatt virkning for deler av regelverket](https://www.regjeringen.no/no/aktuelt/utsatt-virkning-for-deler-av-regelverket/id3197881/) — Regjeringen · _Arbeid og trygd_
-- [Forskrift om endring av forskrift om ikrafttredelse og overgangsregler til lov om endringer i foretakspensjonsloven og forsikringsvirksomhetsloven (forvaltning av garanterte pensjonsprodukter)](https://www.regjeringen.no/no/dokumenter/forskrift-om-endring-av-forskrift-om-ikrafttredelse-og-overgangsregler-til-lov-om-endringer-i-foretakspensjonsloven-og-forsikringsvirksomhetsloven-forvaltning-av-garanterte-pensjonsprodukter/id3198208/) — Regjeringen · Dokument · _Arbeid og trygd_
-- [Årets rapporter om lakseluspåvirkning er klare](https://www.regjeringen.no/no/aktuelt/ny-side12/id3198120/) — Regjeringen
-- [Tematilsyn – Kvalitetsstyring](https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/tematilsyn--kvalitetsstyring/) — Finanstilsynet
 
 ## Status for kildene
 
