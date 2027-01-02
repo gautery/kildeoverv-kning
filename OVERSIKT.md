@@ -1,6 +1,6 @@
 # Kildeovervåkning
 
-_Sist oppdatert 02.01.2027 kl. 03:42. Viser de siste 14 dagene (110 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
+_Sist oppdatert 02.01.2027 kl. 11:16. Viser de siste 14 dagene (112 saker). ★ = særlig viktig (NOU, melding, proposisjon, Riksrevisjonen)._
 
 ## Kommer fra SSB (relevant for temaene dine)
 
@@ -19,8 +19,14 @@ _Sist oppdatert 02.01.2027 kl. 03:42. Viser de siste 14 dagene (110 saker). ★ 
 ## Alt nytt, dag for dag
 
 
+### Lørdag 2. januar
+
+- [Uttalelse fra utenriksminister Eide om opptrappingen av krigen mellom USA, Israel og Iran](https://www.regjeringen.no/no/aktuelt/uttalelse-fra-utenriksminister-eide-om-opptrappingen-av-krigen-mellom-usa-israel-og-iran/id3198700/) — Regjeringen
+- [Særavtale om godtgjørelse ved opphold i polare strøk](https://www.regjeringen.no/no/dokumenter/saravtale-om-godtgjorelse-ved-opphold-i-polare-strok/id3082820/) — Regjeringen · Dokument
+
 ### Fredag 1. januar
 
+- [Vi må sikre trygghet og omsorg for eldre og syke](https://news.google.com/rss/articles/CBMigAFBVV95cUxNTFhiam12UEFHdndJWGFjVHJQX2FNajlhcXhSQ0o1djdlVDltekRIZlFfQ0t5Y3pzaGRBWlE0ZmxqcHZvNWx3LUVQUGd0SzZzZ0NfVHo0NC0wU1NvUEtlektocFp2eWlTYkFydENHR1ptUkNCSDhlZll6dXEyRjZyMA?oc=5) — FrP
 - [Statsministerens nyttårstale 2027](https://www.regjeringen.no/no/aktuelt/statsministerens-nyttarstale-2027/id3198616/) — Regjeringen
 - [Vinterturismen er i full gang: Nå kan flere kommuner begynne å kreve inn besøksbidrag](https://www.regjeringen.no/no/aktuelt/ny-side14/id3198662/) — Regjeringen · _Skatt_
 - [Nå økes nettleien: – En dobbel regningssmell fra regjeringen](https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ0t0Z0I4UDcwTGVjOWVWZ3hCR1NqMVVleDl0Q2llWko5YUltOVNDTktDWXJxSFdLUDJlekpJb182dHdlSHlKUGcwRzBhRi1rNnl0MlpfdDVSQ2g3NFRoZ3NwZkZpSzRxVDUxaHpfQTBkblE0emRMZWFKY2FQNnNwRkxHN0xnOXZER3ZMQQ?oc=5) — FrP · _Energi og strøm_
@@ -154,10 +160,6 @@ _Sist oppdatert 02.01.2027 kl. 03:42. Viser de siste 14 dagene (110 saker). ★ 
 - [Tax Time: The Price Effects of Synchronized Transfers -- by Erich Muehlegger, David S. Rapson](https://www.nber.org/papers/w36154) — NBER working papers · _Skatt_
 - [Numerators and Denominators: The Return to Work and the Labor Supply Elasticities of Unmarried Mothers -- by Jacob Bastian](https://www.nber.org/papers/w36157) — NBER working papers
 - [Creating New Businesses in America: The Determinants of and Returns to Entrepreneurship -- by Raj Chetty, Gaia Dossi, Matthew Smith, John Van Reenen, Owen M. Zidar, Eric Zwick](https://www.nber.org/papers/w36158) — NBER working papers
-
-### Lørdag 19. desember
-
-- [Næringsministeren ber bedriftene ta en digital sikkerhetsvask før jul](https://www.regjeringen.no/no/aktuelt/naringsministeren-ber-bedriftene-ta-en-digital-sikkerhetsvask-for-jul/id3198210/) — Regjeringen
 
 ## Status for kildene
 
